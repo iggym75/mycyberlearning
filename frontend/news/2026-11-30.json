@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:33:42.006Z",
+  "windowHours": 25,
+  "headline": "US Air Force cloud breach, UK benefits outage and AI-driven attacks dominate",
+  "overview": "Several government and corporate breaches dominated the day, including a reported intrusion into the US Air Force's Cloud One platform and a UK Department for Work and Pensions outage. Switzerland and Italy reported AI agents being used in real intrusions, and an SAP source code incident drew attention to supply chain risk. Some shows also covered consumer and personal software trends.",
+  "topStories": [
+    {
+      "title": "US Air Force Cloud One platform breached",
+      "summary": "Reuters reported that attackers got into Cloud One, the Air Force's cloud system used for personnel, logistics and weapons tracking, via a software flaw. The White House security councils are investigating, and sources disagree on how serious the impact was.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "cloud"
+      ]
+    },
+    {
+      "title": "UK Department for Work and Pensions cyber attack",
+      "summary": "A cyber attack forced the UK's largest government department to take pensions, universal credit and bereavement reporting services offline for at least 48 hours. Officials say no evidence of personal data compromise has been found and benefit payments continue.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "SAP GitHub environment breached and source code at risk",
+      "summary": "Attackers reportedly stole employee authentication tokens from SAP's GitHub environment and used them to copy and modify source code. SAP confirmed suspicious activity, says customer data was not accessed, and has replaced its software signing keys.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0",
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "appsec",
+        "engineering"
+      ]
+    },
+    {
+      "title": "AI agents used in real intrusions against critical infrastructure",
+      "summary": "Switzerland's national cyber agency confirmed five attacks by autonomous AI agents, with some succeeding against critical infrastructure operators. Italy and the UK also warned of a rise in AI-assisted attacks exploiting old weaknesses such as exposed credentials and misconfigurations.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "ai",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Chinese state groups adopt AI attack tool Artex",
+      "summary": "Microsoft says Salt Typhoon and several other state-linked groups have added the Artex AI attack tool to their toolkits, enabling fast progression from reconnaissance to privileged access. The tool is reportedly now sold commercially after leaking as open source.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "cti",
+        "ai"
+      ]
+    },
+    {
+      "title": "US government breaches and financial intelligence unit disruption",
+      "summary": "The FinCEN financial crimes unit disclosed unauthorised access to some systems and took them offline, with few details released. Other recent reports cover breaches at the FBI, CIA and Treasury-linked agencies, with little official confirmation.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyber-security-headlines",
+      "title": "Air Force Cloud breach, UK Pensions breach, College Board breach",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/air-force-cloud-breach-uk-pensions-breach-college-board-breach",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "cloud",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the Air Force Cloud One breach, the UK DWP outage, a College Board breach linked to password changes, the SAP GitHub incident, a fake paid-interview phishing campaign, the Colorado app breach, an AFP news platform attack and a New Balance Japan data exposure."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Backdoored PHP Obfuscator; RealVNC RCE (CVE-2026-137738); 1Password, pCloud Attacks (Nov 30th 2026)",
+      "publishedAt": "2026-11-30T02:00:02.000Z",
+      "minutes": 8,
+      "url": "https://isc.sans.edu/podcastdetail/10196",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "offensive"
+      ],
+      "core": true,
+      "summary": "Reports a backdoored PHP obfuscation website being used to plant a web shell, a critical RealVNC remote code execution flaw, and a 1Password back-end incident plus a pCloud password manager attack."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Air Force cloud breached, UK pensions knocked offline, SAP confirms source code attack",
+      "publishedAt": "2026-11-29T23:18:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/air-force-cloud-breached-uk-pensions-knocked-offline-sap-confirms-source-code-attack",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "ai",
+        "cti"
+      ],
+      "core": true,
+      "summary": "Covers the Air Force breach, FinCEN and other US government breaches, the UK DWP outage, the SAP source code incident, Swiss and Italian reports of AI agent intrusions, Microsoft's findings on the Artex tool, and the rollback of US telecom security rules. Some segments on other topics were not detailed."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The Personal Software People Are Actually Building With AI",
+      "publishedAt": "2026-11-29T12:33:46.000Z",
+      "minutes": 22,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "engineering"
+      ],
+      "core": true,
+      "summary": "A general discussion of personal and custom software built with AI, including a butler versus gardener framing of agents, examples of replacing CRM tools, and the security and maintenance risks when personal tools are shared. This is less directly security-focused."
+    },
+    {
+      "show": "shared-security",
+      "title": "Ring’s Indoor Surveillance Drone: When Home Security Watches Inside",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "minutes": 15,
+      "url": "https://sharedsecurity.net/2026/11/30/rings-indoor-surveillance-drone-when-home-security-watches-inside/",
+      "ref": "shared-security-0",
+      "domains": [
+        "privacy",
+        "defensive"
+      ],
+      "summary": "Discusses privacy concerns over Ring's announced indoor surveillance drone, including data retention, account compromise and who can access home footage. The episode is mostly opinion and does not give detailed technical facts."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
+      "publishedAt": "2026-11-30T00:22:02.000Z",
+      "minutes": 57,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-532",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "privacy",
+        "news"
+      ],
+      "summary": "The episode notes only list a weekly update covering the Have I Been Pwned command-line tool, a MZK9-GH0 item and AI analysis of breach disclosures. The text provided does not describe the content in detail."
+    }
+  ],
+  "quietCore": [
+    "cyberwire-daily"
+  ]
+}
