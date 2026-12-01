@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T08:34:31.255Z",
+  "windowHours": 25,
+  "headline": "Encryption rumours meet a review panel; SAP and 1Password supply-chain breaches; AI-driven attacks strain responders",
+  "overview": "Unverified rumours of a cryptographic breakthrough from AI labs prompted a new independent review group, though early reporting suggests the claimed result does not target RSA. Several breaches dominated the day, including SAP's GitHub environment, 1Password's source code and customer records, and a second Drupal installer flaw being exploited. Commentators also flagged that incident responders are overwhelmed by AI-accelerated attacks.",
+  "topStories": [
+    {
+      "title": "Cryptography review group formed amid encryption rumours",
+      "summary": "Twenty-one cryptographers formed an independent group to assess cryptanalysis advances and advise on disclosure. It followed social media and press speculation about AI labs breaking encryption; later accounts say the result concerns lattice-based post-quantum schemes rather than RSA, and no immediate internet threat was confirmed.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "sans-stormcast-0",
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "cti",
+        "engineering",
+        "news"
+      ]
+    },
+    {
+      "title": "SAP and 1Password supply-chain breaches via GitHub",
+      "summary": "SAP confirmed an incident in which attackers reportedly used stolen employee tokens to reach its GitHub development environment; it says customer business data was not accessed and has rotated signing keys. Separately, 1Password said a hijacked employee GitHub account let an attacker push code and copy records for some customers, though vaults were not reached.",
+      "refs": [
+        "cyberwire-daily-0",
+        "daily-defsec-brief-0",
+        "cyberhub-0",
+        "bite-sized-cyber-crime-0",
+        "security-squawk-0"
+      ],
+      "domains": [
+        "appsec",
+        "news",
+        "engineering"
+      ]
+    },
+    {
+      "title": "AI-accelerated attacks overwhelm incident responders",
+      "summary": "A Reuters survey of 16 response, tech and insurance firms reported sharp breach increases during a period dubbed Black October, driven by agentic AI tools, with some responders forced to turn away victims. Also reported: an automated campaign stole over 50,000 credentials from exposed Next.js servers via a React flaw.",
+      "refs": [
+        "cyberwire-daily-0",
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "defensive",
+        "ai",
+        "operations"
+      ]
+    },
+    {
+      "title": "Drupal sites exploited through a second installer flaw",
+      "summary": "Attackers are exploiting a second Drupal flaw in the installer that remained open even after a fix released last week. Drupal advises running the update script, blocking the installer page, and treating unusual install states as potentially exposed.",
+      "refs": [
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "appsec",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Government and critical service disruptions",
+      "summary": "The US Air Force cloud platform was reportedly breached, with classified systems said to be spared. Other reported disruptions include a French news agency taken offline, a Canadian insurer pausing claims after an attack, a Japanese power generator confirming an intrusion, and a UK benefits system attack linked to AI tools.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "AI risk to financial stability and boardroom cyber literacy",
+      "summary": "A Federal Reserve governor warned that AI adoption brings systemic financial, market and cyber risks. In a separate interview, Quadrum Advisors' Chris Novak argued boards need cyber and AI fluency framed around risk and business impact, with the CISO acting as one voice among finance, legal and technology leaders.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "leadership",
+        "grc",
+        "ai"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "The codebreakers are on call.",
+      "publishedAt": "2026-11-30T21:30:00.000Z",
+      "minutes": 33,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2686/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "cti",
+        "leadership",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Covers the encryption review group, AI-driven incident surge, Air Force cloud intrusion, SAP and AFP incidents, Fed warnings on AI risk, a credential-stealing campaign, an exposed open-directory crew, a UK sentencing, and deal activity including a large zero-trust acquisition. Includes a board-governance interview with Chris Novak."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Encryption rumors get a review panel, Pacific Blue Cross pauses claims, JERA joins Japan's breach list",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/encryption-rumors-get-a-review-panel-pacific-blue-cross-pauses-claims-jera-joins-japans-breach-list",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "defensive",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Covers the encryption review group, a Canadian insurer's cyber attack, a Japanese power generator breach, TV-box botnet activity, an AI-linked attack on a UK benefits department, Chechnya's digital services going offline, a password manager data incident, and a hardware-dependent AI backdoor demonstration."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)",
+      "publishedAt": "2026-12-01T02:00:02.000Z",
+      "minutes": 5,
+      "url": "https://isc.sans.edu/podcastdetail/10198",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "appsec",
+        "cti",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers a web shell delivered via compromised PHP obfuscator distribution, the encryption review rumours and possible lattice-scheme weaknesses, and spyware that remained in the Apple App Store for six months before removal."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "AI Acceleration Controversies",
+      "publishedAt": "2026-11-30T20:11:05.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "news"
+      ],
+      "core": true,
+      "summary": "Discusses AI-industry controversies: market reaction to a major AI firm's listing, debate over handing decisions to AI, allegations of model sabotage that were disputed, and rumours about cryptographic results that remain unverified. Largely non-security commentary."
+    },
+    {
+      "show": "click-here",
+      "title": "What blind filmmakers can teach us about movies",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "minutes": 35,
+      "url": "https://play.prx.org/listen?ge=prx_8376_9d3d9710-19c1-4182-9a4c-e7c3368a327b&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "human"
+      ],
+      "summary": "The episode description covers audio description for blind filmmakers and moviegoers. It contains no cyber security news and is not relevant to this briefing."
+    },
+    {
+      "show": "the-443",
+      "title": "Can We Trust AI in Security Operations? A Discussion with HackTheBox CEO Haris Pylarinos - 443 podcast - Episode 398",
+      "publishedAt": "2026-11-30T20:11:26.000Z",
+      "minutes": 54,
+      "url": "https://the443.podbean.com/e/can-we-trust-ai-in-security-operations-a-discussion-with-hackthebox-ceo-haris-pylarinos-443-podcast-episode-398/",
+      "ref": "the-443-0",
+      "domains": [
+        "ai",
+        "career",
+        "operations"
+      ],
+      "summary": "Interview with Hack The Box CEO Haris Pylarinos on trusting AI in security operations and his early hacking background. The text available is an introduction and does not yet cover specific findings."
+    },
+    {
+      "show": "bite-sized-cyber-crime",
+      "title": "1Password Source Code Stolen by Hackers",
+      "publishedAt": "2026-11-30T18:00:00.000Z",
+      "minutes": 5,
+      "url": "https://bitesizedcybercrime.podbean.com/e/1password-source-code-stolen-by-hackers/",
+      "ref": "bite-sized-cyber-crime-0",
+      "domains": [
+        "appsec",
+        "news"
+      ],
+      "summary": "Brief on the 1Password source code theft, noting the company's transparent handling of a difficult incident."
+    },
+    {
+      "show": "security-squawk",
+      "title": "1Password Hacked, 53 Java Flaws Drop in a Day, and Business Confidence Collapses",
+      "publishedAt": "2026-11-30T17:52:43.000Z",
+      "minutes": 42,
+      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/1password-hacked-53-java-flaws-drop-in-a-day-and-business-confidence-collapses-qFNo8dmF/",
+      "ref": "security-squawk-0",
+      "domains": [
+        "appsec",
+        "grc",
+        "operations"
+      ],
+      "summary": "Covers the 1Password breach via a hijacked employee GitHub account, the 53 Java security flaws disclosed in one day, and patch timing gaps for businesses."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Second Drupal flaw exploited, SAP incident, Microsoft Store backdoor | Cyber Security News Nov 30",
+      "publishedAt": "2026-11-30T14:30:39.000Z",
+      "minutes": 4,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "cloud"
+      ],
+      "summary": "Covers the second Drupal installer flaw being exploited, the SAP incident and risks to automated package updates, a Metabase flaw used by a ransomware affiliate, a malicious Microsoft Store app acting as a backdoor, and a PHP obfuscator adding a backdoor."
+    },
+    {
+      "show": "cyberhub",
+      "title": "SAP & 1Password GitHub Breaches, FinCEN Hacked, AI Reviewer Fooled",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "minutes": 19,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "appsec",
+        "news",
+        "ai"
+      ],
+      "summary": "Covers the SAP and 1Password GitHub breaches, a pCloud password manager attack, a review of what vendors owe customers after developer-pipeline compromises, an AI code reviewer being exploited, and a FinCEN intrusion. The show is largely sponsor-free in this text."
+    }
+  ],
+  "quietCore": [
+    "cybersecurity-today"
+  ]
+}
