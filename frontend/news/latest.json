@@ -1,235 +1,269 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T08:34:31.255Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T08:36:57.739Z",
   "windowHours": 25,
-  "headline": "Encryption rumours meet a review panel; SAP and 1Password supply-chain breaches; AI-driven attacks strain responders",
-  "overview": "Unverified rumours of a cryptographic breakthrough from AI labs prompted a new independent review group, though early reporting suggests the claimed result does not target RSA. Several breaches dominated the day, including SAP's GitHub environment, 1Password's source code and customer records, and a second Drupal installer flaw being exploited. Commentators also flagged that incident responders are overwhelmed by AI-accelerated attacks.",
+  "headline": "AI-enabled intrusions push governments offline; encryption scare deflated; ICS tampering escalates",
+  "overview": "Governments and firms are reporting AI-assisted intrusions, with Canada, the UK and Ghana among those disrupted, while the FBI and CISA issued new guidance on fast-moving AI attack tools. Anthropic's post-quantum cryptography research sparked rumours but was judged theoretical, with the review group saying deployed encryption remains sound. Tampering with industrial controllers and widely exploited web flaws kept defenders busy.",
   "topStories": [
     {
-      "title": "Cryptography review group formed amid encryption rumours",
-      "summary": "Twenty-one cryptographers formed an independent group to assess cryptanalysis advances and advise on disclosure. It followed social media and press speculation about AI labs breaking encryption; later accounts say the result concerns lattice-based post-quantum schemes rather than RSA, and no immediate internet threat was confirmed.",
+      "title": "AI-assisted intrusions hit government services",
+      "summary": "Canada confirmed unauthorised activity involving suspected AI tools and took export permit systems offline, while the UK DWP attack was also linked to AI tools. CISA named five agentic offensive frameworks used in US intrusions, and the FBI launched a 90-day campaign on countermeasures.",
       "refs": [
         "cyberwire-daily-0",
         "cyber-security-headlines-0",
+        "cybersecurity-today-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "ai",
+        "news",
+        "cti"
+      ]
+    },
+    {
+      "title": "Anthropic cryptography research deflates encryption panic",
+      "summary": "Anthropic's papers described a quantum-only lattice attack that is galactic in cost at real key sizes. The review group said organisations should keep migrating to post-quantum cryptography, and the rumours about breaking RSA were unfounded.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-1",
         "sans-stormcast-0",
-        "ai-daily-brief-0"
+        "cybersecurity-today-0",
+        "risky-business-0",
+        "security-now-0"
       ],
       "domains": [
         "cti",
-        "engineering",
+        "grc",
         "news"
       ]
     },
     {
-      "title": "SAP and 1Password supply-chain breaches via GitHub",
-      "summary": "SAP confirmed an incident in which attackers reportedly used stolen employee tokens to reach its GitHub development environment; it says customer business data was not accessed and has rotated signing keys. Separately, 1Password said a hijacked employee GitHub account let an attacker push code and copy records for some customers, though vaults were not reached.",
+      "title": "Iran-linked group escalates attacks on industrial controllers",
+      "summary": "The Cyber Avengers group moved from defacing operator screens to rewriting safety logic on controllers in US water and UK energy sectors. Researchers advise removing OT from public internet exposure and enforcing MFA.",
       "refs": [
         "cyberwire-daily-0",
-        "daily-defsec-brief-0",
-        "cyberhub-0",
-        "bite-sized-cyber-crime-0",
-        "security-squawk-0"
+        "cyber-security-headlines-0"
       ],
       "domains": [
-        "appsec",
-        "news",
-        "engineering"
+        "icsot",
+        "cti"
       ]
     },
     {
-      "title": "AI-accelerated attacks overwhelm incident responders",
-      "summary": "A Reuters survey of 16 response, tech and insurance firms reported sharp breach increases during a period dubbed Black October, driven by agentic AI tools, with some responders forced to turn away victims. Also reported: an automated campaign stole over 50,000 credentials from exposed Next.js servers via a React flaw.",
+      "title": "Mass secret theft via unpatched Next.js and AI coding skill malware",
+      "summary": "A campaign exploited the React2Shell flaw on unpatched Next.js servers to steal tens of thousands of credentials, while fake AI coding agent skills delivered a Windows credential stealer. Rotating secrets and limiting skill sources are recommended.",
       "refs": [
-        "cyberwire-daily-0",
-        "sans-stormcast-0"
+        "daily-defsec-brief-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "appsec",
+        "cti",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Spyware and trojanised apps slip past app stores",
+      "summary": "The My Support app hid UltraMob-linked spyware in Apple's App Store for six months, and trojanised authenticator apps appeared in the Microsoft Store. Both were removed after researchers flagged them.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
       ],
       "domains": [
         "defensive",
-        "ai",
-        "operations"
+        "privacy",
+        "cti"
       ]
     },
     {
-      "title": "Drupal sites exploited through a second installer flaw",
-      "summary": "Attackers are exploiting a second Drupal flaw in the installer that remained open even after a fix released last week. Drupal advises running the update script, blocking the installer page, and treating unusual install states as potentially exposed.",
+      "title": "Japanese power company JERA discloses data breach",
+      "summary": "Japan's largest power generator says an outsider accessed business partner information and email addresses, with no confirmed impact on power supply. It follows a wider wave of breaches across Japan.",
       "refs": [
-        "daily-defsec-brief-0"
-      ],
-      "domains": [
-        "appsec",
-        "defensive"
-      ]
-    },
-    {
-      "title": "Government and critical service disruptions",
-      "summary": "The US Air Force cloud platform was reportedly breached, with classified systems said to be spared. Other reported disruptions include a French news agency taken offline, a Canadian insurer pausing claims after an attack, a Japanese power generator confirming an intrusion, and a UK benefits system attack linked to AI tools.",
-      "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0",
-        "cyberhub-0"
+        "cyber-security-headlines-1",
+        "cybersecurity-today-0"
       ],
       "domains": [
         "news",
-        "defensive"
-      ]
-    },
-    {
-      "title": "AI risk to financial stability and boardroom cyber literacy",
-      "summary": "A Federal Reserve governor warned that AI adoption brings systemic financial, market and cyber risks. In a separate interview, Quadrum Advisors' Chris Novak argued boards need cyber and AI fluency framed around risk and business impact, with the CISO acting as one voice among finance, legal and technology leaders.",
-      "refs": [
-        "cyberwire-daily-0"
-      ],
-      "domains": [
-        "leadership",
-        "grc",
-        "ai"
+        "privacy"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "The codebreakers are on call.",
-      "publishedAt": "2026-11-30T21:30:00.000Z",
-      "minutes": 33,
-      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2686/notes",
+      "title": "It's all theoretical, my dear Watson.",
+      "publishedAt": "2026-12-01T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2687/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "news",
         "cti",
-        "leadership",
-        "ai"
+        "ai",
+        "icsot",
+        "news"
       ],
       "core": true,
-      "summary": "Covers the encryption review group, AI-driven incident surge, Air Force cloud intrusion, SAP and AFP incidents, Fed warnings on AI risk, a credential-stealing campaign, an exposed open-directory crew, a UK sentencing, and deal activity including a large zero-trust acquisition. Includes a board-governance interview with Chris Novak."
+      "summary": "Covers Anthropic's theoretical lattice-cryptography research, Canada's suspected AI-assisted breach, FBI countermeasure guidance, the Cyber Avengers ICS campaign, the FAA outage root cause, the HFS exploit, UltraMob spyware in the App Store, and a policy proposal on AI regulation. Includes a sponsored industry conversation on a cell-based SOC model."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "Encryption rumors get a review panel, Pacific Blue Cross pauses claims, JERA joins Japan's breach list",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "minutes": 8,
-      "url": "https://cisoseries.libsyn.com/encryption-rumors-get-a-review-panel-pacific-blue-cross-pauses-claims-jera-joins-japans-breach-list",
+      "title": "Canada AI breach, Iran targets US water, Ghana banks disrupted",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/december-2-2026",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "defensive",
+        "icsot",
+        "ai",
+        "offensive"
+      ],
+      "core": true,
+      "summary": "Covers the Canadian export permit system breach, Iran-linked groups tampering with US water and UK energy controllers, Ghana bank outages, an AI model breaching a UK test network, CISA's warning on agentic offensive frameworks, the My Support spyware in Apple's App Store, and a Cacti flaw exploited shortly after exploit code appeared."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "UPDATED: Anthropic publishes post-quantum encryption research, Pacific Blue Cross pauses claims, JERA joins Japan's breach list",
+      "publishedAt": "2026-12-01T11:50:00.000Z",
+      "minutes": 9,
+      "url": "https://cisoseries.libsyn.com/updated-anthropic-publishes-post-quantum-encryption-research-pacific-blue-cross-pauses-claims-jera-joins-japans-breach-list",
+      "ref": "cyber-security-headlines-1",
+      "domains": [
+        "news",
+        "cloud",
+        "privacy",
         "ai"
       ],
       "core": true,
-      "summary": "Covers the encryption review group, a Canadian insurer's cyber attack, a Japanese power generator breach, TV-box botnet activity, an AI-linked attack on a UK benefits department, Chechnya's digital services going offline, a password manager data incident, and a hardware-dependent AI backdoor demonstration."
+      "summary": "Covers the cryptography review group formed around the encryption rumours and the later update that an AI-found algorithm targets ML-KEM only on quantum hardware at impractical sizes. Also covers a Canadian insurer's claims pause, Japan's JERA data breach, a TV-box botnet, the UK DWP attack linked to AI, a Chechen portal outage, and a password manager data exposure."
     },
     {
       "show": "sans-stormcast",
-      "title": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)",
-      "publishedAt": "2026-12-01T02:00:02.000Z",
-      "minutes": 5,
-      "url": "https://isc.sans.edu/podcastdetail/10198",
+      "title": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)",
+      "publishedAt": "2026-12-02T02:00:02.000Z",
+      "minutes": 8,
+      "url": "https://isc.sans.edu/podcastdetail/10200",
       "ref": "sans-stormcast-0",
       "domains": [
-        "appsec",
         "cti",
+        "defensive",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Explains that Anthropic's lattice weakness does not affect current encryption, notes a Google Authenticator iOS crash that was halted, Raspberry Pi OS changes to its images and default browsers, and fake game cheats distributed via Hugging Face."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Canada joins list of countries hacked by AI, ARTEX gets hacked by its targets, AI didn't break encryption after all",
+      "publishedAt": "2026-12-02T00:13:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/canada-joins-list-of-countries-hacked-by-ai-artex-gets-hacked-by-its-targets-ai-didnt-break-encryption-after-all",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "ai",
+        "offensive",
         "defensive"
       ],
       "core": true,
-      "summary": "Covers a web shell delivered via compromised PHP obfuscator distribution, the encryption review rumours and possible lattice-scheme weaknesses, and spyware that remained in the Apple App Store for six months before removal."
+      "summary": "Covers Canada confirming data theft in an AI-driven federal breach, CISA naming five agentic offensive frameworks, the FBI's 90-day counter-AI campaign, researchers turning an AI pentest agent against itself, the rumour-driven confusion over the encryption research, Japan's JERA breach and wider Japanese breach wave, and trojanised authenticator apps in the Microsoft Store."
     },
     {
       "show": "ai-daily-brief",
-      "title": "AI Acceleration Controversies",
-      "publishedAt": "2026-11-30T20:11:05.000Z",
-      "minutes": 26,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Acceleration-Controversies-e3ta3c1",
+      "title": "OpenAI Says the Future Must Stay in Human Hands",
+      "publishedAt": "2026-12-01T20:40:31.000Z",
+      "minutes": 30,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
         "news"
       ],
       "core": true,
-      "summary": "Discusses AI-industry controversies: market reaction to a major AI firm's listing, debate over handing decisions to AI, allegations of model sabotage that were disputed, and rumours about cryptographic results that remain unverified. Largely non-security commentary."
+      "summary": "Not a security story: covers AI shopping agents during the holiday sales, Amazon and Meta talks over agent access, a SpaceX-Tesla merger, a Cursor rebrand, a DeepSeek safety assessment, and OpenAI's and Anthropic's calls for human control over frontier AI."
     },
     {
-      "show": "click-here",
-      "title": "What blind filmmakers can teach us about movies",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "minutes": 35,
-      "url": "https://play.prx.org/listen?ge=prx_8376_9d3d9710-19c1-4182-9a4c-e7c3368a327b&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
-      "ref": "click-here-0",
+      "show": "risky-business",
+      "title": "Risky Business #862 -- I love the smell of ARTEX in the morning",
+      "publishedAt": "2026-12-02T05:15:56.000Z",
+      "minutes": 66,
+      "url": "https://risky.biz/RB862/",
+      "ref": "risky-business-0",
       "domains": [
-        "human"
-      ],
-      "summary": "The episode description covers audio description for blind filmmakers and moviegoers. It contains no cyber security news and is not relevant to this briefing."
-    },
-    {
-      "show": "the-443",
-      "title": "Can We Trust AI in Security Operations? A Discussion with HackTheBox CEO Haris Pylarinos - 443 podcast - Episode 398",
-      "publishedAt": "2026-11-30T20:11:26.000Z",
-      "minutes": 54,
-      "url": "https://the443.podbean.com/e/can-we-trust-ai-in-security-operations-a-discussion-with-hackthebox-ceo-haris-pylarinos-443-podcast-episode-398/",
-      "ref": "the-443-0",
-      "domains": [
+        "news",
         "ai",
-        "career",
-        "operations"
+        "cti"
       ],
-      "summary": "Interview with Hack The Box CEO Haris Pylarinos on trusting AI in security operations and his early hacking background. The text available is an introduction and does not yet cover specific findings."
+      "summary": "Covers Anthropic's cryptography papers, governments shutting online services after agentic attacks, Salt Typhoon's use of agentic tooling, a US Air Force cloud breach, and banking disruption in Ghana and Japan. This is a sponsored-free discussion show; the episode notes list several items."
     },
     {
-      "show": "bite-sized-cyber-crime",
-      "title": "1Password Source Code Stolen by Hackers",
-      "publishedAt": "2026-11-30T18:00:00.000Z",
-      "minutes": 5,
-      "url": "https://bitesizedcybercrime.podbean.com/e/1password-source-code-stolen-by-hackers/",
-      "ref": "bite-sized-cyber-crime-0",
+      "show": "security-now",
+      "title": "SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment",
+      "publishedAt": "2026-12-02T03:51:40.000Z",
+      "minutes": 174,
+      "url": "https://twit.tv/shows/security-now/episodes/1107",
+      "ref": "security-now-0",
       "domains": [
-        "appsec",
+        "cti",
+        "engineering",
+        "privacy"
+      ],
+      "summary": "Discusses the encryption rumours and the view that AI may help build stronger algorithms, a 1Password employee-triggered breach, an NFS remote code execution flaw, and EDR vendors moving out of the Windows kernel."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "Robo Sex Bots, Rejetto, College Board, Godfather, Artex, Baldr, Höðr, Cheats Codes... - SWN #638",
+      "publishedAt": "2026-12-01T22:00:00.000Z",
+      "minutes": 36,
+      "url": "https://hntvaudio.libsyn.com/robo-sex-bots-rejetto-college-board-godfather-artex-baldr-hr-cheats-codes-swn-638",
+      "ref": "security-weekly-news-0",
+      "domains": [
         "news"
       ],
-      "summary": "Brief on the 1Password source code theft, noting the company's transparent handling of a difficult incident."
+      "summary": "Episode notes are a list of topics only, including Rejetto, Artex, Baldr, cheat codes and College Board; no detail on specific stories is given."
     },
     {
-      "show": "security-squawk",
-      "title": "1Password Hacked, 53 Java Flaws Drop in a Day, and Business Confidence Collapses",
-      "publishedAt": "2026-11-30T17:52:43.000Z",
-      "minutes": 42,
-      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/1password-hacked-53-java-flaws-drop-in-a-day-and-business-confidence-collapses-qFNo8dmF/",
-      "ref": "security-squawk-0",
+      "show": "hacked",
+      "title": "The Strange Business of Ransomware",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "minutes": 71,
+      "url": "https://www.hackedpodcast.com",
+      "ref": "hacked-0",
       "domains": [
-        "appsec",
-        "grc",
-        "operations"
+        "cti",
+        "stories"
       ],
-      "summary": "Covers the 1Password breach via a hijacked employee GitHub account, the 53 Java security flaws disclosed in one day, and patch timing gaps for businesses."
+      "summary": "A feature on the business model of ransomware gangs, covering their customer-service-style operations and negotiation tactics; the episode is sponsored by a VPN provider, which is noted."
+    },
+    {
+      "show": "cyberhub",
+      "title": "DWP Hack Was AI-Enabled, CISA Agentic AI Alert, IR Firms Overwhelmed",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "minutes": 22,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "news",
+        "ai",
+        "cloud",
+        "cti"
+      ],
+      "summary": "Covers the UK DWP attack reportedly enabled by AI tools, CISA's agentic-offensive framework alert, incident response firms at capacity, the wfx-loot campaign against GitHub accounts, the Cacti exploitation, College Board's CSS Profile outage, an easyDNS AWS breach, and a Ghana bank outage."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "Second Drupal flaw exploited, SAP incident, Microsoft Store backdoor | Cyber Security News Nov 30",
-      "publishedAt": "2026-11-30T14:30:39.000Z",
+      "title": "React2Shell secrets theft, Movable Type exploited, fake AI coding skills | Cyber Security News Dec 1",
+      "publishedAt": "2026-12-01T13:34:45.000Z",
       "minutes": 4,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
         "appsec",
+        "cloud",
         "defensive",
-        "cloud"
+        "cti"
       ],
-      "summary": "Covers the second Drupal installer flaw being exploited, the SAP incident and risks to automated package updates, a Metabase flaw used by a ransomware affiliate, a malicious Microsoft Store app acting as a backdoor, and a PHP obfuscator adding a backdoor."
-    },
-    {
-      "show": "cyberhub",
-      "title": "SAP & 1Password GitHub Breaches, FinCEN Hacked, AI Reviewer Fooled",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "minutes": 19,
-      "url": "https://www.cyberhubpodcast.com",
-      "ref": "cyberhub-0",
-      "domains": [
-        "appsec",
-        "news",
-        "ai"
-      ],
-      "summary": "Covers the SAP and 1Password GitHub breaches, a pCloud password manager attack, a review of what vendors owe customers after developer-pipeline compromises, an AI code reviewer being exploited, and a FinCEN intrusion. The show is largely sponsor-free in this text."
+      "summary": "Covers exploitation of the React2Shell flaw in unpatched Next.js servers leading to mass secret theft, a movable type setup-wizard flaw being exploited, fake AI coding agent skills delivering a Windows credential stealer, an easyDNS breach exposing customer AWS keys, and expired QR-code domains on printer labels."
     }
-  ],
-  "quietCore": [
-    "cybersecurity-today"
   ]
 }
