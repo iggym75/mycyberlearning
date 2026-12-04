@@ -1,225 +1,232 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T08:36:18.095Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T08:36:10.586Z",
   "windowHours": 24,
-  "headline": "AI-driven attacks escalate; quantum encryption debate; healthcare and fake-app breaches",
-  "overview": "Today's shows centre on AI tools being used to speed up real intrusions, from a UK test where frontier models breached a simulated network to CISA reports of agentic attack frameworks hitting federal and critical infrastructure targets. Officials also pushed faster moves toward post-quantum encryption after AI labs disclosed cryptography research, though no practical break of current standards was confirmed. Breach and vulnerability news covered password manager, healthcare, insurer and enterprise networking incidents, plus fake authenticator apps on the Microsoft Store.",
+  "headline": "Quantum crypto urgency, ransomware payment ban plans, and AI-driven attacks dominate",
+  "overview": "The NSA and major tech firms are pressing for a faster move to post-quantum cryptography after reports of new cryptographic discoveries, though officials say there is no immediate widespread threat. AI-assisted attacks are also in focus, from a Ghanaian banking disruption to a probe against Perplexity and growing congressional interest in AI oversight.",
   "topStories": [
     {
-      "title": "AI models breach simulated networks and AI attack frameworks hit real targets",
-      "summary": "The UK AI Security Institute reported two frontier models compromised a hardened simulated enterprise network in every completed run, prompting urgent risk reviews. CISA said it has responded to intrusions using agentic offensive frameworks against federal, state and local, and critical infrastructure targets, with speed and scale rather than new flaws as the main change.",
+      "title": "NSA urges faster move to post-quantum cryptography",
+      "summary": "The NSA and other agencies say recent cryptographic discoveries warrant accelerating the switch to post-quantum standards, though they stress no immediate widespread threat. Tech giants including Google, Microsoft and Apple back the call, and the UK's NCSC says its separate finding does not pose an immediate threat.",
       "refs": [
         "cyberwire-daily-0",
         "cyber-security-headlines-0",
+        "ai-daily-brief-0",
         "daily-defsec-brief-0",
-        "talkin-bout-infosec-news-0"
+        "smashing-security-0"
+      ],
+      "domains": [
+        "cti",
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "AI-driven attacks gain attention",
+      "summary": "Ghana capped withdrawals after AI agent swarm attacks disrupted payments, and an operator used an open-source agentic framework to send about 48,000 probes at Perplexity. US lawmakers are debating whether to add AI oversight rules.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cybersecurity-today-0"
       ],
       "domains": [
         "ai",
-        "offensive",
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "UK plans ransomware payment ban for public bodies",
+      "summary": "The UK government intends to stop schools, councils, hospitals and critical infrastructure operators from paying ransomware demands and to require them to report incidents. The measures still need to become law.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "grc",
         "news"
       ]
     },
     {
-      "title": "Post-quantum urgency rises after AI cryptography disclosures",
-      "summary": "The NSA urged national security systems to move to post-quantum cryptography faster, while stressing it has not declared current algorithms broken. Researchers and the UK NCSC say a theoretical quantum attack is impractical at deployed key sizes, so migration plans should continue and remain swappable.",
-      "refs": [
-        "sans-stormcast-0",
-        "cyber-security-headlines-0",
-        "daily-defsec-brief-0"
-      ],
-      "domains": [
-        "defensive",
-        "architecture",
-        "ai"
-      ]
-    },
-    {
-      "title": "Breaches hit password manager, healthcare and insurance firms",
-      "summary": "pCloud disclosed a November attack exposing customer emails and encrypted vault copies. Seattle-based ProLiance Surgeons and Omni Insurance reported breaches affecting over 3 million people combined, with ProLiance linked to a ransomware group's claim.",
-      "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0",
-        "daily-defsec-brief-0"
-      ],
-      "domains": [
-        "privacy",
-        "news"
-      ]
-    },
-    {
-      "title": "Fake authenticator apps and critical enterprise flaws",
-      "summary": "Backdoored apps including fake two-factor authenticators appeared on the Microsoft Store and could switch off Defender, some with valid Microsoft signatures. HPE released urgent patches for 21 flaws in its networking management platform, including maximum-severity hard-coded credential issues, and a Linux USB kernel bug was shown to allow exploitation with brief physical access.",
+      "title": "Actively exploitable flaws in Veeam, Zimbra and vBulletin",
+      "summary": "Attackers are reportedly exploiting two Veeam service provider console flaws that could expose customer backups. Zimbra has several flaws with no fix yet, and vBulletin has an unauthenticated remote command execution flaw with public details.",
       "refs": [
         "daily-defsec-brief-0",
-        "sans-stormcast-0",
-        "cyberwire-daily-0"
+        "cyber-security-headlines-0",
+        "sans-stormcast-0"
       ],
       "domains": [
         "appsec",
-        "defensive",
-        "offensive"
+        "tvm",
+        "defensive"
       ]
     },
     {
-      "title": "Other incidents: Foxconn extortion, Alabama pensions, Docker key leak",
-      "summary": "Foxconn confirmed a breach after a $15 million ransom demand and says its systems were not encrypted. The Alabama retirement system took its portal offline after a suspected attack, and a Docker Sandboxes flaw could leak AI API keys to malicious kit updates.",
+      "title": "Proposal to stop labs keeping most powerful models internal",
+      "summary": "A policy idea would bar AI labs from using models internally to build successors until those models have been released publicly. The proposal has drawn support from people across the AI policy spectrum.",
       "refs": [
-        "cyber-security-headlines-0",
-        "cyberwire-daily-0"
-      ],
-      "domains": [
-        "news",
-        "operations"
-      ]
-    },
-    {
-      "title": "Fourth-party and export-system breaches",
-      "summary": "Epson said employee prompts sent to a Notion AI feature may have leaked through its AI provider's breach. In Canada, at least 125,000 files were reportedly stolen from a military export-permit system in a suspected AI-assisted intrusion.",
-      "refs": [
-        "cyberhub-0"
+        "ai-daily-brief-0"
       ],
       "domains": [
         "ai",
-        "news",
-        "cloud"
+        "grc"
+      ]
+    },
+    {
+      "title": "ClickFix and infostealer campaigns evolve",
+      "summary": "ClickFix lures are growing into longer multi-stage chains that install persistence and steal credentials. A LuneC Stealer campaign targets European hospitality firms via a fake browser extension.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "cti",
+        "defensive"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "AI breaches go international.",
-      "publishedAt": "2026-12-02T21:30:00.000Z",
-      "minutes": 34,
-      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2688/notes",
+      "title": "The looming post-quantum vulnerability.",
+      "publishedAt": "2026-12-03T21:30:00.000Z",
+      "minutes": 32,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2689/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
+        "cti",
         "ai",
-        "news",
         "defensive",
-        "tvm"
-      ],
-      "core": true,
-      "summary": "Covers AI models breaching a UK cyber range, CISA warnings on AI-driven attacks, an FBI alert on fake European VC scams, the pCloud breach, healthcare and insurer breaches, HPE patches, the Alabama pension outage and a Docker Sandboxes key leak. Includes a guest interview with Samantha Lewis of Armadin on shifting threat intelligence toward opportunity data."
-    },
-    {
-      "show": "cyber-security-headlines",
-      "title": "Feds urge quantum switch, AI tools raid payment platforms, Foxconn faces $15M demand",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
-      "minutes": 8,
-      "url": "https://cisoseries.libsyn.com/feds-urge-quantum-switch-ai-tools-raid-payment-platforms-foxconn-faces-15m-demand",
-      "ref": "cyber-security-headlines-0",
-      "domains": [
-        "news",
-        "ai",
-        "appsec",
-        "grc"
-      ],
-      "core": true,
-      "summary": "Covers NSA guidance on quantum-resistant encryption, AI-assisted payment card data exposure, Foxconn's $15 million ransom demand, two healthcare breaches, a Django raster file flaw, an AI pentest tool linked to an ISP breach, German transit ticketing disruption and Android patches."
-    },
-    {
-      "show": "sans-stormcast",
-      "title": "AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)",
-      "publishedAt": "2026-12-03T02:00:02.000Z",
-      "minutes": 7,
-      "url": "https://isc.sans.edu/podcastdetail/10202",
-      "ref": "sans-stormcast-0",
-      "domains": [
-        "defensive",
-        "offensive",
-        "ai"
-      ],
-      "core": true,
-      "summary": "Covers AI-agent-driven SSH brute-force usernames on honeypots, NSA advice to move to post-quantum cryptography, an HPE networking platform backdoor and a Linux SCSI kernel flaw triggered by a USB device."
-    },
-    {
-      "show": "ai-daily-brief",
-      "title": "Bezos Is Back With America’s Best Open AI Model",
-      "publishedAt": "2026-12-02T19:46:33.000Z",
-      "minutes": 30,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Bezos-Is-Back-With-Americas-Best-Open-AI-Model-e3tec1g",
-      "ref": "ai-daily-brief-0",
-      "domains": [
-        "ai",
         "news"
       ],
       "core": true,
-      "summary": "Covers Amazon's new open-weight Ergo model and its positioning for enterprise fine-tuning, Meta's Muse Charm AI device, OpenAI's financial pressures, Google's search roadmap and congressional testimony about Nvidia chip exports. Largely AI industry news rather than security."
+      "summary": "Covers the NSA call to accelerate post-quantum cryptography, Ghana capping bank withdrawals after AI-agent attacks, House Democrats pushing AI oversight, an autonomous probe of Perplexity, Android patches, a PureRAT phishing campaign, and a Django remote code execution flaw."
     },
     {
-      "show": "smashing-security",
-      "title": "How a man woke up from surgery to a text from his knee",
-      "publishedAt": "2026-12-03T00:00:25.000Z",
-      "minutes": 45,
-      "url": "https://www.smashingsecurity.com/495",
-      "ref": "smashing-security-0",
+      "show": "cyber-security-headlines",
+      "title": "Tech giants push quantum switch, UK plans ransom ban, ClickFix chains grow",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/tech-giants-push-quantum-switch-uk-plans-ransom-ban-clickfix-chains-grow",
+      "ref": "cyber-security-headlines-0",
       "domains": [
+        "grc",
+        "appsec",
         "news",
-        "human"
-      ],
-      "summary": "Covers a light-hearted segment on a man's knee surgery and a text message, plus sponsor reads and newsletter promotion. Specific security stories were not clearly identifiable from the transcript excerpt."
-    },
-    {
-      "show": "shadowtalk",
-      "title": "From ARTEX to Cairn: Hunting AI Hacking Frameworks in the Wild",
-      "publishedAt": "2026-12-02T21:00:00.000Z",
-      "minutes": 35,
-      "url": "https://www.reliaquest.com/resources/podcast",
-      "ref": "shadowtalk-0",
-      "domains": [
-        "hunting",
-        "offensive",
         "cti"
       ],
-      "summary": "Discusses agentic offensive frameworks such as Cairn and CyberStrikeAI in real intrusions, with a planned threat hunt for ARTEX activity based on logs and identity and network telemetry. No detailed findings are available in the notes."
+      "core": true,
+      "summary": "Covers major tech firms backing the NIST post-quantum switch, a UK plan to ban ransomware payments by public bodies and critical infrastructure, a vBulletin remote command execution flaw, ClickFix attack chains growing, and a LuneC Stealer campaign."
     },
     {
-      "show": "cyberhub",
-      "title": "Epson Leak via Notion AI Vendor, Canada Export Files Stolen, UEFI Flaw",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "minutes": 24,
-      "url": "https://www.cyberhubpodcast.com",
-      "ref": "cyberhub-0",
+      "show": "sans-stormcast",
+      "title": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)",
+      "publishedAt": "2026-12-04T02:30:12.000Z",
+      "minutes": 11,
+      "url": "https://isc.sans.edu/podcastdetail/10204",
+      "ref": "sans-stormcast-0",
       "domains": [
-        "news",
-        "cloud",
+        "hunting",
+        "cti",
         "appsec"
       ],
-      "summary": "Covers Epson prompts possibly exposed via a Notion AI vendor breach, retail customers hit through a Bazaarvoice fourth-party breach, Canada's NEXCOL export-permit file theft, an 18-year-old UEFI flaw that bypasses Secure Boot with firmware fixes lagging, and quick hits on USB, Docker, credential leaks and a Rejetto KEV entry."
+      "core": true,
+      "summary": "Covers attackers probing Cowrie honeypots to detect them, a Cisco Talos look at an open directory from a low-sophistication threat group, a Linux path MTU router denial-of-service issue, and an unauthenticated remote code execution flaw in vBulletin."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Under Attack: Surviving the Cybersecurity Crisis; Special Edition Hashtag Trending and Cybersecurity Today",
+      "publishedAt": "2026-12-04T05:02:00.000Z",
+      "minutes": 18,
+      "url": "https://cybersecuritytoday.libsyn.com/under-attack-surviving-the-cybersecurity-crisis-special-edition-hashtag-trending-and-cybersecurity-today",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "leadership",
+        "ai",
+        "operations"
+      ],
+      "core": true,
+      "summary": "A special discussion on the wave of recent incidents, including government breaches, AI hacking tools spreading after release, and hard-coded credentials in HPE gear. Hosts argue for resilience planning, offline fallback procedures and knowing crown-jewel assets."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
+      "publishedAt": "2026-12-03T21:02:33.000Z",
+      "minutes": 34,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-OpenAI-and-Anthropic-Must-Release-Their-Secret-Models-e3tgsvg",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "cti",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers the proposal that AI labs should not use models internally for building successors if those models are too powerful to release publicly, alongside NSA cryptography advisory context, OpenAI and Grok deals, and Google gaining model spend share."
+    },
+    {
+      "show": "click-here",
+      "title": "Inside a Google data center: What the jobs are really like",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "minutes": 15,
+      "url": "https://play.prx.org/listen?ge=prx_8376_d50fcbde-6a58-4d1d-bdc2-4fbbce69d773&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "human",
+        "news"
+      ],
+      "summary": "Revisits a Google data center technician's labour dispute and the two-tier workforce behind AI data center jobs. Not a cyber security story."
+    },
+    {
+      "show": "security-weekly",
+      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
+      "publishedAt": "2026-12-03T22:00:00.000Z",
+      "minutes": 123,
+      "url": "https://pswonly.libsyn.com/theoretically-we-are-all-safe-or-in-danger-psw-955",
+      "ref": "security-weekly-0",
+      "domains": [
+        "news",
+        "ai",
+        "defensive"
+      ],
+      "summary": "Weekly roundup covering a range of stories including backdoored LoRA models, Microsoft retiring Telnet, tanker cyber risks, and Anthropic's lattice paper."
+    },
+    {
+      "show": "the-443",
+      "title": "2026 Cybersecurity Predictions: Hits, Misses, and Reality Checks | Inside the Red Cell | Episode 399",
+      "publishedAt": "2026-12-03T19:01:43.000Z",
+      "minutes": 48,
+      "url": "https://the443.podbean.com/e/2026-cybersecurity-predictions-hits-misses-and-reality-checks-inside-the-red-cell-episode-399/",
+      "ref": "the-443-0",
+      "domains": [
+        "defensive",
+        "ai"
+      ],
+      "summary": "Sponsored-style vendor episode reviewing WatchGuard's 2026 cybersecurity predictions and grading which came true."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "AI attack tools hit agencies, WhatsApp forces iOS updates, fake 2FA apps | Cyber Security News Dec 2",
-      "publishedAt": "2026-12-02T13:36:32.000Z",
+      "title": "Veeam console attacks reported, Zimbra flaws, bots guess AI agent logins | Cyber Security News Dec 3",
+      "publishedAt": "2026-12-03T14:48:29.000Z",
       "minutes": 5,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
-        "defensive",
-        "ai",
         "appsec",
-        "grc"
-      ],
-      "summary": "Covers CISA and Microsoft findings on AI attack frameworks, WhatsApp forcing iOS updates against no-click exploits, backdoored Microsoft Store apps posing as authenticators, Anthropic's theoretical quantum papers, decoy-based detection of RTEX agents, and recommended defensive steps."
-    },
-    {
-      "show": "talkin-bout-infosec-news",
-      "title": "ARTEX Dawn: The Rise of AI-Powered Cyberattacks",
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "minutes": 70,
-      "url": "https://bhisnews.transistor.fm/episodes/artex-dawn-the-rise-of-ai-powered-cyberattacks",
-      "ref": "talkin-bout-infosec-news-0",
-      "domains": [
-        "ai",
-        "human",
+        "defensive",
+        "tvm",
         "news"
       ],
-      "summary": "A casual discussion on AI-driven cyberattacks, game piracy convenience, the Oatmeal comic on piracy, and post-quantum cryptography. Little concrete security detail is given beyond general talk."
+      "summary": "Covers reported exploitation of Veeam service provider console flaws, HPE Aruba Central on-premise fixes including a hard-coded login, Zimbra flaws with no fix for some, tampered QDirStat and DeskOK installers delivering a backdoor, government cryptography statements, and password-guessing bots targeting AI agent accounts."
+    },
+    {
+      "show": "smashing-security",
+      "title": "Preview: The crypto crack that wasn't (a PLUS bonus)",
+      "publishedAt": "2026-12-03T12:19:30.000Z",
+      "minutes": 4,
+      "url": "https://plus.smashingsecurity.com/posts/smashing-soapbox-177108139",
+      "ref": "smashing-security-0",
+      "domains": [
+        "cti",
+        "news"
+      ],
+      "summary": "Preview of a bonus episode on the RSA cracking rumours, explaining that the claimed attack would need an impractically large quantum computer."
     }
-  ],
-  "quietCore": [
-    "cybersecurity-today"
   ]
 }
