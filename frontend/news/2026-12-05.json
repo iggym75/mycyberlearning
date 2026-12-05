@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:40:04.578Z",
+  "windowHours": 25,
+  "headline": "Rogue Entra devices, Chrome P256 cert cutoff, and AI pushing crypto and offense timelines",
+  "overview": "Today's shows lean on three themes: attackers abusing trusted identity and update channels, AI shortening timelines for offense, and a fast-moving post-quantum cryptography push following an NSA advisory. Operational technology and critical infrastructure risks also featured heavily, from refrigeration controllers to water utilities.",
+  "topStories": [
+    {
+      "title": "Post-quantum cryptography urgency rises after NSA advisory",
+      "summary": "The NSA urged faster migration to post-quantum cryptography after AI labs disclosed cryptographic weaknesses, though officials stressed no immediate widespread threat. Chrome will stop trusting P256 certificates from March 15, and major vendors are accelerating their timelines.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cyberwire-daily-1",
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "grc",
+        "defensive",
+        "news"
+      ]
+    },
+    {
+      "title": "Rogue devices in Microsoft Entra ID used to keep access to Microsoft 365",
+      "summary": "Attackers phished Microsoft 365 users via device code authentication and registered rogue devices, obtaining tokens that survive password resets. Huntress counted 305 organizations affected in November, and defenders are advised to block device code sign-in and audit for rogue devices.",
+      "refs": [
+        "cyberwire-daily-1",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "defensive",
+        "offensive",
+        "tvm"
+      ]
+    },
+    {
+      "title": "AI reshaping offense and defense: pen-test frameworks and frontier model capability",
+      "summary": "A UK AI Security Institute test saw an OpenAI model compromise a hardened simulated network with no planted attack path, though misconfiguration and disabled safeguards were key caveats. CISA reportedly reported agentic offensive frameworks hitting federal agencies, with breaches said to be rising sharply.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "ai-daily-brief-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "ai",
+        "offensive",
+        "news"
+      ]
+    },
+    {
+      "title": "Operational technology and refrigeration controller vulnerabilities",
+      "summary": "Researchers at Clarity found weak authentication and command injection in Danfoss refrigeration controllers, with thousands still exposed online. A guest on Cybersecurity Today argued AI tools introduced into OT networks pose a larger risk than outside attackers, and that small water utilities are badly under-resourced.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "icsot",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Vulnerability disclosure timelines shrink",
+      "summary": "Google Project Zero is moving toward 30-day disclosure and dropping patch soak time, citing LLM-driven bug discovery and collision risk. The shift pushes vendors to shorten every stage of patch delivery.",
+      "refs": [
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "appsec",
+        "leadership"
+      ]
+    },
+    {
+      "title": "Exploited flaws in management and backup software",
+      "summary": "Critical Veeam service provider console bugs are under active attack, and a flaw in a cPanel backup plugin is being exploited. TeamCity has a critical flaw letting attackers take over build agents, with exploitation attempts reported.",
+      "refs": [
+        "cyberwire-daily-1",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "tvm",
+        "appsec",
+        "defensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Chilling vulnerabilities in the cold chain. [Research Saturday]",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "minutes": 17,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/452/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "icsot",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Research Saturday interview with Clarity's Sean Tufts on vulnerabilities in Danfoss refrigeration controllers, including a predictable access code and command injection. The discussion covers disclosure, exposure, and the gap between corporate control and on-site oversight."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "A chip off the old supply chain.",
+      "publishedAt": "2026-12-04T21:30:00.000Z",
+      "minutes": 27,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2690/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "grc",
+        "tvm",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers NVIDIA export-control hearings, the UK ransom payment ban, Chrome's P256 cutoff, Entra device abuse, a Chinese-speaking espionage campaign, the SIVA takedown, Veeam exploitation, and EU pressure on Meta over scam ads. Includes an interview with Project Zero's Natalie Silvanovich on faster patching."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "The Department of Know: Did AI break encryption this week?",
+      "publishedAt": "2026-12-04T21:56:00.000Z",
+      "minutes": 34,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-did-ai-break-encryption-this-week",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "grc",
+        "ai",
+        "offensive",
+        "news"
+      ],
+      "core": true,
+      "summary": "Panel discussion on the UK ransomware payment ban, AI-built attack tooling, an OpenAI model's network test, NSA warnings on AI pen-test frameworks, and the post-quantum cryptography advisory. Panelists stress measured response and vendor procurement."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "The biggest AI threat to critical infrastructure is the one we invited in | Chris Grove, Nozomi Networks",
+      "publishedAt": "2026-12-05T02:11:00.000Z",
+      "minutes": 40,
+      "url": "https://cybersecuritytoday.libsyn.com/the-biggest-ai-threat-to-critical-infrastructure-is-the-one-we-invited-in-chris-grove-nozomi-networks",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "icsot",
+        "ai",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "Interview with Nozomi Networks' Chris Grove on AI risk in OT environments, small utility resourcing, and the consequences of loss of control. He argues the greatest threat is AI tools we deliberately connect."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "What the NSA’s Warning About AI and Encryption Actually Means",
+      "publishedAt": "2026-12-04T21:58:33.000Z",
+      "minutes": 32,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "news",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers DeepSeek's risk framework for open-weight releases, funding and revenue news for coding agents and OpenAI, the Meta-Apple thaw, and the NSA cryptography advisory. Also reports on the Senate hearing with NVIDIA's Jensen Huang on chip smuggling, which yielded few concrete answers."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+      "publishedAt": "2026-12-04T22:00:00.000Z",
+      "minutes": 34,
+      "url": "https://hntvaudio.libsyn.com/qr-porn-microsoft-releak-pluto-claude-patch-times-larks-tongues-aaran-leyland-swn-639",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Episode description only, listing topics such as QR-code abuse, Microsoft issues, and patch timing. The notes give no detail beyond the topic list."
+    },
+    {
+      "show": "cyberhub",
+      "title": "2026 Cybersecurity Year in Review + My 2027 Prediction",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "minutes": 29,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "leadership",
+        "ai",
+        "news"
+      ],
+      "summary": "Year-in-review special covering the Stryker Intune wipe, agentic AI ransomware, security product vulnerabilities, and vendor consolidation. Presenter also offers a 2027 prediction. Sponsored content not included."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Rogue Entra devices, Acronis plugin exploited, TeamCity takeover | Cyber Security News Dec 4",
+      "publishedAt": "2026-12-04T15:06:49.000Z",
+      "minutes": 5,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "tvm",
+        "appsec"
+      ],
+      "summary": "Daily brief covering rogue Entra devices, an exploited cPanel backup plugin, a TeamCity build agent takeover, forwarded phishing bypassing gateways, a Linux IPv6 fragment firewall bypass, and tracking code leaking Social Security numbers from bank forms."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast"
+  ]
+}
