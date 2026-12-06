@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T08:33:38.083Z",
+  "windowHours": 24,
+  "headline": "Orbital data centres hype meets a run of high-profile outages and resilience concerns",
+  "overview": "This episode of T-Minus, a space-cyber briefing, is a roundtable discussion rather than a news roundup. The hosts question how realistic orbital data centres are, arguing that satellite communication throughput and thermal physics remain serious obstacles. They also discuss a recent string of US outages and the broader trade-off between efficiency and resilience.",
+  "topStories": [
+    {
+      "title": "Skepticism over orbital data centres",
+      "summary": "The panel says some industry figures are optimistic about prototypes by 2027, but they doubt the technology will be useful soon. They point to satellite-to-ground throughput far below what AI workloads need, and to thermal challenges raised by commentators.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "cloud",
+        "engineering"
+      ]
+    },
+    {
+      "title": "Recent outages fuel anxiety and a push for resilience",
+      "summary": "The hosts discuss a cluster of recent US outages affecting major firms and the FAA, along with concern about AI-driven vulnerability discovery and overstretched patching and incident response teams. They argue that prioritising efficiency over resilience and weakening engineering expertise have left systems fragile, though outages are reportedly becoming less frequent but larger when they happen.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "operations",
+        "defensive",
+        "leadership"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Data centers in space. [T-Minus: Space-Cyber Briefing]",
+      "publishedAt": "2026-12-06T06:00:00.000Z",
+      "minutes": 35,
+      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "cloud",
+        "operations",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "A T-Minus roundtable on orbital data centres and the viability of the technology, followed by a discussion of recent US outages and the resilience-versus-efficiency debate. The episode also contains sponsor content, which is not summarised here."
+    }
+  ],
+  "quietCore": [
+    "cyber-security-headlines",
+    "sans-stormcast",
+    "cybersecurity-today",
+    "ai-daily-brief"
+  ]
+}
