@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:34:45.916Z",
+  "windowHours": 25,
+  "headline": "Encryption scare, Keycloak honeypot results and supply-chain compromises dominate",
+  "overview": "Today's news is led by the cryptography debate, where Anthropic and OpenAI say AI-found flaws are not an immediate threat, while Google sets a 2027 deadline for trusting one elliptic curve certificate key type. Several breaches and attacks also featured, including Greece's tax portal outage, a Mixpanel intrusion and a government agency attack in Texas.",
+  "topStories": [
+    {
+      "title": "AI-found cryptography flaws spark alarm but no immediate threat",
+      "summary": "Anthropic and OpenAI jointly said weaknesses their AI found in cryptography are not an immediate threat to today's encryption. Google will stop trusting P-256 certificate authority keys in Chrome from March 2027, and the UK's National Cyber Security Centre said the findings do affect some current algorithms.",
+      "refs": [
+        "cybersecurity-today-0",
+        "sans-stormcast-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "cloud",
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Attackers rapidly exploit OpenEMR medical records platform",
+      "summary": "Attacks on the open-source OpenEMR health records platform began within a day of disclosure, with attackers trying to steal database credentials and plant web shells. None of the OpenEMR CVEs were listed in CISA's known exploited vulnerabilities catalog as of November 30.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "Supply-chain compromise of G.SKILL memory utility",
+      "summary": "A Trojan version of an RGB memory lighting utility was offered for download on the official G.SKILL website, and the tool has since been removed without an official explanation. A honeypot for Keycloak saw widespread generic scanning but no Java exploit attempts.",
+      "refs": [
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "defensive",
+        "hunting",
+        "appsec"
+      ]
+    },
+    {
+      "title": "Italian spyware disguised as a signal checker on App Store",
+      "summary": "Spyware called Ultramob was hidden in an App Store app posing as a phone signal checker for over six months. It only activated after a victim entered a code, and could access the microphone, location, contacts and WhatsApp chats.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "offensive",
+        "news",
+        "privacy"
+      ]
+    },
+    {
+      "title": "Breaches and attacks at Greece, Mixpanel, DoorDash, Monash IVF and Texas agency",
+      "summary": "Greece took its tax portal offline after a cyberattack on a core government system. Analytics firm Mixpanel disclosed a breach via a third-party open-source flaw, DoorDash said attackers stole customer names, phone numbers and addresses, Australian fertility provider Monash IVF reported patient health data stolen, and Texas's environmental agency had outages from an attack.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "operations",
+        "privacy"
+      ]
+    },
+    {
+      "title": "UK moves to ban ransomware payments by public bodies",
+      "summary": "Britain announced a ban on hospitals, schools, councils and critical infrastructure paying ransomware gangs, and will require medium and large private firms to report attacks. Officials say ransomware costs the UK around 15 billion pounds a year.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "grc",
+        "news",
+        "defensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyber-security-headlines",
+      "title": "Greece tax site outage, UK rep AI rejection, Mixpanel security breach",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/greece-tax-site-outage-uk-rep-ai-rejection-mixpanel-security-breach",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "operations",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the Greek tax portal outage after a cyberattack, the UK business secretary rejecting a new AI law, a Russian nuclear research explosion unrelated to hacking, the Mixpanel breach, the Texas environmental agency attack, the DoorDash data theft and the Monash IVF breach."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
+      "publishedAt": "2026-12-07T02:15:11.000Z",
+      "minutes": 8,
+      "url": "https://isc.sans.edu/podcastdetail/10206",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "hunting",
+        "defensive",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Reports a Keycloak honeypot that saw generic scanning but no exploit attempts against the Java vulnerability, a trojanised G.SKILL utility, and Chrome and OpenSSH cryptographic changes."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Anthropic and OpenAI say encryption isn't broken, Italian spyware hides on App Store for six months, Britain bans ransomware payments",
+      "publishedAt": "2026-12-07T02:14:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/anthropic-and-openai-say-encryption-isnt-broken-italian-spyware-hides-on-app-store-for-six-months-britain-bans-ransomware-payments",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "cloud",
+        "appsec",
+        "offensive",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers AI-found cryptography flaws, OpenEMR exploitation, Italian spyware on the App Store, EU findings against Meta over scam ads and the UK ransomware payment ban. Note that the host also mentions a sponsored or self-promotional item about his own testimony."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "15 Ways to Do More With AI Right Now",
+      "publishedAt": "2026-12-06T14:23:06.000Z",
+      "minutes": 25,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "career"
+      ],
+      "core": true,
+      "summary": "A non-security episode offering fifteen practical tips for getting more from AI tools, such as revisiting older use cases, using coding interfaces and running context audits. Mostly sponsor-supported, with no security news."
+    },
+    {
+      "show": "shared-security",
+      "title": "Character.AI Bankruptcy: Who Owns Your Most Private Chats?",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "minutes": 16,
+      "url": "https://sharedsecurity.net/2026/12/07/character-ai-bankruptcy-who-owns-your-most-private-chats/",
+      "ref": "shared-security-0",
+      "domains": [
+        "privacy",
+        "ai",
+        "grc"
+      ],
+      "summary": "Discusses what happens to private chat data held by AI chatbot companies if they go bankrupt, using Character.AI's Chapter 11 case as the example, and the need for protections around such data."
+    }
+  ],
+  "quietCore": [
+    "cyberwire-daily"
+  ]
+}
