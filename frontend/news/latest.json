@@ -1,162 +1,189 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T08:34:45.916Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T08:35:24.465Z",
   "windowHours": 25,
-  "headline": "Encryption scare, Keycloak honeypot results and supply-chain compromises dominate",
-  "overview": "Today's news is led by the cryptography debate, where Anthropic and OpenAI say AI-found flaws are not an immediate threat, while Google sets a 2027 deadline for trusting one elliptic curve certificate key type. Several breaches and attacks also featured, including Greece's tax portal outage, a Mixpanel intrusion and a government agency attack in Texas.",
+  "headline": "AI reshapes encryption fight, agentic attacks, and LG and TeamViewer incidents",
+  "overview": "AI-driven research into cryptographic weaknesses dominated the day, with OpenAI and Anthropic disclosing findings to the US government and the NSA weighing tighter controls on AI cryptography work. Attackers using AI to speed up intrusions and exploit flaws remained a common thread, alongside a cyberattack that halted LG Energy Solution's plants and a critical TeamViewer patch.",
   "topStories": [
     {
-      "title": "AI-found cryptography flaws spark alarm but no immediate threat",
-      "summary": "Anthropic and OpenAI jointly said weaknesses their AI found in cryptography are not an immediate threat to today's encryption. Google will stop trusting P-256 certificate authority keys in Chrome from March 2027, and the UK's National Cyber Security Centre said the findings do affect some current algorithms.",
+      "title": "AI-found cryptographic weaknesses and NSA restrictions",
+      "summary": "OpenAI and Anthropic said unreleased models separately found weaknesses in the mathematics behind some widely used cryptography, reporting them to Washington. The NSA is reportedly considering tighter rules on AI cryptography research, including security clearances and early review of findings, while the labs say the flaws pose no immediate public threat and are accelerating their post-quantum…",
       "refs": [
-        "cybersecurity-today-0",
-        "sans-stormcast-0",
-        "cyber-security-headlines-0"
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "ai-daily-brief-0"
       ],
       "domains": [
+        "ai",
         "cloud",
+        "grc"
+      ]
+    },
+    {
+      "title": "AI-accelerated attacks against government and infrastructure",
+      "summary": "Reports say China-linked hackers used an open source AI agent framework to breach US agency networks, including the CIA, FBI and Agriculture Department, reportedly without touching classified systems. The FBI warned of automated, superhuman-speed attacks on critical infrastructure, and the UK's MI6 chief said AI is supercharging sabotage and Russian cognitive warfare.",
+      "refs": [
+        "cyberwire-daily-0",
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "offensive",
         "news",
         "defensive"
       ]
     },
     {
-      "title": "Attackers rapidly exploit OpenEMR medical records platform",
-      "summary": "Attacks on the open-source OpenEMR health records platform began within a day of disclosure, with attackers trying to steal database credentials and plant web shells. None of the OpenEMR CVEs were listed in CISA's known exploited vulnerabilities catalog as of November 30.",
+      "title": "LG Energy Solution cyberattack",
+      "summary": "LG Energy Solution shut down its networks after a cyberattack and has restarted 10 of its 15 plants, with the rest to reopen in phases. Its affiliate LG CNS reported suspected intrusions into cloud PC systems used by other LG affiliates, though the two incidents have not been linked.",
       "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "appsec",
-        "offensive",
-        "operations"
-      ]
-    },
-    {
-      "title": "Supply-chain compromise of G.SKILL memory utility",
-      "summary": "A Trojan version of an RGB memory lighting utility was offered for download on the official G.SKILL website, and the tool has since been removed without an official explanation. A honeypot for Keycloak saw widespread generic scanning but no Java exploit attempts.",
-      "refs": [
-        "sans-stormcast-0"
-      ],
-      "domains": [
-        "defensive",
-        "hunting",
-        "appsec"
-      ]
-    },
-    {
-      "title": "Italian spyware disguised as a signal checker on App Store",
-      "summary": "Spyware called Ultramob was hidden in an App Store app posing as a phone signal checker for over six months. It only activated after a victim entered a code, and could access the microphone, location, contacts and WhatsApp chats.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "offensive",
-        "news",
-        "privacy"
-      ]
-    },
-    {
-      "title": "Breaches and attacks at Greece, Mixpanel, DoorDash, Monash IVF and Texas agency",
-      "summary": "Greece took its tax portal offline after a cyberattack on a core government system. Analytics firm Mixpanel disclosed a breach via a third-party open-source flaw, DoorDash said attackers stole customer names, phone numbers and addresses, Australian fertility provider Monash IVF reported patient health data stolen, and Texas's environmental agency had outages from an attack.",
-      "refs": [
-        "cyber-security-headlines-0"
+        "cyber-security-headlines-0",
+        "cyberwire-daily-0"
       ],
       "domains": [
         "news",
         "operations",
-        "privacy"
+        "icsot"
       ]
     },
     {
-      "title": "UK moves to ban ransomware payments by public bodies",
-      "summary": "Britain announced a ban on hospitals, schools, councils and critical infrastructure paying ransomware gangs, and will require medium and large private firms to report attacks. Officials say ransomware costs the UK around 15 billion pounds a year.",
+      "title": "Critical TeamViewer and Exchange vulnerabilities",
+      "summary": "TeamViewer urged customers to patch a maximum-severity flaw in its Remote client that allows unauthenticated remote code execution, with no exploitation seen yet and server-side blocks added for unpatched devices. Microsoft issued emergency mitigations for an actively exploited Exchange zero-day that enables cross-site scripting through crafted emails, with Exchange 2016 and 2019 lacking patches.",
       "refs": [
-        "cybersecurity-today-0"
+        "cyber-security-headlines-0",
+        "cyberwire-daily-0",
+        "sans-stormcast-0"
       ],
       "domains": [
-        "grc",
-        "news",
+        "tvm",
+        "appsec",
         "defensive"
+      ]
+    },
+    {
+      "title": "HashiCorp release keys stolen via malicious dependencies",
+      "summary": "Attackers used malicious dependencies and GitHub Actions workflows to steal CI/CD secrets from HashiCorp-related repositories, exposing release signing keys for Terraform and Vault. Researchers found no malicious code in official releases or default branches.",
+      "refs": [
+        "sans-stormcast-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "appsec",
+        "engineering"
+      ]
+    },
+    {
+      "title": "FBI-led scam centre disruption",
+      "summary": "An FBI-led operation with Thai police and other partners led to 54 arrests in Thailand and Taiwan and froze $8.6 million in cryptocurrency, affecting scam compound infrastructure across the region.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "cti"
       ]
     }
   ],
   "episodes": [
     {
+      "show": "cyberwire-daily",
+      "title": "Cracking the code of conduct.",
+      "publishedAt": "2026-12-07T21:30:00.000Z",
+      "minutes": 30,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2691/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "ai",
+        "news",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers the AI-enabled cryptography findings and NSA response, Chinese hackers using an AI framework against US agencies, Russian cognitive warfare warnings, the TeamViewer and Exchange flaws, the LG and South African port attacks, and a funding roundup. The interview with Booz Allen's Aaron Sant-Miller on countering AI attackers was sponsored content."
+    },
+    {
       "show": "cyber-security-headlines",
-      "title": "Greece tax site outage, UK rep AI rejection, Mixpanel security breach",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "title": "NSA weighs AI crypto limits, LG Energy Solution resumes production, TeamViewer patches critical flaw",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
       "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/greece-tax-site-outage-uk-rep-ai-rejection-mixpanel-security-breach",
+      "url": "https://cisoseries.libsyn.com/nsa-weighs-ai-crypto-limits-lg-energy-solution-resumes-production-teamviewer-patches-critical-flaw",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "operations",
-        "privacy"
+        "cloud",
+        "tvm"
       ],
       "core": true,
-      "summary": "Covers the Greek tax portal outage after a cyberattack, the UK business secretary rejecting a new AI law, a Russian nuclear research explosion unrelated to hacking, the Mixpanel breach, the Texas environmental agency attack, the DoorDash data theft and the Monash IVF breach."
+      "summary": "Brief roundup covering NSA weighing AI cryptography limits, OpenAI and Anthropic encryption findings, MiniMax restricting crypto analysis features, LG Energy Solution's partial restart, the TeamViewer patch, an FBI scam centre operation and the HashiCorp key exposure."
     },
     {
       "show": "sans-stormcast",
-      "title": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)",
-      "publishedAt": "2026-12-07T02:15:11.000Z",
-      "minutes": 8,
-      "url": "https://isc.sans.edu/podcastdetail/10206",
+      "title": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
+      "publishedAt": "2026-12-08T02:00:02.000Z",
+      "minutes": 7,
+      "url": "https://isc.sans.edu/podcastdetail/10208",
       "ref": "sans-stormcast-0",
       "domains": [
-        "hunting",
-        "defensive",
-        "appsec"
-      ],
-      "core": true,
-      "summary": "Reports a Keycloak honeypot that saw generic scanning but no exploit attempts against the Java vulnerability, a trojanised G.SKILL utility, and Chrome and OpenSSH cryptographic changes."
-    },
-    {
-      "show": "cybersecurity-today",
-      "title": "Anthropic and OpenAI say encryption isn't broken, Italian spyware hides on App Store for six months, Britain bans ransomware payments",
-      "publishedAt": "2026-12-07T02:14:00.000Z",
-      "minutes": 15,
-      "url": "https://cybersecuritytoday.libsyn.com/anthropic-and-openai-say-encryption-isnt-broken-italian-spyware-hides-on-app-store-for-six-months-britain-bans-ransomware-payments",
-      "ref": "cybersecurity-today-0",
-      "domains": [
-        "cloud",
         "appsec",
-        "offensive",
-        "grc"
+        "defensive",
+        "tvm"
       ],
       "core": true,
-      "summary": "Covers AI-found cryptography flaws, OpenEMR exploitation, Italian spyware on the App Store, EU findings against Meta over scam ads and the UK ransomware payment ban. Note that the host also mentions a sponsored or self-promotional item about his own testimony."
+      "summary": "Discusses detecting SaaS services employees sign up for outside approval, using certificate transparency logs, the Exchange zero-day and Microsoft's mitigation guidance, the HashiCorp CI/CD secret theft, and silent memory-safety fixes in p7zip."
     },
     {
       "show": "ai-daily-brief",
-      "title": "15 Ways to Do More With AI Right Now",
-      "publishedAt": "2026-12-06T14:23:06.000Z",
-      "minutes": 25,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+      "title": "AI Reignites the Fight Over Who Controls Encryption",
+      "publishedAt": "2026-12-07T19:33:51.000Z",
+      "minutes": 29,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "career"
+        "grc",
+        "news"
       ],
       "core": true,
-      "summary": "A non-security episode offering fifteen practical tips for getting more from AI tools, such as revisiting older use cases, using coding interfaces and running context audits. Mostly sponsor-supported, with no security news."
+      "summary": "Covers the encryption debate reignited by AI, the labs' joint statement, the NSA reportedly pressing for a pause on sensitive cryptography research, and the FBI warning on AI-automated attacks. Much of the episode also covers unrelated AI industry news such as model releases and NVIDIA's governance issues."
     },
     {
-      "show": "shared-security",
-      "title": "Character.AI Bankruptcy: Who Owns Your Most Private Chats?",
-      "publishedAt": "2026-12-07T05:00:00.000Z",
-      "minutes": 16,
-      "url": "https://sharedsecurity.net/2026/12/07/character-ai-bankruptcy-who-owns-your-most-private-chats/",
-      "ref": "shared-security-0",
+      "show": "click-here",
+      "title": "ERASED: The man Beijing tried to delete",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "minutes": 35,
+      "url": "https://play.prx.org/listen?ge=prx_8376_4936542f-290e-47f8-9d80-c5f673046588&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
       "domains": [
         "privacy",
-        "ai",
-        "grc"
+        "news"
       ],
-      "summary": "Discusses what happens to private chat data held by AI chatbot companies if they go bankrupt, using Character.AI's Chapter 11 case as the example, and the need for protections around such data."
+      "summary": "A rebroadcast from an investigation into China's surveillance and censorship of Uyghurs, focusing on one entrepreneur's digital community. It does not cover current cyber security news."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 532: The LifeStance Breach",
+      "publishedAt": "2026-12-08T07:34:12.000Z",
+      "minutes": 53,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-532-the-lifestance-breach",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Weekly update that references a LifeStance breach, but the notes provided contain no detail on what the episode covers."
+    },
+    {
+      "show": "the-443",
+      "title": "2027 Cybersecurity Predictions: When AI Changes the Rules of the Game | Inside the Red Cell | Ep 400",
+      "publishedAt": "2026-12-07T18:01:57.000Z",
+      "minutes": 65,
+      "url": "https://the443.podbean.com/e/2027-cybersecurity-predictions-when-ai-changes-the-rules-of-the-game-inside-the-red-cell-ep-400/",
+      "ref": "the-443-0",
+      "domains": [
+        "ai",
+        "defensive"
+      ],
+      "summary": "Discusses WatchGuard's 2027 cyber security predictions, including AI-driven attack techniques and how defenders might respond. This episode is vendor-linked, so it is sponsored content."
     }
   ],
   "quietCore": [
-    "cyberwire-daily"
+    "cybersecurity-today"
   ]
 }
