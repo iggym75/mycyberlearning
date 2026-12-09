@@ -1,189 +1,217 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:35:24.465Z",
-  "windowHours": 25,
-  "headline": "AI reshapes encryption fight, agentic attacks, and LG and TeamViewer incidents",
-  "overview": "AI-driven research into cryptographic weaknesses dominated the day, with OpenAI and Anthropic disclosing findings to the US government and the NSA weighing tighter controls on AI cryptography work. Attackers using AI to speed up intrusions and exploit flaws remained a common thread, alongside a cyberattack that halted LG Energy Solution's plants and a critical TeamViewer patch.",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T08:35:21.916Z",
+  "windowHours": 24,
+  "headline": "State Department breach, Microsoft's record patch load, and attacks forcing major outages",
+  "overview": "A State Department payment system used by embassies was breached and taken offline, while several firms, including Woolworths, Munich Re and Agco, shut systems or services after attacks. Microsoft's December update fixed a record number of flaws, including an Exchange zero-day and an actively exploited Azure API Management bug, and Fortra revoked all Cobalt Strike licences after an AI-linked incident.",
   "topStories": [
     {
-      "title": "AI-found cryptographic weaknesses and NSA restrictions",
-      "summary": "OpenAI and Anthropic said unreleased models separately found weaknesses in the mathematics behind some widely used cryptography, reporting them to Washington. The NSA is reportedly considering tighter rules on AI cryptography research, including security clearances and early review of findings, while the labs say the flaws pose no immediate public threat and are accelerating their post-quantum…",
+      "title": "State Department overseas payment system breached",
+      "summary": "The SHIFTs system used by US embassies for diplomatic payroll, housing and school costs was compromised about two weeks ago and was still offline on Monday. A patch and workaround are keeping payments moving, and the attacker is unidentified.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Woolworths takes online shopping offline after second intrusion",
+      "summary": "Australia's largest supermarket group shut its website, loyalty program and Big W online services after spotting further unauthorised activity, days after a breach exposed data of up to 14 million customers. Stores remain open and it is unclear whether the two incidents are linked.",
       "refs": [
         "cyberwire-daily-0",
         "cyber-security-headlines-0",
-        "ai-daily-brief-0"
+        "cybersecurity-today-0"
       ],
       "domains": [
-        "ai",
-        "cloud",
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Microsoft December patch Tuesday fixes record flaws",
+      "summary": "Microsoft fixed around 1,541 vulnerabilities, a new record, with 105 rated critical. Two zero-days were under attack: an Outlook Web Access flaw on on-premise Exchange with no fix for Exchange 2016 and 2019, and an Azure API Management bug that exposed credentials, so customers should rotate secrets. Also fixed is an IIS memory leak that can expose web.config files.",
+      "refs": [
+        "sans-stormcast-0",
+        "cybersecurity-today-0",
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "defensive",
+        "appsec",
+        "tvm"
+      ]
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike licences after AI-linked attack",
+      "summary": "Fortra took the Cobalt Strike download server offline and revoked every licence key after what it called an AI-driven incident, releasing a replacement version. It reports no evidence of customer data loss, but has not explained how attackers got in.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Insurers and financial firms hit by outages and breaches",
+      "summary": "Munich Re took its internet-facing systems offline across group companies after attacks, Allstate's outage was described by its CEO as deliberate, and Canada's Interac disclosed an intrusion affecting fewer than 8,000 people. Ghana's central bank capped withdrawals after attacks on financial providers.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
         "grc"
       ]
     },
     {
-      "title": "AI-accelerated attacks against government and infrastructure",
-      "summary": "Reports say China-linked hackers used an open source AI agent framework to breach US agency networks, including the CIA, FBI and Agriculture Department, reportedly without touching classified systems. The FBI warned of automated, superhuman-speed attacks on critical infrastructure, and the UK's MI6 chief said AI is supercharging sabotage and Russian cognitive warfare.",
-      "refs": [
-        "cyberwire-daily-0",
-        "ai-daily-brief-0"
-      ],
-      "domains": [
-        "offensive",
-        "news",
-        "defensive"
-      ]
-    },
-    {
-      "title": "LG Energy Solution cyberattack",
-      "summary": "LG Energy Solution shut down its networks after a cyberattack and has restarted 10 of its 15 plants, with the rest to reopen in phases. Its affiliate LG CNS reported suspected intrusions into cloud PC systems used by other LG affiliates, though the two incidents have not been linked.",
+      "title": "Agco and Transnet disrupted by cyber attacks",
+      "summary": "Agco says attackers breached its PTX precision farming unit, leaving some facilities offline and expecting a material financial hit. South Africa's Transnet declared force majeure after malware forced its port terminal operating system offline.",
       "refs": [
         "cyber-security-headlines-0",
+        "cybersecurity-today-0",
         "cyberwire-daily-0"
       ],
       "domains": [
         "news",
-        "operations",
         "icsot"
-      ]
-    },
-    {
-      "title": "Critical TeamViewer and Exchange vulnerabilities",
-      "summary": "TeamViewer urged customers to patch a maximum-severity flaw in its Remote client that allows unauthenticated remote code execution, with no exploitation seen yet and server-side blocks added for unpatched devices. Microsoft issued emergency mitigations for an actively exploited Exchange zero-day that enables cross-site scripting through crafted emails, with Exchange 2016 and 2019 lacking patches.",
-      "refs": [
-        "cyber-security-headlines-0",
-        "cyberwire-daily-0",
-        "sans-stormcast-0"
-      ],
-      "domains": [
-        "tvm",
-        "appsec",
-        "defensive"
-      ]
-    },
-    {
-      "title": "HashiCorp release keys stolen via malicious dependencies",
-      "summary": "Attackers used malicious dependencies and GitHub Actions workflows to steal CI/CD secrets from HashiCorp-related repositories, exposing release signing keys for Terraform and Vault. Researchers found no malicious code in official releases or default branches.",
-      "refs": [
-        "sans-stormcast-0",
-        "cyber-security-headlines-0"
-      ],
-      "domains": [
-        "appsec",
-        "engineering"
-      ]
-    },
-    {
-      "title": "FBI-led scam centre disruption",
-      "summary": "An FBI-led operation with Thai police and other partners led to 54 arrests in Thailand and Taiwan and froze $8.6 million in cryptocurrency, affecting scam compound infrastructure across the region.",
-      "refs": [
-        "cyber-security-headlines-0"
-      ],
-      "domains": [
-        "news",
-        "cti"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "Cracking the code of conduct.",
-      "publishedAt": "2026-12-07T21:30:00.000Z",
-      "minutes": 30,
-      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2691/notes",
+      "title": "When diplomacy goes offline.",
+      "publishedAt": "2026-12-08T21:30:00.000Z",
+      "minutes": 28,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2692/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "ai",
         "news",
-        "defensive"
+        "defensive",
+        "cloud",
+        "privacy"
       ],
       "core": true,
-      "summary": "Covers the AI-enabled cryptography findings and NSA response, Chinese hackers using an AI framework against US agencies, Russian cognitive warfare warnings, the TeamViewer and Exchange flaws, the LG and South African port attacks, and a funding roundup. The interview with Booz Allen's Aaron Sant-Miller on countering AI attackers was sponsored content."
+      "summary": "Covers the State Department payment breach, Fortra's Cobalt Strike revocation, the Azure flaw, Woolworths, the DoorDash data claims, Greek government attacks, a macOS session-hijacking trojan and an SMS blaster case, plus an industry voices segment on AI and backup recovery. Includes a sponsor segment that was ignored."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "NSA weighs AI crypto limits, LG Energy Solution resumes production, TeamViewer patches critical flaw",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/nsa-weighs-ai-crypto-limits-lg-energy-solution-resumes-production-teamviewer-patches-critical-flaw",
+      "title": "State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "minutes": 6,
+      "url": "https://cisoseries.libsyn.com/state-department-payment-system-hacked-woolworths-shuts-online-shopping-agco-hack-hits-bottom-line",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "cloud",
-        "tvm"
+        "icsot",
+        "grc"
       ],
       "core": true,
-      "summary": "Brief roundup covering NSA weighing AI cryptography limits, OpenAI and Anthropic encryption findings, MiniMax restricting crypto analysis features, LG Energy Solution's partial restart, the TeamViewer patch, an FBI scam centre operation and the HashiCorp key exposure."
+      "summary": "Brief headlines on the State Department hack, Woolworths' further shutdown, Agco's PTX impact, an open-weight model matching frontier models on simulated network attacks, Transnet's force majeure, a Paris clinic cancelling operations and competing Nestle breach claims."
     },
     {
       "show": "sans-stormcast",
-      "title": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)",
-      "publishedAt": "2026-12-08T02:00:02.000Z",
-      "minutes": 7,
-      "url": "https://isc.sans.edu/podcastdetail/10208",
+      "title": "Microsoft Patch Tuesday; IIS2Bleed HTTP.sys Memory Leak; Linux TCP Port Hijack (Dec 09th, 2026)",
+      "publishedAt": "2026-12-09T02:00:02.000Z",
+      "minutes": 11,
+      "url": "https://isc.sans.edu/podcastdetail/10210",
       "ref": "sans-stormcast-0",
       "domains": [
-        "appsec",
         "defensive",
+        "appsec",
         "tvm"
       ],
       "core": true,
-      "summary": "Discusses detecting SaaS services employees sign up for outside approval, using certificate transparency logs, the Exchange zero-day and Microsoft's mitigation guidance, the HashiCorp CI/CD secret theft, and silent memory-safety fixes in p7zip."
+      "summary": "Walks through Microsoft's large patch Tuesday, including exploited Exchange and Azure bugs, Hyper-V criticals and the IIS memory leak that can expose web.config, plus a Linux IPv4/IPv6 port-hijack flaw allowing local interception."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Fortra revokes every Cobalt Strike licence, Munich Re goes offline after attacks, Microsoft patches record 1,541 flaws",
+      "publishedAt": "2026-12-09T02:35:00.000Z",
+      "minutes": 16,
+      "url": "https://cybersecuritytoday.libsyn.com/fortra-revokes-every-cobalt-strike-licence-munich-re-goes-offline-after-attacks-microsoft-patches-record-1541-flaws",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "grc",
+        "appsec",
+        "tvm"
+      ],
+      "core": true,
+      "summary": "Sector-by-sector roundup covering Munich Re, Principal Financial, Allstate, Interac, Ghana's withdrawal limits, Agco, Nestle, Woolworths and Australia Post, the Exchange zero-day, Fortra, and Microsoft's record patch release."
     },
     {
       "show": "ai-daily-brief",
-      "title": "AI Reignites the Fight Over Who Controls Encryption",
-      "publishedAt": "2026-12-07T19:33:51.000Z",
-      "minutes": 29,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
+      "title": "Apparently Anthropic Just Solved Math",
+      "publishedAt": "2026-12-08T22:28:22.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Apparently-Anthropic-Just-Solved-Math-e3trf2i",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "grc",
         "news"
       ],
       "core": true,
-      "summary": "Covers the encryption debate reignited by AI, the labs' joint statement, the NSA reportedly pressing for a pause on sensitive cryptography research, and the FBI warning on AI-automated attacks. Much of the episode also covers unrelated AI industry news such as model releases and NVIDIA's governance issues."
+      "summary": "Focuses on a claim by an Anthropic mathematician that AI assistance produced proofs across many number theory problems, along with commentary on concentration of advanced AI access. Also covers the cancelled SpaceX-Tesla merger, White House AI policy turnover and a multi-company agent interoperability effort."
     },
     {
-      "show": "click-here",
-      "title": "ERASED: The man Beijing tried to delete",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "minutes": 35,
-      "url": "https://play.prx.org/listen?ge=prx_8376_4936542f-290e-47f8-9d80-c5f673046588&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
-      "ref": "click-here-0",
+      "show": "risky-business",
+      "title": "Risky Business #863 -- Live from the apocalypse",
+      "publishedAt": "2026-12-09T04:06:35.000Z",
+      "minutes": 63,
+      "url": "https://risky.biz/RB863/",
+      "ref": "risky-business-0",
       "domains": [
-        "privacy",
-        "news"
-      ],
-      "summary": "A rebroadcast from an investigation into China's surveillance and censorship of Uyghurs, focusing on one entrepreneur's digital community. It does not cover current cyber security news."
-    },
-    {
-      "show": "troy-hunt-weekly",
-      "title": "Weekly Update 532: The LifeStance Breach",
-      "publishedAt": "2026-12-08T07:34:12.000Z",
-      "minutes": 53,
-      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-532-the-lifestance-breach",
-      "ref": "troy-hunt-weekly-0",
-      "domains": [
-        "news"
-      ],
-      "summary": "Weekly update that references a LifeStance breach, but the notes provided contain no detail on what the episode covers."
-    },
-    {
-      "show": "the-443",
-      "title": "2027 Cybersecurity Predictions: When AI Changes the Rules of the Game | Inside the Red Cell | Ep 400",
-      "publishedAt": "2026-12-07T18:01:57.000Z",
-      "minutes": 65,
-      "url": "https://the443.podbean.com/e/2027-cybersecurity-predictions-when-ai-changes-the-rules-of-the-game-inside-the-red-cell-ep-400/",
-      "ref": "the-443-0",
-      "domains": [
+        "news",
         "ai",
+        "cti"
+      ],
+      "summary": "Episode summary notes only: discussion of AI-driven cryptography concerns, post-quantum transition, Woolworths' breach, Iran-linked targeting of utilities and DOJ guidance on corporate AI use. The notes are mostly topic lists rather than detailed reporting."
+    },
+    {
+      "show": "security-now",
+      "title": "SN 1108: P-256: An Obituary - Elliptic Curve Exposed",
+      "publishedAt": "2026-12-09T03:28:13.000Z",
+      "minutes": 163,
+      "url": "https://twit.tv/shows/security-now/episodes/1108",
+      "ref": "security-now-0",
+      "domains": [
+        "grc",
         "defensive"
       ],
-      "summary": "Discusses WatchGuard's 2027 cyber security predictions, including AI-driven attack techniques and how defenders might respond. This episode is vendor-linked, so it is sponsored content."
+      "summary": "Episode notes describe a discussion of the cryptography panic and a retired elliptic-curve algorithm, but give no specific technical detail beyond that."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "Agentic AI at Speed, Bad Lawyers, a conversation with Brent Midwood, and More - Brent Midwood - SWN #640",
+      "publishedAt": "2026-12-08T22:00:00.000Z",
+      "minutes": 39,
+      "url": "https://hntvaudio.libsyn.com/agentic-ai-at-speed-bad-lawyers-a-conversation-with-brent-midwood-and-more-brent-midwood-swn-640",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "ai",
+        "engineering"
+      ],
+      "summary": "Notes cover agentic AI security, access control and a legal segment, with a guest discussion on agentic AI risk. The notes give little specific detail; the segment is sponsored by Tanium."
+    },
+    {
+      "show": "cyberhub",
+      "title": "Exchange 0-Day With No Patch, HashiCorp Signing Keys Hit, AI SSO Hacks",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "minutes": 18,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "defensive",
+        "appsec",
+        "tvm"
+      ],
+      "summary": "Covers a zero-day in Exchange OWA with no patch, HashiCorp CI/CD and signing credentials reportedly stolen, AI-assisted campaigns against an SSO product, a TeamViewer CVSS 10.0 flaw and exploited Veeam console bugs. Mentions a sponsored-free discussion of patching versus freezing upgrades."
     }
-  ],
-  "quietCore": [
-    "cybersecurity-today"
   ]
 }
