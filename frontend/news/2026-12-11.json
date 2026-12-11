@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:37:34.727Z",
+  "windowHours": 25,
+  "headline": "IIS and ASP.NET RCE under mass exploitation; TURNTAG hits PLCs; unemployment portals hit",
+  "overview": "The dominant story is the critical pre-authentication flaw in the ASP.NET runtime affecting IIS servers, now being actively scanned and exploited, with an additional emergency Microsoft patch added. Operational technology is also in focus after the TURNTAG malware was found altering Rockwell PLC settings, and multiple US state unemployment portals were taken offline amid AI-assisted intrusions.",
+  "topStories": [
+    {
+      "title": "Critical ASP.NET flaw (NemesIIS) under active exploitation",
+      "summary": "A 9.8-rated pre-authentication remote code execution bug in the.NET ASP.NET compilation pipeline lets a single crafted HTTP request compromise IIS servers. Attackers began exploiting it within hours of disclosure, and a second emergency Microsoft patch followed for a related IIS issue. Defenders are advised to patch, rotate machine keys and assume compromise where unpatched.",
+      "refs": [
+        "cyber-security-headlines-1",
+        "sans-stormcast-0",
+        "sans-stormcast-1",
+        "cyberhub-0",
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "defensive"
+      ]
+    },
+    {
+      "title": "TURNTAG malware manipulates Rockwell PLCs",
+      "summary": "Dragos reports the TURNTAG malware, attributed to the Struvite group, altered alarm and safety settings on internet-exposed Rockwell controllers without exploits, disrupting US water utilities. Dragos has not corroborated any link to the Cyber Av3ngers persona.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cyberwire-daily-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "icsot",
+        "news"
+      ]
+    },
+    {
+      "title": "State unemployment portals hit by AI-driven attacks",
+      "summary": "Several US states, including Texas, Maryland and Wisconsin, took unemployment systems offline amid suspected AI-assisted intrusions involving fraudulent claims and changed banking details. Officials have not confirmed every outage stemmed from the attacks.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "cyber-security-headlines-1"
+      ],
+      "domains": [
+        "news",
+        "ai",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Fortinet and Cisco zero-days under active exploitation",
+      "summary": "Fortinet fixed a critical unauthenticated code execution flaw in FortiManager and FortiAnalyzer that is already being exploited, and Cisco disclosed an AsyncOS zero-day in secure email gateways that federal agencies were ordered to fix quickly.",
+      "refs": [
+        "cyberwire-daily-0",
+        "sans-stormcast-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "tvm"
+      ]
+    },
+    {
+      "title": "Chaos ransomware infrastructure dismantled",
+      "summary": "German and Ukrainian police arrested four suspects and seized extortion sites tied to the Chaos group, formerly known as Black Suit and Royal, linked to over 670 victims. Three further suspects remain at large.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "cti"
+      ]
+    },
+    {
+      "title": "Congressional scrutiny of FBI breaches",
+      "summary": "A House Judiciary incoming chair is pressing the FBI director to testify about a November intrusion into a federal criminal database and a September breach affecting FBI employee data.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "news",
+        "grc"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "IISn't looking good.",
+      "publishedAt": "2026-12-10T21:30:00.000Z",
+      "minutes": 28,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2694/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "icsot",
+        "appsec",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Covers the IIS flaw, TURNTAG PLC malware, AI-driven state portal intrusions, FBI breach oversight, the Chaos ransomware takedown, Fortinet and Cisco zero-days, and healthcare AI regulation. Includes an interview on outages and stressed IT infrastructure. Sponsor content ignored."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "TURNTAG targets PLCs, Texas and Maryland cyberattacks, Emperador's SystemKiller kills",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/turntag-targets-plcs-texas-and-maryland-cyberattacks-emperadors-systemkiller-kills",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "icsot",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers TURNTAG targeting Rockwell PLCs, Texas and Maryland unemployment site attacks, the SystemKiller tool used by ransomware group Imperador, a Bunnings data breach, Windows update Bluetooth and printing issues, and the Cisco gateway zero-day."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "UPDATE: Dozens of unemployment sites hit with attacks, ClickFix installs OpenCode AI agent, NemesIIS puts IIS servers at risk",
+      "publishedAt": "2026-12-10T12:16:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/update-dozens-of-unemployment-sites-hit-with-attacks-clickfix-installs-opencode-ai-agent-nemesiis-puts-iis-servers-at-risk",
+      "ref": "cyber-security-headlines-1",
+      "domains": [
+        "news",
+        "appsec",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Covers AI attacks on nine state unemployment systems, ClickFix delivering the OpenCode AI agent to cryptocurrency users, NemesIIS risk to IIS servers, the NVIDIA data leak attributed to a third-party supplier, and Hargreaves Lansdowne and International Bank of Commerce data theft."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)",
+      "publishedAt": "2026-12-11T02:00:03.000Z",
+      "minutes": 7,
+      "url": "https://isc.sans.edu/podcastdetail/10214",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "appsec",
+        "tvm",
+        "hunting"
+      ],
+      "core": true,
+      "summary": "Covers a new emergency Microsoft IIS-related patch and the Nemesis ASP.NET vulnerability, with advice to patch, rotate machine keys and assume compromise. Also flags an actively exploited FortiManager and FortiAnalyzer flaw."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Infocon Yellow; NemesIIS IIS RCE; Apache mod_http2 RCE; Ivanti ITSM RCE (Dec 10th, 2026)",
+      "publishedAt": "2026-12-10T10:35:11.000Z",
+      "minutes": 8,
+      "url": "https://isc.sans.edu/podcastdetail/10212",
+      "ref": "sans-stormcast-1",
+      "domains": [
+        "appsec",
+        "tvm",
+        "hunting"
+      ],
+      "core": true,
+      "summary": "Covers the IIS information leak and Nemesis RCE, elevated threat level, an Apache mod_http2 issue, and a critical Ivanti ITSM deserialization flaw, with mitigation suggestions."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Internet Wildfire",
+      "publishedAt": "2026-12-11T05:51:00.000Z",
+      "minutes": 28,
+      "url": "https://cybersecuritytoday.libsyn.com/internet-wildfire",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "grc",
+        "ai"
+      ],
+      "core": true,
+      "summary": "A conversation on the wave of major attacks, including insurance and banking disruptions, a card clearing intrusion in Europe, fraud advice for the public, debate over cryptography weakness reports, and AI-accelerated attacks on a fintech test. Discusses cyber insurance obligations and leadership support during incidents."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "I Made 47 Predictions About AI. Here’s How I Did",
+      "publishedAt": "2026-12-10T21:33:50.000Z",
+      "minutes": 35,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/I-Made-47-Predictions-About-AI--Heres-How-I-Did-e3tvr7c",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai"
+      ],
+      "core": true,
+      "summary": "A retrospective review of predictions about AI made a year earlier, graded by three AI judges, covering models, coding, enterprise adoption and markets. Not primarily security content."
+    },
+    {
+      "show": "click-here",
+      "title": "Why we no longer see the same Internet",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "minutes": 19,
+      "url": "https://play.prx.org/listen?ge=prx_8376_4e8c75d1-c920-4d80-a21c-b4b60486698e&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "human"
+      ],
+      "summary": "The episode notes say it revisits a conversation about the internet splintering into echo chambers and what drives that divide. No specific security news is covered."
+    },
+    {
+      "show": "security-weekly",
+      "title": "Are we still doing IIS? - PSW #956",
+      "publishedAt": "2026-12-10T22:00:00.000Z",
+      "minutes": 124,
+      "url": "https://pswonly.libsyn.com/are-we-still-doing-iis-psw-956",
+      "ref": "security-weekly-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "news"
+      ],
+      "summary": "Covers a range of security stories including a Cobalt Strike withdrawal, a Motorola pager and Meshtastic issue, OpenAI firmware scanning, Linux kernel fix volume, a Zoom codec RCE, and NemesIIS, among others."
+    },
+    {
+      "show": "cyberhub",
+      "title": "NemesIIS Exploited in Hours, Chinese AI Matches Mythos, Ivanti CVSS 10",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "minutes": 19,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "appsec",
+        "icsot",
+        "ai"
+      ],
+      "summary": "Covers the NemesIIS exploitation within hours, an Ivanti ITSM CVSS 10 bug probed a day after disclosure, an Anthropic restriction on cryptography-breaking research versus an open-weight model, the TURNTAG PLC malware, and the SystemKiller tool. Presented as a risk-focused briefing."
+    }
+  ]
+}
