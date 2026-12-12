@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T08:37:45.938Z",
+  "windowHours": 24,
+  "headline": "Exploited IIS flaws, AI-driven threats, and the push toward post-quantum crypto",
+  "overview": "Today's shows lead with an actively exploited Microsoft IIS vulnerability and a ClickFix-based intrusion campaign that used legitimate platforms to hide command-and-control traffic. Several episodes argue that AI is shrinking the time between disclosure and exploitation and making insider-style risk from AI agents more real. Debate over pausing or coordinating frontier AI development and the scramble to migrate to post-quantum cryptography also featured prominently.",
+  "topStories": [
+    {
+      "title": "Microsoft IIS flaws under active exploitation",
+      "summary": "Microsoft issued an out-of-band patch for an IIS flaw being exploited worldwide, days after fixing another exploited IIS bug. Defenders are advised to hunt for compromise and rotate exposed ASP.NET machine keys, since stolen keys can enable persistence.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "offensive"
+      ]
+    },
+    {
+      "title": "ClickFix lures and loader ecosystems",
+      "summary": "Researchers traced ClickFix social-engineering pages that trick users into pasting commands into the Run dialog. The chain used DLL side-loading and a legitimate messaging platform to hide C2 traffic, with a tunnel tool as the end goal. Related loader platforms were seen delivering multiple payloads, making attribution harder.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "offensive",
+        "hunting",
+        "cti"
+      ]
+    },
+    {
+      "title": "AI as attacker, attack surface and insider",
+      "summary": "Several guests argued AI is speeding up exploitation, with attackers not needing permission while defenders do. One guest framed AI agents as a new insider threat and urged defenders to use AI with full environmental context.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "ai",
+        "leadership",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Pausing or pacing frontier AI",
+      "summary": "AI labs leaders have moved from calls for a broad pause toward coordinated pacing, including waiting periods on recursive self-improvement and capability thresholds. Proposals include government-embedded evaluators and state-level bills, though the approach to China remains unresolved.",
+      "refs": [
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "ai",
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "Post-quantum migration and crypto agility",
+      "summary": "Commentators urged calm after recent cryptography news while pushing for faster post-quantum migration and crypto agility. Discussion covered restrictions on sharing AI-driven cryptographic research and the need to plan for transitions well before 2030.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "grc",
+        "architecture",
+        "ai"
+      ]
+    },
+    {
+      "title": "Government and critical infrastructure intrusions",
+      "summary": "Reports described intrusions affecting US Cyber Command networks, a Czech interior ministry shutdown, and a China-linked group exploiting SharePoint. Lawmakers heard warnings about AI-enabled attacks on operational technology, where few networks are actively monitored.",
+      "refs": [
+        "cyberwire-daily-1",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "icsot",
+        "cti"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "A payload for every occasion. [Research Saturday]",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "minutes": 24,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/453/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "offensive",
+        "hunting",
+        "cti"
+      ],
+      "core": true,
+      "summary": "Research episode on Romulus-linked ClickFix campaigns, detailing a PowerShell-driven chain using DLL side-loading and a legitimate messaging platform for C2, plus the Rambolas multi-payload platform. Recommendations include restricting PowerShell and training users on copy-paste lures."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "IISn't this getting old?",
+      "publishedAt": "2026-12-11T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2695/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "appsec",
+        "icsot",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the IIS exploitation, US Cyber Command intrusions, Czech government outages, a Senate hearing on AI cyber risk, the Avant breach, and Cryptomus rebranding. Also includes a retrospective interview with the ISC founder."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "The Department of Know: Keep calm and migrate to PQC",
+      "publishedAt": "2026-12-11T22:18:00.000Z",
+      "minutes": 30,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-keep-calm-and-migrate-to-pqc",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "icsot",
+        "grc",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Discusses a string of outages, AI-accelerated patch volume, Rockwell PLC malware, and post-quantum cryptography debate. Includes an interview-style segment with commentary from guests."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "The Insider Threat is Now AI: Risk comes from the agents we invited in",
+      "publishedAt": "2026-12-11T20:10:00.000Z",
+      "minutes": 43,
+      "url": "https://cybersecuritytoday.libsyn.com/the-insider-threat-is-now-ai-risk-comes-from-the-agents-we-invited-in",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "ai",
+        "leadership",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Long interview with a company chief innovation officer on AI agents as insider risk, AI-driven attacks, and secure coding. Recorded before recent AI-powered hacking surges, and includes some sponsored product discussion."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "An AI Pause Is Becoming a Real Possibility",
+      "publishedAt": "2026-12-11T22:03:58.000Z",
+      "minutes": 23,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "grc",
+        "news"
+      ],
+      "core": true,
+      "summary": "Traces the shifting debate on pausing frontier AI, from the 2023 open letter to recent lab proposals for pacing, waiting periods and perplexity thresholds. Also covers state bills and the growing discussion about coordinated slowdown."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "Wardogs, PDP-10, IIS, FBI, GitHub, Ivanti, Dr. GPT, Josh Marpet, and More - SWN #641",
+      "publishedAt": "2026-12-11T22:00:00.000Z",
+      "minutes": 37,
+      "url": "https://hntvaudio.libsyn.com/wardogs-pdp-10-iis-fbi-github-ivanti-dr-gpt-josh-marpet-and-more-swn-641",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Only the episode title and a show-notes pointer were supplied, with no detail on its stories, so the coverage it contains cannot be summarised."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast"
+  ]
+}
