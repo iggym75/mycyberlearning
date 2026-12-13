@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T08:33:57.413Z",
+  "windowHours": 24,
+  "headline": "Ten years of cyber law and policy; women pioneers of NSA computing",
+  "overview": "Today's CyberWire Daily marks its tenth anniversary with a look back at how cyber law and policy evolved from voluntary frameworks to mandatory rules, privacy patchworks and debates over AI and liability. T-Minus Space Cyber Briefing features a conversation with former NSA computer scientist Eileen Buckholtz about her book on the women who pioneered computing at the agency.",
+  "topStories": [],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "CyberWire Daily at 10: Policy and law developments over the last 10 years. [Special Edition]",
+      "publishedAt": "2026-12-13T06:00:00.000Z",
+      "minutes": 36,
+      "url": "https://thecyberwire.com/podcasts/special-edition/112/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "grc",
+        "privacy",
+        "ai"
+      ],
+      "core": true,
+      "summary": "A special tenth-anniversary episode reviewing cyber law and policy over the past decade, including major breaches, CISA, SEC disclosure rules, GDPR, US state privacy laws, cyber insurance, and the emerging debate over AI regulation and liability."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "The queens of code. [T-Minus: Space-Cyber Briefing]",
+      "publishedAt": "2026-12-13T06:00:00.000Z",
+      "minutes": 29,
+      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/736/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "career",
+        "stories",
+        "human"
+      ],
+      "core": true,
+      "summary": "An interview with former NSA computer scientist Eileen Buckholtz about her book on the women who pioneered computing at the NSA, including their early work on computers, word processing and cybersecurity, and advice on mentoring. The episode also includes a sponsor segment, which is not summarised."
+    }
+  ],
+  "quietCore": [
+    "cyber-security-headlines",
+    "sans-stormcast",
+    "cybersecurity-today",
+    "ai-daily-brief"
+  ]
+}
