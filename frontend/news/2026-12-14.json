@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T08:33:48.903Z",
+  "windowHours": 24,
+  "headline": "Microsoft IIS zero-days, US government breaches and state system outages dominate",
+  "overview": "The main story is the wave of Microsoft IIS exploitation, with a second emergency flaw added alongside the original, and attackers reportedly reaching US Cyber Command and several other federal bodies. State unemployment and payroll systems, a UK passport data exposure and a water utility campaign round out the day's core news.",
+  "topStories": [
+    {
+      "title": "Microsoft IIS zero-days under active exploitation",
+      "summary": "Attackers are exploiting the Nemesis IIS flaw, which has reportedly hit over 3,000 organisations, and Microsoft issued an emergency out-of-band patch for a second, related ASP.NET forms authentication bypass. Defenders need several separate updates, may need to restart servers, and should check for web shells and rotate machine keys since patching does not remove existing intrusions.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0",
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Federal and military networks reportedly breached",
+      "summary": "Reports say intruders reached two internal US Cyber Command networks, while the Pentagon describes its software work stoppage as planned upgrades. Other reported incidents include the CIA-linked OSINT system, the FBI crime database, the Treasury, an Air Force cloud platform and a State Department payment system, though most details remain unconfirmed.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "defensive",
+        "cti"
+      ]
+    },
+    {
+      "title": "State unemployment and payroll systems disrupted",
+      "summary": "Maryland declared a state of emergency after an attack on its unemployment portal, one of at least 17 state systems reportedly hit since December 4. A separate outage at CGI's payroll platform affected payments in several states, and CGI has not said how attackers got in.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "operations",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Passport and visa data exposure in UK and other border systems",
+      "summary": "A security researcher reportedly accessed personal passport and visa details tied to public figures after finding flaws in immigration systems in six countries, with the UK government investigating. The researcher said the work was a proof of concept rather than malicious.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "privacy",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Water utilities hit by Turntag campaign",
+      "summary": "Dragos attributes a July campaign against more than 100 US water utilities to a new group it tracks as Struvite, using the Turntag Python tool to alter controller settings over industrial protocols. Dragos did not link the activity to any country.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "icsot",
+        "cti",
+        "news"
+      ]
+    },
+    {
+      "title": "Data breaches at Avant, Ryanair and gift card provider Runa",
+      "summary": "Avant reported that a vendor login was abused to expose data on around 11 million people, Ryanair said about 500,000 passengers were affected through a payment provider breach, and UK gift card balances vanished after an incident at Runa.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "privacy",
+        "news"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyber-security-headlines",
+      "title": "Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/another-microsoft-iis-zero-day-dhs-admonishes-cisa-uk-passport-breach",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "appsec",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the Microsoft IIS emergency patch, a DHS inspector general report on CISA's testing of federal tools, the UK passport data exposure, the Czech interior ministry outage, gift card losses at Runa, a Windows Hello sign-in issue and the Ryanair payment provider breach. It also mentions Chinese-linked phishing using flood-themed lures in Nepal."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026)",
+      "publishedAt": "2026-12-14T02:00:02.000Z",
+      "minutes": 8,
+      "url": "https://isc.sans.edu/podcastdetail/10216",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "hunting",
+        "appsec",
+        "offensive"
+      ],
+      "core": true,
+      "summary": "Covers honeypot experiments that distracted AI-driven attack bots, the continued Nemesis attacks with the InfoCon level back at green, a command header technique used to run PowerShell, unpatched vulnerabilities in the orjson Python library, and five F5 BIG-IP updates including an actively exploited remote code execution flaw."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Attackers breach US Cyber Command, NemesIIS hits 3,000 organizations, Maryland declares cyber emergency",
+      "publishedAt": "2026-12-13T23:00:00.000Z",
+      "minutes": 19,
+      "url": "https://cybersecuritytoday.libsyn.com/attackers-breach-us-cyber-command-nemesiis-hits-3000-organizations-maryland-declares-cyber-emergency",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "defensive",
+        "icsot",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the Nemesis and IIS exploitation at over 3,000 organisations, patching complexity, US federal and military intrusions, state unemployment and CGI payroll outages, the Avant breach, the Czech shutdown, Greek systems downtime and the Turntag water sector campaign."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The AI Gap Is Becoming a Chasm",
+      "publishedAt": "2026-12-13T13:13:35.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "leadership",
+        "architecture"
+      ],
+      "core": true,
+      "summary": "Argues that organisations using AI agents are pulling ahead of average adopters, citing Satya Nadella's essay on building with intelligence and cost-to-outcome thinking. It also discusses work slop, security overhead and token cost management as drags on value. Contains sponsor segments, which were ignored."
+    },
+    {
+      "show": "shared-security",
+      "title": "Post-Quantum Crypto: The NSA’s New Urgency Explained",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "minutes": 18,
+      "url": "https://sharedsecurity.net/2026/12/14/post-quantum-crypto-the-nsas-new-urgency-explained/",
+      "ref": "shared-security-0",
+      "domains": [
+        "grc",
+        "ai"
+      ],
+      "summary": "A discussion of a recent NSA warning on post-quantum cryptography, with guest Jeff Mann giving his view that the announcement is largely political and tied to slow uptake of post-quantum products. The transcript cuts off before covering specific actions."
+    },
+    {
+      "show": "talkin-bout-infosec-news",
+      "title": "Quantom of Panic - 2026-12-07",
+      "publishedAt": "2026-12-13T21:33:50.000Z",
+      "minutes": 67,
+      "url": "https://bhisnews.transistor.fm/episodes/quantom-of-panic-2026-12-07",
+      "ref": "talkin-bout-infosec-news-0",
+      "domains": [
+        "human"
+      ],
+      "summary": "The transcript is a casual pre-show chat among hosts about studio setups and ageing, with no specific security news covered in the text provided."
+    }
+  ],
+  "quietCore": [
+    "cyberwire-daily"
+  ]
+}
