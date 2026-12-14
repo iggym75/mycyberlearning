@@ -1,7 +1,7 @@
 {
   "meta": {
     "site": "My Cyber Learning",
-    "generated": "2026-12-07",
+    "generated": "2026-12-14",
     "ratingSource": "Podnews.net aggregate (Rephonic: Apple Podcasts, Spotify, Podchaser, Podcast Addict)",
     "notes": "Items with verified:false have metadata from list articles or editorial knowledge; the weekly refresh job confirms links, artwork, frequency, launch date and ratings."
   },
@@ -72,7 +72,7 @@
       "rating": {
         "v": 4.9,
         "n": 45,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -83,14 +83,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1332947921",
       "rss": "https://feeds.soundcloud.com/users/soundcloud:users:376833845/sounds.rss",
-      "lastEpisode": "2026-11-30",
-      "episodes": 468,
+      "lastEpisode": "2026-12-09",
+      "episodes": 469,
       "amazon": "https://music.amazon.co.uk/podcasts/8d3ef16b-d055-452e-8f60-bc4e71316232/5bytespodcast",
       "spotify": "https://open.spotify.com/show/5HlR3ywunSAUnZ6NAtPWXA",
       "recent": [
         {
-          "d": "2026-11-30",
-          "t": "23 VMware Flaws Patched, 1Password Breach & Windows Sign-In Issues"
+          "d": "2026-12-09",
+          "t": "Post-Quantum Pressure, Intune Compliance False Flags & Another Huge Patch Tuesday!"
         }
       ],
       "id": "5bytes"
@@ -125,13 +125,13 @@
       "logo": "covers/podcast-ai-security-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://anchor.fm/s/eaa0671c/podcast/rss",
-      "lastEpisode": "2026-12-04",
-      "episodes": 70,
+      "lastEpisode": "2026-12-10",
+      "episodes": 71,
       "amazon": "https://music.amazon.co.uk/podcasts/7569a2bd-5a8f-446f-9c15-eb51fb90cff4/ai-security-podcast",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "How an Autonomous AI Swarm Breached Our Perimeter in Under 2 Hours | Caleb Sima, CSO Hadrian"
+          "d": "2026-12-10",
+          "t": "Runtime Least Privilege for AI Agents with Universal Proxies"
         }
       ],
       "id": "ai-security-podcast"
@@ -155,7 +155,7 @@
       "rating": {
         "v": 4.8,
         "n": 228,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -166,11 +166,16 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1236329410",
       "rss": "https://rss.buzzsprout.com/2033817.rss",
-      "lastEpisode": "2026-11-25",
-      "episodes": 168,
+      "lastEpisode": "2026-12-10",
+      "episodes": 169,
       "amazon": "https://music.amazon.co.uk/podcasts/0806030d-3834-40be-b06d-10b15651f54d/beers-with-talos-podcast",
       "spotify": "https://open.spotify.com/show/0KUi5HIbOUJNRD3LTpkWUV",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-10",
+          "t": "Ranking the biggest security stories of 2026"
+        }
+      ],
       "id": "beers-with-talos"
     },
     {
@@ -234,7 +239,7 @@
       "rating": {
         "v": 4.8,
         "n": 207,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -273,7 +278,7 @@
       "rating": {
         "v": 4.6,
         "n": 143,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -286,10 +291,15 @@
       "apple": "https://podcasts.apple.com/podcast/id1554145026",
       "rss": "https://rss.libsyn.com/shows/324875/destinations/2641814.xml",
       "lastEpisode": "2026-12-07",
-      "episodes": 295,
+      "episodes": 296,
       "amazon": "https://music.amazon.co.uk/podcasts/4920975f-351f-4cb7-a733-9a479e62c0da/cloud-security-podcast-by-google",
       "spotify": "https://open.spotify.com/show/12WPC7aW5kd0kKSyrpgnHI",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-07",
+          "t": "EP295 BeyondZero: Shifting Zero Trust from Applications to Individual Actions with Joe Valente"
+        }
+      ],
       "id": "google-cloud-security-podcast"
     },
     {
@@ -312,7 +322,7 @@
       "rating": {
         "v": 5,
         "n": 10,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -323,17 +333,13 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1763243770",
       "rss": "https://anchor.fm/s/f9ff5de4/podcast/rss",
-      "lastEpisode": "2026-12-03",
-      "episodes": 272,
+      "lastEpisode": "2026-12-14",
+      "episodes": 274,
       "spotify": "https://open.spotify.com/show/3H4WRBF0yZRQe2m5p1AXku",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "Three Minutes to Make Your Mark: Inside the RSAC Innovation Sandbox"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "Five Minutes Is an Eternity: The Security Risks of AI Agents - Jozu"
+          "d": "2026-12-08",
+          "t": "From Hacking Teslas to Building the Future of AI-Powered Cybersecurity - Alaris Security"
         }
       ],
       "id": "cyber-bytes"
@@ -350,14 +356,14 @@
       "level": [
         "beginner"
       ],
-      "freq": "weekly",
+      "freq": "irregular",
       "launched": null,
       "status": "active",
       "web": "https://www.bbc.co.uk/programmes/w13xtvg9",
       "rating": {
         "v": 4.8,
         "n": 7824,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -403,34 +409,34 @@
       "logo": "covers/podcast-cyber-security-headlines.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://rss.libsyn.com/shows/289580/destinations/2260670.xml",
-      "lastEpisode": "2026-12-07",
-      "episodes": 1910,
+      "lastEpisode": "2026-12-14",
+      "episodes": 1918,
       "amazon": "https://music.amazon.co.uk/podcasts/45477283-d157-4ea1-9782-fd29dab41f3d/cybersecurity-headlines",
       "spotify": "https://open.spotify.com/show/5ylaiuoDj7YOVSdyVJMDR7",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "The Department of Know: Did AI break encryption this week?"
+          "d": "2026-12-11",
+          "t": "The Department of Know: Keep calm and migrate to PQC"
         },
         {
-          "d": "2026-12-04",
-          "t": "Tech giants push quantum switch, UK plans ransom ban, ClickFix chains grow"
+          "d": "2026-12-11",
+          "t": "TURNTAG targets PLCs, Texas and Maryland cyberattacks, Emperador's SystemKiller kills"
         },
         {
-          "d": "2026-12-03",
-          "t": "Feds urge quantum switch, AI tools raid payment platforms, Foxconn faces $15M demand"
+          "d": "2026-12-10",
+          "t": "UPDATE: Dozens of unemployment sites hit with attacks, ClickFix installs OpenCode AI agent, NemesIIS puts IIS servers at risk"
         },
         {
-          "d": "2026-12-02",
-          "t": "Canada AI breach, Iran targets US water, and Ghana banks disrupted"
+          "d": "2026-12-10",
+          "t": "ClickFix installs OpenCode AI agent, NemesIIS puts IIS servers at risk, Nvidia traces leaked data to supplier"
         },
         {
-          "d": "2026-12-01",
-          "t": "UPDATED: Anthropic publishes post-quantum encryption research, Pacific Blue Cross pauses claims, JERA joins Japan's breach list"
+          "d": "2026-12-09",
+          "t": "State Department payment system hacked, Woolworths shuts online shopping, AGCO hack hits bottom line"
         },
         {
-          "d": "2026-11-30",
-          "t": "Air Force Cloud breach, UK Pensions breach, College Board breach"
+          "d": "2026-12-08",
+          "t": "UPDATE: NSA weighs AI crypto limits, LG Energy Solution resumes production, TeamViewer patches critical flaw"
         }
       ],
       "id": "cyber-security-headlines"
@@ -472,33 +478,33 @@
       "logo": "covers/podcast-cyberwire-daily.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://rss.pdrl.fm/85df76/feeds.megaphone.fm/cyberwire-daily-podcast",
-      "lastEpisode": "2026-12-06",
+      "lastEpisode": "2026-12-14",
       "episodes": 2000,
       "amazon": "https://music.amazon.co.uk/podcasts/76b35ca4-3e15-4c65-ba48-89588bead1fd/cyberwire-daily",
       "recent": [
         {
-          "d": "2026-12-06",
-          "t": "Data centers in space. [T-Minus: Space-Cyber Briefing]"
+          "d": "2026-12-13",
+          "t": "CyberWire Daily at 10: Policy and law developments over the last 10 years. [Special Edition]"
         },
         {
-          "d": "2026-12-05",
-          "t": "Chilling vulnerabilities in the cold chain. [Research Saturday]"
+          "d": "2026-12-13",
+          "t": "The queens of code. [T-Minus: Space-Cyber Briefing]"
         },
         {
-          "d": "2026-12-04",
-          "t": "A chip off the old supply chain."
+          "d": "2026-12-12",
+          "t": "A payload for every occasion. [Research Saturday]"
         },
         {
-          "d": "2026-12-03",
-          "t": "The looming post-quantum vulnerability."
+          "d": "2026-12-11",
+          "t": "IISn't this getting old?"
         },
         {
-          "d": "2026-12-02",
-          "t": "AI breaches go international."
+          "d": "2026-12-10",
+          "t": "IISn't looking good."
         },
         {
-          "d": "2026-12-01",
-          "t": "It's all theoretical, my dear Watson."
+          "d": "2026-12-09",
+          "t": "Closing out 2026 with a vulnerability bang."
         }
       ],
       "id": "cyberwire-daily"
@@ -542,14 +548,9 @@
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://podcast.darknetdiaries.com",
       "lastEpisode": "2026-12-01",
-      "episodes": 197,
+      "episodes": 198,
       "amazon": "https://music.amazon.co.uk/podcasts/546b4228-33c2-4b6a-b769-284c7428f29b/darknet-diaries",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "183: S1REN"
-        }
-      ],
+      "recent": [],
       "id": "darknet-diaries"
     },
     {
@@ -565,7 +566,7 @@
         "intermediate",
         "advanced"
       ],
-      "freq": "weekly",
+      "freq": "biweekly",
       "launched": "2016-05",
       "status": "active",
       "web": "https://defensivesecurity.org",
@@ -580,16 +581,11 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id585914973",
       "rss": "https://defensivesecurity.org/feed/podcast/",
-      "lastEpisode": "2026-11-29",
+      "lastEpisode": "2026-12-14",
       "episodes": 200,
       "amazon": "https://music.amazon.co.uk/podcasts/3a6018ab-0b9a-4395-9f33-0175f1101132/defensive-security-podcast",
       "spotify": "https://open.spotify.com/show/71q37TgyDM0AzVbWeyB2Jx",
-      "recent": [
-        {
-          "d": "2026-11-29",
-          "t": "Defensive Security Podcast Episode 363"
-        }
-      ],
+      "recent": [],
       "id": "defensive-security"
     },
     {
@@ -626,12 +622,7 @@
       "lastEpisode": "2026-12-01",
       "episodes": 117,
       "spotify": "https://open.spotify.com/show/1bbVqCpFNOsBiv5hPY3o7n",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "Not Rogue, Just Eager: Ryan Kalember on AI Agents and Identity"
-        }
-      ],
+      "recent": [],
       "id": "discarded"
     },
     {
@@ -655,7 +646,7 @@
       "rating": {
         "v": 4.7,
         "n": 16,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -669,12 +660,7 @@
       "lastEpisode": "2026-12-03",
       "episodes": 124,
       "spotify": "https://open.spotify.com/show/0671lFjPIgX6k2jYRrWrf4",
-      "recent": [
-        {
-          "d": "2026-12-03",
-          "t": "KC7's Simeon Kakpovi on what defender skills matter when LLMs can pass your security challenges"
-        }
-      ],
+      "recent": [],
       "id": "future-of-ti"
     },
     {
@@ -698,7 +684,7 @@
       "rating": {
         "v": 4.8,
         "n": 2032,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -715,12 +701,7 @@
       "lastEpisode": "2026-12-01",
       "episodes": 164,
       "amazon": "https://music.amazon.co.uk/podcasts/429df7b4-95c5-40c6-a615-6361be140c7b/hacked",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "The Strange Business of Ransomware"
-        }
-      ],
+      "recent": [],
       "id": "hacked"
     },
     {
@@ -743,7 +724,7 @@
       "rating": {
         "v": 4.8,
         "n": 532,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -755,15 +736,15 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1649541362",
       "rss": "https://feeds.megaphone.fm/CON9079456418",
-      "lastEpisode": "2026-12-03",
-      "episodes": 161,
+      "lastEpisode": "2026-12-10",
+      "episodes": 162,
       "amazon": "https://music.amazon.co.uk/podcasts/4f7abfb1-93f7-4ffd-a0d3-dc306c4a8836/hacker-and-the-fed",
       "spotify": "https://open.spotify.com/show/4uze2AoxrCv0dRjvElUpTy",
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "The Air Force Didn't Notice It Was Hacked Until an Upgrade"
+          "d": "2026-12-10",
+          "t": "Why Is the NSA Suddenly Rushing to Quantum-Proof Encryption?"
         }
       ],
       "id": "hacker-and-the-fed"
@@ -788,7 +769,7 @@
       "rating": {
         "v": 4.7,
         "n": 91,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -800,14 +781,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1471881997",
       "rss": "https://feed.podbean.com/hackervalleystudio/feed.xml",
-      "lastEpisode": "2026-12-02",
-      "episodes": 451,
+      "lastEpisode": "2026-12-09",
+      "episodes": 452,
       "amazon": "https://music.amazon.co.uk/podcasts/5e5f4b00-0675-48ea-8040-3f3b24a2d9d8/hacker-valley-studio",
       "spotify": "https://open.spotify.com/show/3pl6V7L6KnWdNR59H5dw6n",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "Why AI-Powered Phishing Is Getting Harder to Detect"
+          "d": "2026-12-09",
+          "t": "Recovery Is the New Resilience: AI Agents, Guardrails, and Clean Backups"
         }
       ],
       "id": "hacker-valley-studio"
@@ -831,8 +812,8 @@
       "apple": "https://podcasts.apple.com/podcast/id1391915810",
       "rating": {
         "v": 4.6,
-        "n": 575,
-        "asOf": "2026-12-07"
+        "n": 584,
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -843,22 +824,18 @@
       "logo": "covers/podcast-hacking-humans.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://rss.pdrl.fm/7d51b0/feeds.megaphone.fm/hacking-humans",
-      "lastEpisode": "2026-12-03",
-      "episodes": 835,
+      "lastEpisode": "2026-12-10",
+      "episodes": 837,
       "amazon": "https://music.amazon.co.uk/podcasts/a3fb35f8-2a0b-46cd-b63a-954b5f518617/hacking-humans",
       "spotify": "https://open.spotify.com/show/0EhUctIPJiKrxPjzqIAuDc",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "No cheat code for phishing."
+          "d": "2026-12-10",
+          "t": "Due diligence denied."
         },
         {
-          "d": "2026-12-01",
-          "t": "The vulnpocalypse and the blame game [OMITB]"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "HIPAA (noun) [Word Notes]"
+          "d": "2026-12-08",
+          "t": "zero knowledge proof (noun) [Word Notes]"
         }
       ],
       "id": "hacking-humans"
@@ -901,13 +878,13 @@
       "logo": "covers/podcast-risky-business.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://risky.biz/feeds/risky-business/",
-      "lastEpisode": "2026-12-02",
+      "lastEpisode": "2026-12-09",
       "episodes": 102,
       "amazon": "https://music.amazon.co.uk/podcasts/43b404f9-791f-4e4c-a18b-fa17fd64db11/risky-business",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "Risky Business #862 -- I love the smell of ARTEX in the morning"
+          "d": "2026-12-09",
+          "t": "Risky Business #863 -- Live from the apocalypse"
         }
       ],
       "id": "risky-business"
@@ -944,30 +921,30 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id304863991",
       "rss": "https://www.dshield.org/dailypodcast.xml",
-      "lastEpisode": "2026-12-07",
-      "episodes": 2000,
+      "lastEpisode": "2026-12-14",
+      "episodes": 2001,
       "amazon": "https://music.amazon.co.uk/podcasts/43784207-1ec2-465d-8d86-ebc9b450ebb7/sans-internet-stormcenter-daily-cyber-security-podcast-stormcast",
       "spotify": "https://open.spotify.com/show/6oeUmMwv1AQpdYNHmOE4A0",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "Cowrie Honeypot Fingerprints; Countering AI with AI; Linux PMTU DoS; vBulletin RCE (Dec 4th, 2026)"
+          "d": "2026-12-11",
+          "t": "NemesIIS Update; Microsoft IIS Emergency Patch CVE-2026-105519; Fortinet 0-Day (Dec 11th, 2026)"
         },
         {
-          "d": "2026-12-03",
-          "t": "AI Agent SSH Bruteforcing; NSA Post-Quantum Advice; HPE COP Backdoor; USB2Shell (Dec 3rd 2026)"
+          "d": "2026-12-10",
+          "t": "Infocon Yellow; NemesIIS IIS RCE; Apache mod_http2 RCE; Ivanti ITSM RCE (Dec 10th, 2026)"
         },
         {
-          "d": "2026-12-02",
-          "t": "Anthropic Lattice Crypto; Authenticator iOS Crash; Raspberry Pi OS; Fake Game Cheats (Dec 2nd 2026)"
+          "d": "2026-12-09",
+          "t": "Microsoft Patch Tuesday; IIS2Bleed HTTP.sys Memory Leak; Linux TCP Port Hijack (Dec 09th, 2026)"
         },
         {
-          "d": "2026-12-01",
-          "t": "PHP Obfuscator Web Shell; Anthropic Post-Quantum Review; Apple App Store Spyware (Dec 1st 2026)"
+          "d": "2026-12-08",
+          "t": "Agentic AI Attacks; Exchange 0-Day; Stolen HashiCorp Keys; p7zip Vulnerabilities (Dec 08th, 2026)"
         },
         {
-          "d": "2026-11-30",
-          "t": "Backdoored PHP Obfuscator; RealVNC RCE (CVE-2026-137738); 1Password, pCloud Attacks (Nov 30th 2026)"
+          "d": "2026-12-07",
+          "t": "Keycloak Honeypot; G.SKILL Compromise; Crypto Updates for Chrome and OpenSSH (Dec 07th, 2026)"
         }
       ],
       "id": "sans-stormcast"
@@ -999,14 +976,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1326304686",
       "rss": "https://rss.buzzsprout.com/2154459.rss",
-      "lastEpisode": "2026-12-02",
-      "episodes": 502,
+      "lastEpisode": "2026-12-09",
+      "episodes": 503,
       "amazon": "https://music.amazon.co.uk/podcasts/4ff37197-9a8a-415f-8383-9e27161b2c8e/shadowtalk-powered-by-reliaquest",
       "spotify": "https://open.spotify.com/show/0gMOdUfUWT2G79oW9OadGq",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "From ARTEX to Cairn: Hunting AI Hacking Frameworks in the Wild"
+          "d": "2026-12-09",
+          "t": "Post-AI Cryptography: Why the Post-Quantum Clock Just Sped Up"
         }
       ],
       "id": "shadowtalk"
@@ -1047,17 +1024,13 @@
       "logo": "covers/podcast-smashing-security.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://feeds.redcircle.com/c478d684-038f-4b13-8507-bc32af486a2c",
-      "lastEpisode": "2026-12-03",
-      "episodes": 509,
+      "lastEpisode": "2026-12-10",
+      "episodes": 510,
       "amazon": "https://music.amazon.co.uk/podcasts/f15f40ff-2a63-45f1-88c8-010646f08d9f/smashing-security",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "Preview: The crypto crack that wasn't (a PLUS bonus)"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "How a man woke up from surgery to a text from his knee"
+          "d": "2026-12-10",
+          "t": "Did a router maker just burgle its own customers?"
         }
       ],
       "id": "smashing-security"
@@ -1090,17 +1063,13 @@
       ],
       "verified": true,
       "episodes": 397,
-      "lastEpisode": "2026-12-03",
+      "lastEpisode": "2026-12-07",
       "logo": "covers/podcast-the-443.jpg",
       "logoSource": "Apple Podcasts artwork",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "2026 Cybersecurity Predictions: Hits, Misses, and Reality Checks | Inside the Red Cell | Episode 399"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "Can We Trust AI in Security Operations? A Discussion with HackTheBox CEO Haris Pylarinos - 443 podcast - Episode 398"
+          "d": "2026-12-07",
+          "t": "2027 Cybersecurity Predictions: When AI Changes the Rules of the Game | Inside the Red Cell | Ep 400"
         }
       ],
       "id": "the-443"
@@ -1171,16 +1140,11 @@
         "curator"
       ],
       "verified": true,
-      "episodes": 34,
-      "lastEpisode": "2026-11-30",
+      "episodes": 35,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-opsec-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
-      "recent": [
-        {
-          "d": "2026-11-30",
-          "t": "Hungry Hungry HIPAA: Healthcare's Data Appetite and the Patient Privacy Cost"
-        }
-      ],
+      "recent": [],
       "id": "opsec-podcast"
     },
     {
@@ -1209,7 +1173,7 @@
         "curator"
       ],
       "verified": true,
-      "episodes": 27,
+      "episodes": 28,
       "lastEpisode": "2026-11-27",
       "logo": "covers/podcast-osint-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
@@ -1282,14 +1246,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1176454699",
       "rss": "https://www.omnycontent.com/d/playlist/1439345f-6152-486d-a9c2-a6bf0067f2b7/3ba9af7f-3bfb-48fd-aae7-a6bf00689c10/fde26e49-9fb8-457d-8f16-a6bf00696676/podcast.rss",
-      "lastEpisode": "2026-11-30",
+      "lastEpisode": "2026-12-08",
       "episodes": 100,
       "amazon": "https://music.amazon.co.uk/podcasts/ac9a5321-fd6e-4d0e-981b-66b61428fafa/troy-hunt's-weekly-update-podcast",
       "spotify": "https://open.spotify.com/show/7jMtKFohdrw6qmz8AkLqit",
       "recent": [
         {
-          "d": "2026-11-30",
-          "t": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis"
+          "d": "2026-12-08",
+          "t": "Weekly Update 532: The LifeStance Breach"
         }
       ],
       "id": "troy-hunt-weekly"
@@ -1328,32 +1292,7 @@
       "episodes": 570,
       "amazon": "https://music.amazon.co.uk/podcasts/01eaab8a-49bb-4763-974e-8378248ef1b0/unsupervised-learning",
       "tagsLocked": true,
-      "recent": [
-        {
-          "d": "2026-12-03",
-          "t": "The Socrates Agent"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "I'm on Team Explanation"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "Real Life Is Already a Game"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "The Boring Way to Get to AI Taking Over Everything"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "I'm Worried About a Prompt Injection Worm"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "General Hill-Climbing: The One Main Loop in AI"
-        }
-      ],
+      "recent": [],
       "id": "unsupervised-learning"
     },
     {
@@ -1376,7 +1315,7 @@
       "rating": {
         "v": 5,
         "n": 3,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1412,7 +1351,7 @@
       "rating": {
         "v": 4.7,
         "n": 62,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1451,7 +1390,7 @@
       "rating": {
         "v": 4.8,
         "n": 109,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1462,18 +1401,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id797742806",
       "rss": "https://rss.libsyn.com/shows/254153/destinations/1921835.xml",
-      "lastEpisode": "2026-12-04",
-      "episodes": 750,
+      "lastEpisode": "2026-12-12",
+      "episodes": 751,
       "amazon": "https://music.amazon.co.uk/podcasts/2346624e-5abe-4817-9739-4ef691ba18c9/7-minute-security",
       "spotify": "https://open.spotify.com/show/61c15kBzYFPyr0eMVJS2BK",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "7MS #751: I Want to Build an Epic Cybersecurity Course"
-        },
-        {
-          "d": "2026-11-29",
-          "t": "7MS #750: Tales of Pentest Pwnage - Part 93"
+          "d": "2026-12-12",
+          "t": "7MS #752: Tales of Pentest Pwnage – Part 94"
         }
       ],
       "id": "7-minute-security"
@@ -1489,7 +1424,7 @@
       "level": [
         "intermediate"
       ],
-      "freq": "irregular",
+      "freq": "biweekly",
       "status": "active",
       "web": "https://AfternoonCyberTea.com",
       "apple": "https://podcasts.apple.com/podcast/id1484676119",
@@ -1497,7 +1432,7 @@
       "rating": {
         "v": 4.9,
         "n": 70,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1505,12 +1440,17 @@
       ],
       "verified": true,
       "episodes": 134,
-      "lastEpisode": "2026-04-28",
+      "lastEpisode": "2026-12-10",
       "logo": "covers/podcast-afternoon-cyber-tea.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-11",
       "spotify": "https://open.spotify.com/show/3bLXLVq9nSoj3xtrNh0Br5",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-10",
+          "t": "TRAILER TEST: Afternoon Cyber Tea with Threat Level Thinking file"
+        }
+      ],
       "id": "afternoon-cyber-tea"
     },
     {
@@ -1536,7 +1476,7 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 22,
+      "episodes": 23,
       "lastEpisode": "2026-10-29",
       "logo": "covers/podcast-ahead-of-the-threat.jpg",
       "logoSource": "Apple Podcasts artwork",
@@ -1563,7 +1503,7 @@
       "rating": {
         "v": 5,
         "n": 10,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1571,17 +1511,12 @@
       ],
       "verified": true,
       "episodes": 100,
-      "lastEpisode": "2026-11-30",
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-bite-sized-cyber-crime.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2024-10",
       "spotify": "https://open.spotify.com/show/2aQ69Rhdcp06nrUCm1MXvW",
-      "recent": [
-        {
-          "d": "2026-11-30",
-          "t": "1Password Source Code Stolen by Hackers"
-        }
-      ],
+      "recent": [],
       "id": "bite-sized-cyber-crime"
     },
     {
@@ -1606,7 +1541,7 @@
       "rating": {
         "v": 4.7,
         "n": 136,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1619,12 +1554,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2014-01",
       "spotify": "https://open.spotify.com/show/1IbTZuMBM4t6qLqdLVXl5D",
-      "recent": [
-        {
-          "d": "2026-12-04",
-          "t": "AI has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?"
-        }
-      ],
+      "recent": [],
       "id": "brakesec"
     },
     {
@@ -1646,7 +1576,7 @@
       "rating": {
         "v": 5,
         "n": 3,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1683,7 +1613,7 @@
       "rating": {
         "v": 4.7,
         "n": 42,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1696,12 +1626,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-04",
       "spotify": "https://open.spotify.com/show/0E7svE8u9w4AkhRbrnqXF2",
-      "recent": [
-        {
-          "d": "2026-12-04",
-          "t": "S08E16: PQC and More"
-        }
-      ],
+      "recent": [],
       "id": "checkmates-go"
     },
     {
@@ -1723,7 +1648,7 @@
       "rating": {
         "v": 4.8,
         "n": 314,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1735,14 +1660,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1391337832",
       "rss": "https://rss.libsyn.com/shows/24425/destinations/37324.xml",
-      "lastEpisode": "2026-12-01",
-      "episodes": 435,
+      "lastEpisode": "2026-12-08",
+      "episodes": 436,
       "amazon": "https://music.amazon.co.uk/podcasts/cb4e51d9-5d85-40f7-9ad6-42a58cfa2c0a/ciso-series-podcast",
       "spotify": "https://open.spotify.com/show/2GNPgHa4J8TGf1bFkHxoiF",
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "Oh Look, Mr. Big Shot Wants to Know What These Vulnerabilities Will Impact"
+          "d": "2026-12-08",
+          "t": "We've Embraced Software Transparency to the Full Extent of Compliance"
         }
       ],
       "id": "ciso-series"
@@ -1767,7 +1692,7 @@
       "rating": {
         "v": 4.9,
         "n": 145,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1783,12 +1708,7 @@
       "episodes": 310,
       "amazon": "https://music.amazon.co.uk/podcasts/3f6c5b6f-526a-48f8-be1f-4469b7721acc/ciso-tradecraft%C2%AE",
       "spotify": "https://open.spotify.com/show/79couHF4UHb92i38oedLul",
-      "recent": [
-        {
-          "d": "2026-12-05",
-          "t": "AI is the New Technical Debt Collector | Gadi Evron - #310"
-        }
-      ],
+      "recent": [],
       "id": "ciso-tradecraft"
     },
     {
@@ -1811,9 +1731,9 @@
       "web": "https://therecord.media/podcast",
       "apple": "https://podcasts.apple.com/podcast/id1225077306",
       "rating": {
-        "v": 4.6,
-        "n": 984,
-        "asOf": "2026-12-07"
+        "v": 4.5,
+        "n": 1004,
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1823,18 +1743,18 @@
       "logo": "covers/podcast-click-here.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://publicfeeds.net/f/8376/clickhere",
-      "lastEpisode": "2026-12-04",
-      "episodes": 398,
+      "lastEpisode": "2026-12-11",
+      "episodes": 400,
       "amazon": "https://music.amazon.co.uk/podcasts/1ddc446b-b5eb-4546-bf8f-e2642285495b/click-here",
       "spotify": "https://open.spotify.com/show/2kxOETGvN32D6hZu0wPntG",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "Inside a Google data center: What the jobs are really like"
+          "d": "2026-12-11",
+          "t": "Why we no longer see the same Internet"
         },
         {
-          "d": "2026-12-01",
-          "t": "What blind filmmakers can teach us about movies"
+          "d": "2026-12-08",
+          "t": "ERASED: The man Beijing tried to delete"
         }
       ],
       "id": "click-here"
@@ -1858,7 +1778,7 @@
       "rating": {
         "v": 4.9,
         "n": 527,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -1869,14 +1789,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1663945029",
       "rss": "https://feeds.cohostpodcasting.com/y3zHW5ae",
-      "lastEpisode": "2026-12-03",
-      "episodes": 203,
+      "lastEpisode": "2026-12-10",
+      "episodes": 204,
       "amazon": "https://music.amazon.co.uk/podcasts/840ce716-cbab-4245-97b7-9eee56adb2ae/critical-thinking---bug-bounty-podcast",
       "spotify": "https://open.spotify.com/show/4GiJnv8f4a4ZR6Jc6TQJ3k",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "Episode 203: CTBB Live at prompt2pwn"
+          "d": "2026-12-10",
+          "t": "Episode 203: Feeding Claude 1500 Reports"
         }
       ],
       "id": "critical-thinking-bb"
@@ -1937,43 +1857,31 @@
       "rating": {
         "v": 4.7,
         "n": 34,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 344,
-      "lastEpisode": "2026-12-05",
+      "episodes": 337,
+      "lastEpisode": "2026-12-12",
       "logo": "covers/podcast-cyber-crime-junkies.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2022-08",
       "spotify": "https://open.spotify.com/show/5y4U2v51gztlenr8TJ2LJs",
       "recent": [
         {
-          "d": "2026-12-05",
-          "t": "Jon DiMaggio Takes You Undercover on the Dark Web Itself"
+          "d": "2026-12-12",
+          "t": "Fyre Festival Explains Online Fraud Better Than Any Case Study"
         },
         {
-          "d": "2026-12-03",
-          "t": "Moving Target Is Out. The Book Built From 400 Interviews"
+          "d": "2026-12-09",
+          "t": "Cyber Eagle and the Coming Quantum Warfare Problem"
         },
         {
-          "d": "2026-12-02",
-          "t": "Chris Loehr on How Ransomware Attacks Turn Deadly"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "Jon DiMaggio on LockBit, REvil, and the Rules of Cyberwarfare"
-        },
-        {
-          "d": "2026-11-29",
-          "t": "The Data Broker Playbook, and How to Erase Yourself From It"
-        },
-        {
-          "d": "2026-11-28",
-          "t": "Ransomware Stopped Locking Files. Now It Just Extorts"
+          "d": "2026-12-08",
+          "t": "It Didn't Look Like a Hack: Anatomy of a Real Breach"
         }
       ],
       "id": "cyber-crime-junkies"
@@ -1997,15 +1905,15 @@
       "rating": {
         "v": 3.7,
         "n": 12,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 216,
-      "lastEpisode": "2026-12-06",
+      "episodes": 220,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-cyber-crime-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-11",
@@ -2013,16 +1921,20 @@
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "The Underground Market for Zero-Day Exploits: How Cybercriminals Weaponize Software Vulnerabilities"
+          "d": "2026-12-13",
+          "t": "The Hidden Flaw: How Zero-Day Exploits Power Cyber Espionage"
         },
         {
-          "d": "2026-11-30",
-          "t": "Before Cyber Espionage: America’s Secret Underwater Wiretap"
+          "d": "2026-12-10",
+          "t": "Cloud Computing Crime: How Hackers Exploit AWS Servers, Storage and Serverless Applications"
         },
         {
-          "d": "2026-11-29",
-          "t": "The Rescuers Who Paid the Kidnappers: Inside an Alleged Ransomware Recovery Con"
+          "d": "2026-12-08",
+          "t": "AI Is Changing Cyberwarfare: Why the Internet Needs New Locks"
+        },
+        {
+          "d": "2026-12-06",
+          "t": "Artificial Intelligence and Cybercrime: How Machines Detect Threats and Criminals Exploit AI"
         }
       ],
       "id": "cyber-crime-podcast"
@@ -2038,7 +1950,7 @@
       "level": [
         "intermediate"
       ],
-      "freq": "multiweekly",
+      "freq": "weekly",
       "status": "active",
       "web": "https://podcast.ausha.co/cyber-defense-radio",
       "apple": "https://podcasts.apple.com/podcast/id1690839634",
@@ -2046,20 +1958,25 @@
       "rating": {
         "v": 3,
         "n": 3,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
         "feedspot"
       ],
       "verified": true,
-      "episodes": 176,
-      "lastEpisode": "2026-11-23",
+      "episodes": 177,
+      "lastEpisode": "2026-12-07",
       "logo": "covers/podcast-cyber-defense-radio.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2023-05",
       "spotify": "https://open.spotify.com/show/0hYiCORGC7ZSQ6vL3Aopxl",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-07",
+          "t": "Cyber Defense Radio – Gautam Dev - Founder & CEO - Genix Cyber – Hotseat Podcast – 2026"
+        }
+      ],
       "id": "cyber-defense-radio"
     },
     {
@@ -2083,7 +2000,7 @@
       "rating": {
         "v": 5,
         "n": 3,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -2111,8 +2028,8 @@
       "level": [
         "intermediate"
       ],
-      "freq": "irregular",
-      "status": "active",
+      "freq": "ended",
+      "status": "ended",
       "web": "https://www.silentsector.com/cyberrants",
       "apple": "https://podcasts.apple.com/podcast/id1540138407",
       "rss": "https://rss.buzzsprout.com/1430665.rss",
@@ -2226,13 +2143,18 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 55,
-      "lastEpisode": "2026-11-24",
+      "episodes": 56,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-cyber-security-district.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-12",
       "spotify": "https://open.spotify.com/show/2fNG2TGxSEVcEeuIcMQdyD",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "Why Europe Needs Sovereign Cyber Security with Earth Grob | Merlon Security"
+        }
+      ],
       "id": "cyber-security-district"
     },
     {
@@ -2327,7 +2249,7 @@
       ],
       "verified": true,
       "episodes": 535,
-      "lastEpisode": "2026-12-07",
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-cybercrime-magazine.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2026-03",
@@ -2335,28 +2257,28 @@
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-05",
-          "t": "Cybercrime Wire For Dec. 5 - 6, 2026. Weekend Update. WCYB Digital Radio."
+          "d": "2026-12-12",
+          "t": "Cybercrime Wire For Dec. 12 - 13, 2026. Weekend Update. WCYB Digital Radio."
         },
         {
-          "d": "2026-12-04",
-          "t": "What Cybersecurity Sounds Like. Black October & Continued Breaches. Sean Juroviesky, SoundCloud."
+          "d": "2026-12-11",
+          "t": "Cybercrime Wire For Dec 11, 2026. Czech Ministry Disconnects From Internet. WCYB Digital Radio."
         },
         {
-          "d": "2026-12-04",
-          "t": "Mastering Cyber. Family Tech Rules. Alissa “Dr Jay” Abdullah, Deputy CSO, Mastercard."
+          "d": "2026-12-11",
+          "t": "Cybercrime News For Dec. 11, 2026. Principal Financial Group Under Investigation. WCYB Digital Radio"
         },
         {
-          "d": "2026-12-04",
-          "t": "Talking Cyber. Google's Classroom AI Sparks Backlash. Heather Engel, Strategic Cyber Partners."
+          "d": "2026-12-10",
+          "t": "Ransomware Minute. AI-Powered Attack Exposed DoorDash User Info. Scott Schober, WCYB Digital Radio."
         },
         {
-          "d": "2026-12-04",
-          "t": "Cybercrime Wire For Dec 4, 2026. Woolworths Breach Affects Up To 14M Australians. WCYB Digital Radio"
+          "d": "2026-12-10",
+          "t": "Cybercrime Wire For Dec 10, 2026. 17 US Unemployment Sites Hit By Cyberattacks. WCYB Digital Radio."
         },
         {
-          "d": "2026-12-04",
-          "t": "Cybercrime News For Dec. 4, 2026. Data Breach at Therapy Platform LifeStance. WCYB Digital Radio."
+          "d": "2026-12-10",
+          "t": "Cybercrime News For Dec. 10, 2026. 5M Customers Affected by Aus Post Cyberattack. WCYB Digital Radio"
         }
       ],
       "id": "cybercrime-magazine"
@@ -2390,12 +2312,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2025-03",
       "spotify": "https://open.spotify.com/show/5YRK5Gq5LWr5Yn9mekKAPq",
-      "recent": [
-        {
-          "d": "2026-12-04",
-          "t": "Don’t Get Fooled: Everyday AI Deception Explained"
-        }
-      ],
+      "recent": [],
       "id": "cybercrime-from-the-frontline"
     },
     {
@@ -2428,12 +2345,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-11",
       "spotify": "https://open.spotify.com/show/6Tawwm8arNoCaYyxBpcgtX",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "In Harms’ Way: Patterns of Online Victimisation"
-        }
-      ],
+      "recent": [],
       "id": "cybercrimeology"
     },
     {
@@ -2459,27 +2371,27 @@
       ],
       "verified": true,
       "episodes": 300,
-      "lastEpisode": "2026-12-04",
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-cyberhub.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2025-04",
       "spotify": "https://open.spotify.com/show/6qp4IQ7fIqfIESJkFmrBvk",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "2026 Cybersecurity Year in Review + My 2027 Prediction"
+          "d": "2026-12-10",
+          "t": "NemesIIS Exploited in Hours, Chinese AI Matches Mythos, Ivanti CVSS 10"
         },
         {
-          "d": "2026-12-02",
-          "t": "Epson Leak via Notion AI Vendor, Canada Export Files Stolen, UEFI Flaw"
+          "d": "2026-12-09",
+          "t": "Patch Tuesday Skips Exchange 0-Day, Cobalt Strike Keys Revoked, Munich Re"
         },
         {
-          "d": "2026-12-01",
-          "t": "DWP Hack Was AI-Enabled, CISA Agentic AI Alert, IR Firms Overwhelmed"
+          "d": "2026-12-08",
+          "t": "Exchange 0-Day With No Patch, HashiCorp Signing Keys Hit, AI SSO Hacks"
         },
         {
-          "d": "2026-11-30",
-          "t": "SAP & 1Password GitHub Breaches, FinCEN Hacked, AI Reviewer Fooled"
+          "d": "2026-12-07",
+          "t": "AI Labs Behind Crypto Warning, UK Ransom Ban, Spies Hid C2 in GitHub"
         }
       ],
       "id": "cyberhub"
@@ -2508,36 +2420,32 @@
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 1047,
-      "lastEpisode": "2026-12-05",
+      "episodes": 1054,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-cybermidnight-club.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-10",
       "spotify": "https://open.spotify.com/show/3XmolWa59mJtPWQsVyrKb9",
       "recent": [
         {
-          "d": "2026-12-05",
-          "t": "Los Cuatro Hackers: Desmontando la Confusión de Identidades."
+          "d": "2026-12-13",
+          "t": "Un hash criptográfico no negocia con el teatro institucional."
         },
         {
-          "d": "2026-12-05",
-          "t": "The Four Hackers: Deconstructing State Attribution"
+          "d": "2026-12-10",
+          "t": "Ciberseguridad, Censura y Control Estatal: Análisis del Decreto 26-2026 en Guatemala"
         },
         {
-          "d": "2026-12-05",
-          "t": "Why Cybercriminals Trust Alberto Daniel Hill"
+          "d": "2026-12-10",
+          "t": "Cybersecurity, Censorship & State Control: Analyzing Guatemala’s Decreto 26-2026"
         },
         {
-          "d": "2026-12-04",
-          "t": "Verdad Forense Contra el Silencio Instituciona"
+          "d": "2026-12-10",
+          "t": "guatemala"
         },
         {
-          "d": "2026-12-04",
-          "t": "Weaponizing Forensic Truth Against Institutional Silence"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "Mexico Presidencia SAC Breach: Independent Forensic Confirmation"
+          "d": "2026-12-10",
+          "t": "guatemala"
         }
       ],
       "id": "cybermidnight-club"
@@ -2605,26 +2513,30 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1363182054",
       "rss": "https://cybersecuritytoday.libsyn.com/rss",
-      "lastEpisode": "2026-12-07",
-      "episodes": 105,
+      "lastEpisode": "2026-12-13",
+      "episodes": 106,
       "amazon": "https://music.amazon.co.uk/podcasts/4fecadbb-cd07-4d0c-9edc-a2a4441111ce/cybersecurity-today",
       "spotify": "https://open.spotify.com/show/2YiPcnkJLIcxtQ04nCfaSu",
       "recent": [
         {
-          "d": "2026-12-05",
-          "t": "The biggest AI threat to critical infrastructure is the one we invited in | Chris Grove, Nozomi Networks"
+          "d": "2026-12-11",
+          "t": "The Insider Threat is Now AI: Risk comes from the agents we invited in"
         },
         {
-          "d": "2026-12-04",
-          "t": "Under Attack: Surviving the Cybersecurity Crisis; Special Edition Hashtag Trending and Cybersecurity Today"
+          "d": "2026-12-11",
+          "t": "Internet Wildfire"
         },
         {
-          "d": "2026-12-02",
-          "t": "Canada joins list of countries hacked by AI, ARTEX gets hacked by its targets, AI didn't break encryption after all"
+          "d": "2026-12-10",
+          "t": "Special Report: NemesIIS: IIS/ASP.NET critical bug being exploited worldwide"
         },
         {
-          "d": "2026-11-29",
-          "t": "Air Force cloud breached, UK pensions knocked offline, SAP confirms source code attack"
+          "d": "2026-12-09",
+          "t": "Fortra revokes every Cobalt Strike licence, Munich Re goes offline after attacks, Microsoft patches record 1,541 flaws"
+        },
+        {
+          "d": "2026-12-07",
+          "t": "Anthropic and OpenAI say encryption isn't broken, Italian spyware hides on App Store for six months, Britain bans ransomware payments"
         }
       ],
       "id": "cybersecurity-today"
@@ -2653,28 +2565,28 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 162,
-      "lastEpisode": "2026-12-07",
+      "episodes": 165,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-cybersecurity-under-pressure.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2026-02",
       "spotify": "https://open.spotify.com/show/5JJig2qjSKXoPRGSWDIRlz",
       "recent": [
         {
+          "d": "2026-12-11",
+          "t": "The Speed Restriction Was Revoked. Who Approved It?"
+        },
+        {
+          "d": "2026-12-09",
+          "t": "ECU End-of-Line Acceptance Needs Evidence of Production Security"
+        },
+        {
+          "d": "2026-12-07",
+          "t": "The PLC Program Is Unchanged. The Batch Recipe Is Not"
+        },
+        {
           "d": "2026-12-06",
           "t": "What Can You Actually Bring Back?"
-        },
-        {
-          "d": "2026-12-04",
-          "t": "Another Year of Legacy OT Operation Needs a Hardware Recovery Route"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "A Vehicle Ownership Transfer Needs Cloud Revocation and Local Confirmation"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "The OT Sensor Is Healthy. Is the Detection Evidence Reaching It?"
         }
       ],
       "id": "cybersecurity-under-pressure"
@@ -2702,16 +2614,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 216,
-      "lastEpisode": "2026-12-02",
+      "episodes": 217,
+      "lastEpisode": "2026-12-09",
       "logo": "covers/podcast-cybersecurity-where-you-are.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-01",
       "spotify": "https://open.spotify.com/show/2ouJN5QQTQck4bRzTZbXTt",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "Episode 216: VulnOps — A Call to Automated Remediation"
+          "d": "2026-12-09",
+          "t": "Episode 217: SANS Holiday Hack Challenge — More than a CTF"
         }
       ],
       "id": "cybersecurity-where-you-are"
@@ -2738,8 +2650,8 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 97,
-      "lastEpisode": "2026-12-02",
+      "episodes": 98,
+      "lastEpisode": "2026-12-09",
       "logo": "covers/podcast-cyberside-chats.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2024-12",
@@ -2747,8 +2659,8 @@
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "The Five Cybersecurity Priorities You Can't Ignore in 2027"
+          "d": "2026-12-09",
+          "t": "Did AI Break Encryption? The NSA's Post-Quantum Advisory, Explained"
         }
       ],
       "id": "cyberside-chats"
@@ -2777,13 +2689,18 @@
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 57,
-      "lastEpisode": "2026-11-23",
+      "episodes": 58,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-cyberversed.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2022-04",
       "spotify": "https://open.spotify.com/show/3wQWm5hCROAuXff4ARKFQa",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "Episode 58 - Meet the CEO - Maxine Bulmer"
+        }
+      ],
       "id": "cyberversed"
     },
     {
@@ -2810,32 +2727,32 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 1169,
-      "lastEpisode": "2026-12-07",
+      "episodes": 1174,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-daily-cyber-threat-brief.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-10",
       "spotify": "https://open.spotify.com/show/4cIPSwHmDVMAGd2UsFAvyl",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "🔴 Dec 4's Top Cyber News NOW! - Ep 1301"
+          "d": "2026-12-11",
+          "t": "🔴 Dec 11's Top Cyber News NOW! - Ep 1306"
         },
         {
-          "d": "2026-12-03",
-          "t": "🔴 Dec 3's Top Cyber News NOW! - Ep 1300"
+          "d": "2026-12-10",
+          "t": "🔴 Dec 10's Top Cyber News NOW! - Ep 1305"
         },
         {
-          "d": "2026-12-02",
-          "t": "🔴 Dec 2's Top Cyber News NOW! - Ep 1299"
+          "d": "2026-12-09",
+          "t": "🔴 Dec 9's Top Cyber News NOW! - Ep 1304"
         },
         {
-          "d": "2026-12-01",
-          "t": "🔴 Dec 1's Top Cyber News NOW! - Ep 1298"
+          "d": "2026-12-08",
+          "t": "🔴 Dec 8's Top Cyber News NOW! - Ep 1303"
         },
         {
-          "d": "2026-11-30",
-          "t": "🔴 Nov 30's Top Cyber News NOW! - Ep 1297"
+          "d": "2026-12-07",
+          "t": "🔴 Dec 7's Top Cyber News NOW! - Ep 1302"
         }
       ],
       "id": "daily-cyber-threat-brief"
@@ -2863,34 +2780,13 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 107,
-      "lastEpisode": "2026-12-04",
+      "episodes": 108,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-daily-defsec-brief.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2026-07",
       "spotify": "https://open.spotify.com/show/033KO35fs1a8PYCbmnzGLN",
-      "recent": [
-        {
-          "d": "2026-12-04",
-          "t": "Rogue Entra devices, Acronis plugin exploited, TeamCity takeover | Cyber Security News Dec 4"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "Veeam console attacks reported, Zimbra flaws, bots guess AI agent logins | Cyber Security News Dec 3"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "AI attack tools hit agencies, WhatsApp forces iOS updates, fake 2FA apps | Cyber Security News Dec 2"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "React2Shell secrets theft, Movable Type exploited, fake AI coding skills | Cyber Security News Dec 1"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "Second Drupal flaw exploited, SAP incident, Microsoft Store backdoor | Cyber Security News Nov 30"
-        }
-      ],
+      "recent": [],
       "id": "daily-defsec-brief"
     },
     {
@@ -2917,13 +2813,17 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 106,
-      "lastEpisode": "2026-12-06",
+      "episodes": 107,
+      "lastEpisode": "2026-12-13",
       "logo": "covers/podcast-dailycyber.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-11",
       "spotify": "https://open.spotify.com/show/6A9MyVF2CEXsZCm2zPmNh3",
       "recent": [
+        {
+          "d": "2026-12-13",
+          "t": "Cybersecurity Upside Down: The AI Arms Race, Prevention-First Defense & Securing the Grid | DailyCyber 308 with Benny Czarny"
+        },
         {
           "d": "2026-12-06",
           "t": "Why Proactive Cyber Defense Beats Reacting to AI-Driven Attacks | DailyCyber 307 with Taylor Morgan"
@@ -2996,14 +2896,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1450197741",
       "rss": "https://rss.libsyn.com/shows/156524/destinations/1020683.xml",
-      "lastEpisode": "2026-12-03",
-      "episodes": 387,
+      "lastEpisode": "2026-12-10",
+      "episodes": 388,
       "amazon": "https://music.amazon.co.uk/podcasts/6391c752-85cf-4aa7-bac9-0af5390ec05d/defense-in-depth",
       "spotify": "https://open.spotify.com/show/158C90JWnCxBXAX7HfWxIM",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "There Is No Such Thing as a Cybersecurity Platform. It's Always Best in Breed."
+          "d": "2026-12-10",
+          "t": "Tool Utilization Is the Real Maturity Test for Cybersecurity"
         }
       ],
       "id": "defense-in-depth"
@@ -3032,16 +2932,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 771,
-      "lastEpisode": "2026-12-01",
+      "episodes": 772,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-dtsr.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2011-09",
       "spotify": "https://open.spotify.com/show/0xnEHBzM0mayXFK5VKpziy",
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "DtSR Episode 734 - Dave Hatter AI Just Ate Your Software"
+          "d": "2026-12-08",
+          "t": "DtSR Episode 735 - AI Asymmetry as an Inevitability in CyberSecurity"
         }
       ],
       "id": "dtsr"
@@ -3080,8 +2980,8 @@
       "spotify": "https://open.spotify.com/show/5YrSai2Q9UGATh8GXgzA5K",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "The FAA's Ground Stop Story Doesn't Add Up"
+          "d": "2026-12-06",
+          "t": "Nobody Broke Encryption. Somebody Broke the News Cycle."
         }
       ],
       "id": "drzerotrust"
@@ -3115,12 +3015,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-03",
       "spotify": "https://open.spotify.com/show/45IRgx8rZbWw1zYFNxYuDQ",
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "Giving AI the Keys"
-        }
-      ],
+      "recent": [],
       "id": "easy-prey"
     },
     {
@@ -3240,23 +3135,23 @@
       "rating": {
         "v": 4.6,
         "n": 105,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 427,
-      "lastEpisode": "2026-12-03",
+      "episodes": 428,
+      "lastEpisode": "2026-12-10",
       "logo": "covers/podcast-fraudology.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-09",
       "spotify": "https://open.spotify.com/show/6atqSzy0Gea4596ZBrtZfo",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "GenAI Fraud Strategy at the Foundation Layer: AI Won't Fix Your Gaps, It Will Scale Them"
+          "d": "2026-12-10",
+          "t": "Scams Rewrote the Fraud Loss Story: Why Benchmarking for Fraud Teams Tells You Where You Stand"
         }
       ],
       "id": "fraudology"
@@ -3279,7 +3174,7 @@
       "rating": {
         "v": 4.4,
         "n": 76,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -3382,7 +3277,7 @@
       "rating": {
         "v": 4.4,
         "n": 39,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -3418,7 +3313,7 @@
       "rating": {
         "v": 4.8,
         "n": 65,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -3457,8 +3352,8 @@
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 300,
-      "lastEpisode": "2026-12-04",
+      "episodes": 301,
+      "lastEpisode": "2026-12-10",
       "logo": "covers/podcast-idtheftcenter.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-10",
@@ -3466,8 +3361,8 @@
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "The Weekly Breach Breakdown Podcast: Mind Your Manners - Inside Anthropic’s New Chatbot Abuse Policy - S7E36"
+          "d": "2026-12-10",
+          "t": "The Fraudian Slip Podcast: Identity Theft Resource Center – 2026 Business Impact Report - S7E12"
         }
       ],
       "id": "idtheftcenter"
@@ -3491,23 +3386,23 @@
       "rating": {
         "v": 5,
         "n": 3,
-        "asOf": "2026-11-16"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
         "feedspot"
       ],
       "verified": true,
-      "episodes": 154,
-      "lastEpisode": "2026-12-02",
+      "episodes": 155,
+      "lastEpisode": "2026-12-09",
       "logo": "covers/podcast-industrial-cybersecurity-insider.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2023-10",
       "spotify": "https://open.spotify.com/show/6y0fvWaYstCG604LYveckc",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "Is Your Incident Response Plan Ready for a Remote Attack?"
+          "d": "2026-12-09",
+          "t": "The Holiday Cyber Threat Hiding on Your Plant Floor"
         }
       ],
       "id": "industrial-cybersecurity-insider"
@@ -3525,9 +3420,9 @@
         "intermediate",
         "advanced"
       ],
-      "freq": "irregular",
+      "freq": "ended",
       "launched": "2020-01",
-      "status": "active",
+      "status": "ended",
       "rating": {
         "v": 4.9,
         "n": 47,
@@ -3573,13 +3468,18 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 97,
-      "lastEpisode": "2026-10-23",
+      "episodes": 98,
+      "lastEpisode": "2026-12-09",
       "logo": "covers/podcast-infosecurity-magazine.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-05",
       "spotify": "https://open.spotify.com/show/5YCt2S2za0px2dBdZjqsr0",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-09",
+          "t": "The Cyber Stories That Defined 2026: Infosecurity Magazine’s Year in Review"
+        }
+      ],
       "id": "infosecurity-magazine"
     },
     {
@@ -3609,33 +3509,25 @@
       "logo": "covers/podcast-latent-space.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://podcast.latent.space/feed.xml",
-      "lastEpisode": "2026-12-06",
-      "episodes": 310,
+      "lastEpisode": "2026-12-13",
+      "episodes": 314,
       "amazon": "https://music.amazon.co.uk/podcasts/abff303e-e4f1-447c-9823-b35bfc6e8da8/latent-space-the-ai-engineer-podcast",
       "recent": [
         {
+          "d": "2026-12-10",
+          "t": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+        },
+        {
+          "d": "2026-12-07",
+          "t": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs"
+        },
+        {
           "d": "2026-12-06",
-          "t": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv"
-        },
-        {
-          "d": "2026-12-04",
-          "t": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly"
-        },
-        {
-          "d": "2026-12-04",
-          "t": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt"
-        },
-        {
-          "d": "2026-12-04",
-          "t": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI"
-        },
-        {
-          "d": "2026-12-03",
-          "t": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant"
-        },
-        {
-          "d": "2026-12-01",
-          "t": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero"
+          "t": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026"
         }
       ],
       "id": "latent-space"
@@ -3664,16 +3556,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 174,
-      "lastEpisode": "2026-11-29",
+      "episodes": 175,
+      "lastEpisode": "2026-12-13",
       "logo": "covers/podcast-lock-and-code.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-02",
       "spotify": "https://open.spotify.com/show/3VB1MCXNk76TSddNNZcDuo",
       "recent": [
         {
-          "d": "2026-11-29",
-          "t": "Data brokers know more than your doctor (re-air, feat. Cody Venzke)"
+          "d": "2026-12-13",
+          "t": "How a scam hunter got scammed (re-air, feat. Julie-Anne Kearns)"
         }
       ],
       "id": "lock-and-code"
@@ -3743,12 +3635,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2025-05",
       "spotify": "https://open.spotify.com/show/1vzw40FaWa9QEzvjZIrTWM",
-      "recent": [
-        {
-          "d": "2026-11-30",
-          "t": "Defenders: What Really Happens When a Cyberattack Hits?"
-        }
-      ],
+      "recent": [],
       "id": "masked-actors"
     },
     {
@@ -3778,11 +3665,16 @@
       "logo": "covers/podcast-ms-ti-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://feeds.megaphone.fm/microsoft-threat-intelligence",
-      "lastEpisode": "2026-11-05",
-      "episodes": 82,
+      "lastEpisode": "2026-12-09",
+      "episodes": 83,
       "amazon": "https://music.amazon.co.uk/podcasts/dfcad747-afb2-49d3-8c81-b230d32327c3/microsoft-threat-intelligence-podcast",
       "spotify": "https://open.spotify.com/show/7kaJodHquryFw5YDw0BShj",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-09",
+          "t": "Threat Level Thinking: Disrupting StealC and Amadey"
+        }
+      ],
       "id": "ms-ti-podcast"
     },
     {
@@ -3818,7 +3710,12 @@
       "episodes": 172,
       "amazon": "https://music.amazon.co.uk/podcasts/904c0c88-6ef4-4ed6-bbf1-d630fd1fe337/mnemonic-security-podcast",
       "spotify": "https://open.spotify.com/show/4rx6QrSsjCZYngJQnhTwbo",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-07",
+          "t": "Takedowns"
+        }
+      ],
       "id": "mnemonic"
     },
     {
@@ -3844,16 +3741,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 146,
-      "lastEpisode": "2026-12-03",
+      "episodes": 147,
+      "lastEpisode": "2026-12-10",
       "logo": "covers/podcast-modern-cyber.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2024-04",
       "spotify": "https://open.spotify.com/show/6liqNyCWDZzT9MbFPVai3i",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "This Week in AI Security - 3rd December 2026"
+          "d": "2026-12-10",
+          "t": "This Week in AI Security - 10th December 2026"
         }
       ],
       "id": "modern-cyber"
@@ -3888,12 +3785,7 @@
       "launched": "2024-04",
       "spotify": "https://open.spotify.com/show/2ba1AsrgRqvpJjcvbBmv2L",
       "tagsLocked": true,
-      "recent": [
-        {
-          "d": "2026-12-03",
-          "t": "Supply Chain Risk"
-        }
-      ],
+      "recent": [],
       "id": "ncsc-cyber-series"
     },
     {
@@ -3919,13 +3811,18 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 143,
-      "lastEpisode": "2026-11-10",
+      "episodes": 145,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-nexus-claroty.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-11",
       "spotify": "https://open.spotify.com/show/5k2WYwZftAUjkWnRYj7iQZ",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "Mike Searight on Post-Quantum Cryptography Migration Strategies"
+        }
+      ],
       "id": "nexus-claroty"
     },
     {
@@ -3951,8 +3848,8 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 90,
-      "lastEpisode": "2026-11-24",
+      "episodes": 91,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-no-password-required.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-11",
@@ -4018,14 +3915,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1149992167",
       "rss": "https://rss.libsyn.com/shows/82835/destinations/388575.xml",
-      "lastEpisode": "2026-12-03",
-      "episodes": 660,
+      "lastEpisode": "2026-12-10",
+      "episodes": 661,
       "amazon": "https://music.amazon.co.uk/podcasts/12848f0b-1aa5-49e0-bdcb-8e0a41fdedd1/paul's-security-weekly-audio",
       "spotify": "https://open.spotify.com/show/0YC8VPkCkfmrDuiEulxkC6",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "Theoretically We Are All Safe (or in Danger) - PSW #955"
+          "d": "2026-12-10",
+          "t": "Are we still doing IIS? - PSW #956"
         }
       ],
       "id": "security-weekly"
@@ -4053,16 +3950,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 226,
-      "lastEpisode": "2026-12-01",
+      "episodes": 227,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-phillip-wylie-show.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2023-05",
       "spotify": "https://open.spotify.com/show/6LH3TYGlg0JRsK7UzDmbjb",
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "From Tank Commander to AI Security Research with Darryl Baker"
+          "d": "2026-12-08",
+          "t": "From the Help Desk to Drone and RF Security with Evan Kirstein"
         }
       ],
       "id": "phillip-wylie-show"
@@ -4094,13 +3991,13 @@
       "logo": "covers/podcast-practical-ai.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://feeds.transistor.fm/practical-ai-machine-learning-data-science-llm",
-      "lastEpisode": "2026-12-03",
-      "episodes": 385,
+      "lastEpisode": "2026-12-10",
+      "episodes": 386,
       "amazon": "https://music.amazon.co.uk/podcasts/37dd7ab4-89dc-40a6-ad68-1062902bdaa5/practical-ai",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party"
+          "d": "2026-12-10",
+          "t": "Building Safer AI Agents: Zero Trust & Risk Management"
         }
       ],
       "id": "practical-ai"
@@ -4193,16 +4090,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 230,
-      "lastEpisode": "2026-12-02",
+      "episodes": 231,
+      "lastEpisode": "2026-12-09",
       "logo": "covers/podcast-reimagining-cyber.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-12",
       "spotify": "https://open.spotify.com/show/7abu8LJmxAwcif2SGSnOn3",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "When AI Agents Go Rogue - #230"
+          "d": "2026-12-09",
+          "t": "The Quantum Countdown - #231"
         }
       ],
       "id": "reimagining-cyber"
@@ -4231,16 +4128,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 477,
-      "lastEpisode": "2026-12-05",
+      "episodes": 478,
+      "lastEpisode": "2026-12-12",
       "logo": "covers/podcast-research-saturday.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2017-09",
       "spotify": "https://open.spotify.com/show/3xAfDfrKjJjYw3xZm6uWDo",
       "recent": [
         {
-          "d": "2026-12-05",
-          "t": "Chilling vulnerabilities in the cold chain."
+          "d": "2026-12-12",
+          "t": "A payload for every occasion."
         }
       ],
       "id": "research-saturday"
@@ -4273,18 +4170,14 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1555928024",
       "rss": "https://rss.buzzsprout.com/1693027.rss",
-      "lastEpisode": "2026-12-03",
-      "episodes": 239,
+      "lastEpisode": "2026-12-14",
+      "episodes": 241,
       "amazon": "https://music.amazon.co.uk/podcasts/4a90178a-e18b-4922-a750-deeb878adbf5/resilient-cyber",
       "spotify": "https://open.spotify.com/show/5wrcFg5mImEOQ8TXpVecua",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "Burning Down the Bugs"
-        },
-        {
-          "d": "2026-11-30",
-          "t": "Hunting the Threats That Never Trip an Alert | Damien Lewke"
+          "d": "2026-12-07",
+          "t": "Shipping Unreliable AI Agents Is Negligence | Brian Soby"
         }
       ],
       "id": "resilient-cyber"
@@ -4319,16 +4212,11 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1523098985",
       "rss": "https://rss.pdrl.fm/5af9bb/feeds.libsyn.com/284192/rss/?redirect=false",
-      "lastEpisode": "2026-12-01",
+      "lastEpisode": "2026-12-14",
       "episodes": 106,
       "amazon": "https://music.amazon.co.uk/podcasts/462a5a81-82f6-4b4a-bfba-dd3bd2cb7c31/risk-management-show",
       "spotify": "https://open.spotify.com/show/1IynksT6tH80Nw9LTyI7bt",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "The Importance of Political Risk Insurance amid trade disruptions with Kirill Patyrykin"
-        }
-      ],
+      "recent": [],
       "id": "risk-management-show"
     },
     {
@@ -4359,17 +4247,13 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1771446058",
       "rss": "https://rss.buzzsprout.com/2407084.rss",
-      "lastEpisode": "2026-12-04",
-      "episodes": 46,
+      "lastEpisode": "2026-12-11",
+      "episodes": 47,
       "spotify": "https://open.spotify.com/show/6ag1Lo9QHB8rCy4DuCTWqN",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "Cyber Leaders Bonus Episode: The Death of Cryptography?"
-        },
-        {
-          "d": "2026-12-04",
-          "t": "When Ransomware Meets the Insurance Market with Dr. Daniel Woods"
+          "d": "2026-12-11",
+          "t": "The Great AI Debate with Marcus Hutchins"
         }
       ],
       "id": "sans-cyber-leaders"
@@ -4429,16 +4313,20 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 189,
-      "lastEpisode": "2026-12-03",
+      "episodes": 191,
+      "lastEpisode": "2026-12-10",
       "logo": "covers/podcast-secure-af.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2019-10",
       "spotify": "https://open.spotify.com/show/4bp69CvHAVYj87KSi2nHhg",
       "recent": [
         {
-          "d": "2026-12-03",
-          "t": "EP. 68 - When the Trusted Script Turns Malicious: The Optimizely Supply Chain Attack"
+          "d": "2026-12-10",
+          "t": "EP. 69 - One Request Is All It Takes — NemesIIS Under Mass Exploitation"
+        },
+        {
+          "d": "2026-12-08",
+          "t": "EP. 123 - Is the United States being cyber attacked? Part 2"
         }
       ],
       "id": "secure-af"
@@ -4467,13 +4355,18 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 265,
-      "lastEpisode": "2026-11-17",
+      "episodes": 266,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-secure-talk.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2018-02",
       "spotify": "https://open.spotify.com/show/1wjdjq9ccE2UQdpuIVAzy9",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "AI Amok: How AI agents are attacking, hacking and generally behaving badly"
+        }
+      ],
       "id": "secure-talk"
     },
     {
@@ -4505,12 +4398,7 @@
       "launched": "2024-02",
       "spotify": "https://open.spotify.com/show/6bcXxVQN4OZgdY4ZIrF8VW",
       "tagsLocked": true,
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "FIFA Confirms a Cyberattack"
-        }
-      ],
+      "recent": [],
       "id": "secureafrique"
     },
     {
@@ -4582,13 +4470,13 @@
       "logo": "covers/podcast-security-now.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://feeds.twit.tv/sn.xml",
-      "lastEpisode": "2026-12-02",
-      "episodes": 237,
+      "lastEpisode": "2026-12-09",
+      "episodes": 238,
       "amazon": "https://music.amazon.co.uk/podcasts/3c251d39-3b4a-4e5c-ac5a-b1d7f6ddc2ce/security-now-audio",
       "recent": [
         {
-          "d": "2026-12-02",
-          "t": "SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment"
+          "d": "2026-12-09",
+          "t": "SN 1108: P-256: An Obituary - Elliptic Curve Exposed"
         }
       ],
       "id": "security-now"
@@ -4622,12 +4510,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-12",
       "spotify": "https://open.spotify.com/show/5VdWXq9DwYVBn8bOVgumyg",
-      "recent": [
-        {
-          "d": "2026-11-30",
-          "t": "1Password Hacked, 53 Java Flaws Drop in a Day, and Business Confidence Collapses"
-        }
-      ],
+      "recent": [],
       "id": "security-squawk"
     },
     {
@@ -4661,12 +4544,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-02",
       "spotify": "https://open.spotify.com/show/6FEQMYYviaalvkgGMa2Uzz",
-      "recent": [
-        {
-          "d": "2026-11-30",
-          "t": "Security Teams Should Be Scared: AI Agent Sprawl and Governance | Dan Clarke, Truyo"
-        }
-      ],
+      "recent": [],
       "id": "security-unfiltered"
     },
     {
@@ -4692,20 +4570,20 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 860,
-      "lastEpisode": "2026-12-04",
+      "episodes": 862,
+      "lastEpisode": "2026-12-11",
       "logo": "covers/podcast-security-weekly-news.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2016-04",
       "spotify": "https://open.spotify.com/show/2tDV6qKYv8o0a3VJnHJYYP",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639"
+          "d": "2026-12-11",
+          "t": "Wardogs, PDP-10, IIS, FBI, GitHub, Ivanti, Dr. GPT, Josh Marpet, and More - SWN #641"
         },
         {
-          "d": "2026-12-01",
-          "t": "Robo Sex Bots, Rejetto, College Board, Godfather, Artex, Baldr, Höðr, Cheats Codes... - SWN #638"
+          "d": "2026-12-08",
+          "t": "Agentic AI at Speed, Bad Lawyers, a conversation with Brent Midwood, and More - Brent Midwood - SWN #640"
         }
       ],
       "id": "security-weekly-news"
@@ -4740,11 +4618,16 @@
       "logoSource": "Apple Podcasts artwork",
       "apple": "https://podcasts.apple.com/podcast/id1578405214",
       "rss": "https://rss.buzzsprout.com/1822302.rss",
-      "lastEpisode": "2026-11-24",
-      "episodes": 69,
+      "lastEpisode": "2026-12-08",
+      "episodes": 70,
       "amazon": "https://music.amazon.co.uk/podcasts/cca43784-85d9-4ad2-9fd4-53c81d784053/security-cryptography-whatever",
       "spotify": "https://open.spotify.com/show/0bMJ5a7e4er7yDHMuGs9jp",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "Feynman Method for Cryptographic Attacks"
+        }
+      ],
       "id": "scw"
     },
     {
@@ -4771,12 +4654,17 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 25,
-      "lastEpisode": "2026-11-12",
+      "episodes": 26,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-securityweek-podcast.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2013-06",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity"
+        }
+      ],
       "id": "securityweek-podcast"
     },
     {
@@ -4804,16 +4692,16 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 590,
-      "lastEpisode": "2026-12-07",
+      "episodes": 591,
+      "lastEpisode": "2026-12-14",
       "logo": "covers/podcast-shared-security.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2009-08",
       "spotify": "https://open.spotify.com/show/4if1IufSX43ZbYmojVWh17",
       "recent": [
         {
-          "d": "2026-11-30",
-          "t": "Ring’s Indoor Surveillance Drone: When Home Security Watches Inside"
+          "d": "2026-12-07",
+          "t": "Character.AI Bankruptcy: Who Owns Your Most Private Chats?"
         }
       ],
       "id": "shared-security"
@@ -4974,18 +4862,13 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 365,
-      "lastEpisode": "2026-12-02",
+      "episodes": 366,
+      "lastEpisode": "2026-12-13",
       "logo": "covers/podcast-talkin-bout-infosec-news.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2018-07",
       "spotify": "https://open.spotify.com/show/5JcgajysqCIYNPIR9ICcFe",
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "ARTEX Dawn: The Rise of AI-Powered Cyberattacks"
-        }
-      ],
+      "recent": [],
       "id": "talkin-bout-infosec-news"
     },
     {
@@ -5011,14 +4894,19 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 77,
-      "lastEpisode": "2026-09-12",
+      "episodes": 78,
+      "lastEpisode": "2026-12-13",
       "logo": "covers/podcast-talking-cyber-security.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2023-02",
       "spotify": "https://open.spotify.com/show/38qcndxsBN7TjkuhF2mlZf",
       "tagsLocked": true,
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-13",
+          "t": "Episode 109: Episode 109 - FINAL EPISODE - Cruel Summer"
+        }
+      ],
       "id": "talking-cyber-security"
     },
     {
@@ -5052,12 +4940,7 @@
       "amazon": "https://music.amazon.co.uk/podcasts/ba71c5ff-8b36-4597-8fb5-e0f8c5d88ca0/talos-takes",
       "spotify": "https://open.spotify.com/show/2sZqrFXR3RupDqwXJM7kve",
       "tagsLocked": true,
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "What sandbox-breaking AI swarms reveal about tomorrow's cyber threats"
-        }
-      ],
+      "recent": [],
       "id": "talos-takes"
     },
     {
@@ -5114,7 +4997,7 @@
       "rating": {
         "v": 4.5,
         "n": 2950,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -5124,33 +5007,33 @@
       "logo": "covers/podcast-ai-daily-brief.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://anchor.fm/s/f7cac464/podcast/rss",
-      "lastEpisode": "2026-12-06",
-      "episodes": 1159,
+      "lastEpisode": "2026-12-14",
+      "episodes": 1164,
       "amazon": "https://music.amazon.co.uk/podcasts/2b3e5988-907e-4702-96f5-7eb33adc729e/the-ai-daily-brief-artificial-intelligence-news-and-analysis",
       "recent": [
         {
-          "d": "2026-12-06",
-          "t": "15 Ways to Do More With AI Right Now"
+          "d": "2026-12-13",
+          "t": "The AI Gap Is Becoming a Chasm"
         },
         {
-          "d": "2026-12-04",
-          "t": "What the NSA’s Warning About AI and Encryption Actually Means"
+          "d": "2026-12-11",
+          "t": "An AI Pause Is Becoming a Real Possibility"
         },
         {
-          "d": "2026-12-03",
-          "t": "Why OpenAI and Anthropic Must Release Their Secret Models"
+          "d": "2026-12-10",
+          "t": "I Made 47 Predictions About AI. Here’s How I Did"
         },
         {
-          "d": "2026-12-02",
-          "t": "Bezos Is Back With America’s Best Open AI Model"
+          "d": "2026-12-10",
+          "t": "The Quiet Nationalization of AI"
         },
         {
-          "d": "2026-12-01",
-          "t": "OpenAI Says the Future Must Stay in Human Hands"
+          "d": "2026-12-08",
+          "t": "Apparently Anthropic Just Solved Math"
         },
         {
-          "d": "2026-11-30",
-          "t": "AI Acceleration Controversies"
+          "d": "2026-12-07",
+          "t": "AI Reignites the Fight Over Who Controls Encryption"
         }
       ],
       "id": "ai-daily-brief"
@@ -5175,7 +5058,7 @@
       "rating": {
         "v": 5,
         "n": 1,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -5280,12 +5163,7 @@
       "launched": "2022-10",
       "spotify": "https://open.spotify.com/show/6ep00zeY3S8ffZ4o0UeSps",
       "tagsLocked": true,
-      "recent": [
-        {
-          "d": "2026-12-04",
-          "t": "Did AI just break encryption? The NSA's warning with Maxime Lamothe-Brassard [355]"
-        }
-      ],
+      "recent": [],
       "id": "cybersecurity-defenders"
     },
     {
@@ -5317,12 +5195,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-05",
       "spotify": "https://open.spotify.com/show/4gpORvvc7Gn1MkYeQT5RYd",
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "Episode 118 -- Beyond the One-Time Check: Continuous Age Assurance"
-        }
-      ],
+      "recent": [],
       "id": "cybersecurity-readiness"
     },
     {
@@ -5378,7 +5251,7 @@
       "rating": {
         "v": 5,
         "n": 3,
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -5414,7 +5287,7 @@
       "rating": {
         "v": 5,
         "n": 8,
-        "asOf": "2026-11-30"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
@@ -5427,12 +5300,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2022-05",
       "spotify": "https://open.spotify.com/show/1rCwgp64HJq7MpKRq8u5dy",
-      "recent": [
-        {
-          "d": "2026-12-01",
-          "t": "Inside the Boardroom: Guiding Trust in the Age of Agentic AI"
-        }
-      ],
+      "recent": [],
       "id": "identity-thread"
     },
     {
@@ -5458,16 +5326,16 @@
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 345,
-      "lastEpisode": "2026-12-04",
+      "episodes": 346,
+      "lastEpisode": "2026-12-11",
       "logo": "covers/podcast-perfect-scam.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2018-03",
       "spotify": "https://open.spotify.com/show/1HhgxCadyWTQ09MiqQ136u",
       "recent": [
         {
-          "d": "2026-12-04",
-          "t": "Archive Episode: Whiskey Investment Scheme Goes Barrel-Up"
+          "d": "2026-12-11",
+          "t": "Woman Survives a Frightening Caregiver Scam"
         }
       ],
       "id": "perfect-scam"
@@ -5557,12 +5425,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-04",
       "spotify": "https://open.spotify.com/show/5gcaJBBVwuZZNhJ6fzmowU",
-      "recent": [
-        {
-          "d": "2026-12-02",
-          "t": "Defenders Need Machine-Speed Response as Security Data Explodes"
-        }
-      ],
+      "recent": [],
       "id": "security-strategist"
     },
     {
@@ -5625,13 +5488,13 @@
       "logo": "covers/podcast-twiml.jpg",
       "logoSource": "Apple Podcasts artwork",
       "rss": "https://feeds.megaphone.fm/MLN2155636147",
-      "lastEpisode": "2026-12-01",
-      "episodes": 805,
+      "lastEpisode": "2026-12-08",
+      "episodes": 806,
       "amazon": "https://music.amazon.co.uk/podcasts/786d7a2f-a556-4b36-b6cc-4db135c95ae1/the-twiml-ai-podcast-formerly-this-week-in-machine-learning-artificial-intelligence",
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho - #787"
+          "d": "2026-12-08",
+          "t": "The Hidden Attention Tax in AI Video Generation with Mohsen Ghafoorian - #788"
         }
       ],
       "id": "twiml"
@@ -5691,8 +5554,8 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 151,
-      "lastEpisode": "2026-12-01",
+      "episodes": 152,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-threat-talks.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2024-01",
@@ -5700,8 +5563,8 @@
       "tagsLocked": true,
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "ENISA Can't Give Orders. So Who Runs Europe's Cyber Defense?"
+          "d": "2026-12-08",
+          "t": "It's the Vendor's Bug, Not Ours': ENISA's Hans de Vries on the CRA"
         }
       ],
       "id": "threat-talks"
@@ -5764,12 +5627,17 @@
       ],
       "verified": true,
       "episodes": 300,
-      "lastEpisode": "2026-11-24",
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-to-the-point-cybersecurity.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2020-03",
       "spotify": "https://open.spotify.com/show/7cV2mUlLungBjlqXhem8O1",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "AI Agents Are Now the Richest Identity Target with Jason Lancaster"
+        }
+      ],
       "id": "to-the-point-cybersecurity"
     },
     {
@@ -5865,16 +5733,7 @@
       "logoSource": "Apple Podcasts artwork",
       "launched": "2024-02",
       "spotify": "https://open.spotify.com/show/4Jm0xxrezPB3QQOu63jAE6",
-      "recent": [
-        {
-          "d": "2026-12-03",
-          "t": "Stablecoins, Speed and Scrutiny: Compliance in APAC"
-        },
-        {
-          "d": "2026-12-02",
-          "t": "Fighting Borderless Scams in Asia Pacific - Singapore FinTech Festival"
-        }
-      ],
+      "recent": [],
       "id": "what-the-fraud"
     },
     {
@@ -5900,16 +5759,16 @@
         "millionpodcasts"
       ],
       "verified": true,
-      "episodes": 282,
-      "lastEpisode": "2026-12-01",
+      "episodes": 283,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-what-the-hack.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-05",
       "spotify": "https://open.spotify.com/show/5892yrlZCRK4B1Ns2v6zFP",
       "recent": [
         {
-          "d": "2026-12-01",
-          "t": "Episode 280: AI Inference and Your Data, Part 2"
+          "d": "2026-12-08",
+          "t": "Episode 281: Is Your TV Too Smart for Your Own Good?"
         }
       ],
       "id": "what-the-hack"
@@ -5968,13 +5827,18 @@
         "feedspot"
       ],
       "verified": true,
-      "episodes": 279,
-      "lastEpisode": "2026-12-05",
+      "episodes": 280,
+      "lastEpisode": "2026-12-08",
       "logo": "covers/podcast-yusufonsecurity.jpg",
       "logoSource": "Apple Podcasts artwork",
       "launched": "2021-02",
       "spotify": "https://open.spotify.com/show/7ut33RP9fXAPGRyBnvJEjg",
-      "recent": [],
+      "recent": [
+        {
+          "d": "2026-12-08",
+          "t": "280 - Confidential Computing Explained - Closing Encryption’s Last Gap"
+        }
+      ],
       "id": "yusufonsecurity"
     },
     {
@@ -6119,7 +5983,7 @@
         "v": 4,
         "n": 12,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -6505,7 +6369,7 @@
         "v": 4.5,
         "n": 58,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -6751,7 +6615,7 @@
         "v": 4.2,
         "n": 6,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": true,
       "sources": [
@@ -7200,7 +7064,7 @@
         "v": 4.5,
         "n": 8,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "isbnAlt": [
         "9781119096726"
@@ -10260,7 +10124,7 @@
         "v": 3.6,
         "n": 16,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "isbnAlt": [
         "9781119433385"
@@ -10359,7 +10223,7 @@
         "v": 4.2,
         "n": 5,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "logo": "covers/book-tcp-ip-illustrated-volume-1.jpg",
       "openlibrary": "https://openlibrary.org/isbn/9780321336316",
@@ -10478,7 +10342,7 @@
         "v": 3.7,
         "n": 6,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "isbn": "9780470503829",
       "logo": "covers/book-the-art-of-intrusion.jpg",
@@ -10567,7 +10431,7 @@
         "v": 4.1,
         "n": 22,
         "src": "Open Library",
-        "asOf": "2026-12-07"
+        "asOf": "2026-12-14"
       },
       "curator": false,
       "sources": [
