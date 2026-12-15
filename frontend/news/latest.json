@@ -1,174 +1,202 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:33:48.903Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:34:12.925Z",
   "windowHours": 24,
-  "headline": "Microsoft IIS zero-days, US government breaches and state system outages dominate",
-  "overview": "The main story is the wave of Microsoft IIS exploitation, with a second emergency flaw added alongside the original, and attackers reportedly reaching US Cyber Command and several other federal bodies. State unemployment and payroll systems, a UK passport data exposure and a water utility campaign round out the day's core news.",
+  "headline": "AI-driven attacks outpace patching as IIS, Vite and state unemployment systems are hit",
+  "overview": "AI-assisted intrusions dominated the day, from a campaign against roughly 80 US government agencies through a Microsoft IIS flaw to disruption of state unemployment portals. Supply-chain and third-party breaches also featured, including airline payment and claims vendors, Deloitte payroll records and GitHub's review of its May incident. Several shows also covered a Microsoft 365 spoofing flaw, a Nemesis exploit with ransomware, and new OpenAI model releases.",
   "topStories": [
     {
-      "title": "Microsoft IIS zero-days under active exploitation",
-      "summary": "Attackers are exploiting the Nemesis IIS flaw, which has reportedly hit over 3,000 organisations, and Microsoft issued an emergency out-of-band patch for a second, related ASP.NET forms authentication bypass. Defenders need several separate updates, may need to restart servers, and should check for web shells and rotate machine keys since patching does not remove existing intrusions.",
+      "title": "AI-powered campaign hits US government agencies via Microsoft IIS flaw",
+      "summary": "An AI-driven hacking spree exploiting a newly disclosed IIS flaw reportedly compromised around 80 US federal, state and local agencies, including NASA and the Department of Energy. A separate report says attackers used the same flaw to deploy sorry ransomware alongside web shells, and that the figures come from attacker records and are not independently verified.",
       "refs": [
-        "cybersecurity-today-0",
-        "cyber-security-headlines-0",
-        "sans-stormcast-0"
-      ],
-      "domains": [
-        "appsec",
-        "defensive",
-        "offensive"
-      ]
-    },
-    {
-      "title": "Federal and military networks reportedly breached",
-      "summary": "Reports say intruders reached two internal US Cyber Command networks, while the Pentagon describes its software work stoppage as planned upgrades. Other reported incidents include the CIA-linked OSINT system, the FBI crime database, the Treasury, an Air Force cloud platform and a State Department payment system, though most details remain unconfirmed.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "news",
-        "defensive",
-        "cti"
-      ]
-    },
-    {
-      "title": "State unemployment and payroll systems disrupted",
-      "summary": "Maryland declared a state of emergency after an attack on its unemployment portal, one of at least 17 state systems reportedly hit since December 4. A separate outage at CGI's payroll platform affected payments in several states, and CGI has not said how attackers got in.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "news",
-        "operations",
-        "defensive"
-      ]
-    },
-    {
-      "title": "Passport and visa data exposure in UK and other border systems",
-      "summary": "A security researcher reportedly accessed personal passport and visa details tied to public figures after finding flaws in immigration systems in six countries, with the UK government investigating. The researcher said the work was a proof of concept rather than malicious.",
-      "refs": [
+        "cyberwire-daily-0",
         "cyber-security-headlines-0"
       ],
       "domains": [
-        "news",
-        "privacy",
-        "defensive"
-      ]
-    },
-    {
-      "title": "Water utilities hit by Turntag campaign",
-      "summary": "Dragos attributes a July campaign against more than 100 US water utilities to a new group it tracks as Struvite, using the Turntag Python tool to alter controller settings over industrial protocols. Dragos did not link the activity to any country.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "icsot",
-        "cti",
+        "offensive",
+        "cloud",
         "news"
       ]
     },
     {
-      "title": "Data breaches at Avant, Ryanair and gift card provider Runa",
-      "summary": "Avant reported that a vendor login was abused to expose data on around 11 million people, Ryanair said about 500,000 passengers were affected through a payment provider breach, and UK gift card balances vanished after an incident at Runa.",
+      "title": "State unemployment systems disrupted by suspected AI-assisted attacks",
+      "summary": "Intrusions since December 4 disrupted unemployment and benefit portals across more than a dozen states, and the Social Security Administration temporarily cut links to state programs. Maryland declared a state of emergency and mobilised National Guard cyber specialists.",
       "refs": [
-        "cybersecurity-today-0",
+        "cyberwire-daily-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "defensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "Vite development server flaw exploited in the wild",
+      "summary": "A critical remote code execution flaw in the Vite JavaScript build tool was exploited on network-exposed development servers, with attackers targeting AI, cloud and GitHub credentials. CISA added it to its exploited catalogue and set a three-day patch deadline for federal agencies.",
+      "refs": [
+        "cyberwire-daily-0",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "defensive"
+      ]
+    },
+    {
+      "title": "GitHub and HashiCorp breach follow-ups",
+      "summary": "GitHub's review of its May breach found about 4,300 internal repositories were copied, including a key used to sign Enterprise Server updates that has been replaced. HashiCorp's HCP Terraform cloud service remains offline after unauthorised access, with a small subset of customers affected.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "appsec",
+        "cloud",
+        "operations"
+      ]
+    },
+    {
+      "title": "Third-party breaches hit European airlines",
+      "summary": "A breach at a payment provider for airlines exposed data on about half a million Ryanair passengers and some Jet2 and Virgin Atlantic customers. Polish airline LOT said attackers used stolen credentials from an external passenger claims vendor, underscoring supply-chain risk.",
+      "refs": [
+        "cyberwire-daily-0",
+        "daily-defsec-brief-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "operations"
+      ]
+    },
+    {
+      "title": "Microsoft 365 flaw allowed brand spoofing at scale",
+      "summary": "A Microsoft 365 flaw let attackers send tens of millions of emails spoofing more than 100 brands while passing SPF, DMARC and ARC checks. Microsoft says it deployed a Defender fix on December 6 and disabled the tenants involved.",
+      "refs": [
         "cyber-security-headlines-0"
       ],
       "domains": [
-        "privacy",
+        "appsec",
         "news"
       ]
     }
   ],
   "episodes": [
     {
+      "show": "cyberwire-daily",
+      "title": "The AI race needs a rulebook.",
+      "publishedAt": "2026-12-14T21:30:00.000Z",
+      "minutes": 29,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2696/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "ai",
+        "offensive",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers Microsoft's call for AI safety legislation, a DHS watchdog report on CISA deploying untested tools, the IIS campaign, aviation supplier breaches, the Vite exploit, unemployment portal disruptions, a Deloitte payroll breach and the Kazu ransomware takedown. Includes a sponsored interview with Spectre Ops on AI-accelerated attacks."
+    },
+    {
       "show": "cyber-security-headlines",
-      "title": "Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "title": "Microsoft 365 flaw spoofs 100+ brands, Predator's exploit pipeline points to US, NemesIIS ransomware attacks expand",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
       "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/another-microsoft-iis-zero-day-dhs-admonishes-cisa-uk-passport-breach",
+      "url": "https://cisoseries.libsyn.com/microsoft-365-flaw-spoofs-100-brands-predators-exploit-pipeline-points-to-us-nemesiis-ransomware-attacks-expand",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
         "appsec",
-        "privacy"
+        "offensive"
       ],
       "core": true,
-      "summary": "Covers the Microsoft IIS emergency patch, a DHS inspector general report on CISA's testing of federal tools, the UK passport data exposure, the Czech interior ministry outage, gift card losses at Runa, a Windows Hello sign-in issue and the Ryanair payment provider breach. It also mentions Chinese-linked phishing using flood-themed lures in Nepal."
+      "summary": "Covers the Microsoft 365 brand spoofing flaw, the Nemesis exploit leading to ransomware, the Akira infrastructure takedown, a UK attribution of an energy sector attack to Russia, a Florida probe into Meta's AI agent and a game-based lure that slowed AI attack agents."
     },
     {
       "show": "sans-stormcast",
-      "title": "ArtexPot Deception; NemesIIS X-Cmd Header; Unpatched orjson Bugs; F5 BIG-IP RCE (Dec 14th, 2026)",
-      "publishedAt": "2026-12-14T02:00:02.000Z",
-      "minutes": 8,
-      "url": "https://isc.sans.edu/podcastdetail/10216",
+      "title": "Hidden div Phishing Lure; Apple 27.3 Updates; Citrix NetScaler Flaws; Bluetooth Fix (Dec 15 2026)",
+      "publishedAt": "2026-12-15T02:00:03.000Z",
+      "minutes": 5,
+      "url": "https://isc.sans.edu/podcastdetail/10218",
       "ref": "sans-stormcast-0",
       "domains": [
-        "hunting",
+        "defensive",
         "appsec",
         "offensive"
       ],
       "core": true,
-      "summary": "Covers honeypot experiments that distracted AI-driven attack bots, the continued Nemesis attacks with the InfoCon level back at green, a command header technique used to run PowerShell, unpatched vulnerabilities in the orjson Python library, and five F5 BIG-IP updates including an actively exploited remote code execution flaw."
-    },
-    {
-      "show": "cybersecurity-today",
-      "title": "Attackers breach US Cyber Command, NemesIIS hits 3,000 organizations, Maryland declares cyber emergency",
-      "publishedAt": "2026-12-13T23:00:00.000Z",
-      "minutes": 19,
-      "url": "https://cybersecuritytoday.libsyn.com/attackers-breach-us-cyber-command-nemesiis-hits-3000-organizations-maryland-declares-cyber-emergency",
-      "ref": "cybersecurity-today-0",
-      "domains": [
-        "news",
-        "defensive",
-        "icsot",
-        "privacy"
-      ],
-      "core": true,
-      "summary": "Covers the Nemesis and IIS exploitation at over 3,000 organisations, patching complexity, US federal and military intrusions, state unemployment and CGI payroll outages, the Avant breach, the Czech shutdown, Greek systems downtime and the Turntag water sector campaign."
+      "summary": "Covers a phishing page hiding a copied legitimate site in hidden HTML, Apple's 27.3 updates fixing many CVEs, Citrix NetScaler critical flaws including an authentication bypass, and a Microsoft Bluetooth hands-free calling fix."
     },
     {
       "show": "ai-daily-brief",
-      "title": "The AI Gap Is Becoming a Chasm",
-      "publishedAt": "2026-12-13T13:13:35.000Z",
-      "minutes": 26,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
+      "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+      "publishedAt": "2026-12-14T19:37:11.000Z",
+      "minutes": 29,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
       "ref": "ai-daily-brief-0",
       "domains": [
-        "ai",
-        "leadership",
-        "architecture"
-      ],
-      "core": true,
-      "summary": "Argues that organisations using AI agents are pulling ahead of average adopters, citing Satya Nadella's essay on building with intelligence and cost-to-outcome thinking. It also discusses work slop, security overhead and token cost management as drags on value. Contains sponsor segments, which were ignored."
-    },
-    {
-      "show": "shared-security",
-      "title": "Post-Quantum Crypto: The NSA’s New Urgency Explained",
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "minutes": 18,
-      "url": "https://sharedsecurity.net/2026/12/14/post-quantum-crypto-the-nsas-new-urgency-explained/",
-      "ref": "shared-security-0",
-      "domains": [
-        "grc",
         "ai"
       ],
-      "summary": "A discussion of a recent NSA warning on post-quantum cryptography, with guest Jeff Mann giving his view that the announcement is largely political and tied to slow uptake of post-quantum products. The transcript cuts off before covering specific actions."
+      "core": true,
+      "summary": "A non-security AI show on OpenAI's GPT 6.3 Astra model, focusing on cost efficiency, native audio and video understanding and reactions from early testers. Nothing specific to security news."
     },
     {
-      "show": "talkin-bout-infosec-news",
-      "title": "Quantom of Panic - 2026-12-07",
-      "publishedAt": "2026-12-13T21:33:50.000Z",
-      "minutes": 67,
-      "url": "https://bhisnews.transistor.fm/episodes/quantom-of-panic-2026-12-07",
-      "ref": "talkin-bout-infosec-news-0",
+      "show": "click-here",
+      "title": "When national security and American science collide: The story of Qian Xuesen",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "minutes": 22,
+      "url": "https://play.prx.org/listen?ge=prx_8376_35a19b92-d0ca-4c19-8e90-f5f1c8465e78&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
       "domains": [
-        "human"
+        "news"
       ],
-      "summary": "The transcript is a casual pre-show chat among hosts about studio setups and ageing, with no specific security news covered in the text provided."
+      "summary": "Covers the Cold War story of scientist Qian Xuesen and how his forced departure from the US shaped China's missile programme, framed around national security policy. Not a cyber security story."
+    },
+    {
+      "show": "bite-sized-cyber-crime",
+      "title": "Did We Break ECC?",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "minutes": 7,
+      "url": "https://bitesizedcybercrime.podbean.com/e/did-we-break-ecc/",
+      "ref": "bite-sized-cyber-crime-0",
+      "domains": [
+        "privacy",
+        "cti"
+      ],
+      "summary": "Asks whether ECC encryption has been broken; the notes say the answer is uncertain and suggest moving away from it soon. Little further detail is given in the notes."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Vite flaw exploited, GitHub signing key stolen, AI agents vs Tetris | Cyber Security News Dec 14",
+      "publishedAt": "2026-12-14T15:11:21.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "appsec",
+        "cloud"
+      ],
+      "summary": "Covers Vite exploitation with keys stolen from dev servers, six critical Citrix NetScaler flaws, the GitHub breach and signing key replacement, HashiCorp's Terraform outage, GitLab hidden text aimed at AI agents, and the Apex airline data breach."
+    },
+    {
+      "show": "cyberhub",
+      "title": "GitHub Breach Chain, Principal's Not Material 8-K, Airline Supplier Breaches | CyberHub Ep 1221",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "minutes": 19,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "news",
+        "grc",
+        "operations"
+      ],
+      "summary": "Covers the GitHub breach chain, the Principal retirement platform outage and its 8-K filing, airline supplier breaches including Ryanair and LOT, AI-leveraged attacks on state unemployment systems and quick hits on edge device attacks and Nestle's breach."
     }
   ],
   "quietCore": [
-    "cyberwire-daily"
+    "cybersecurity-today"
   ]
 }
