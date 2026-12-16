@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:35:17.313Z",
+  "windowHours": 25,
+  "headline": "Nemesis IIS exploitation, Woolworths cyberattack fallout, Akira ransomware takedown",
+  "overview": "The Microsoft IIS Nemesis flaw dominated coverage, with a self-spreading worm, ransomware crews and AI-assisted intruders all exploiting it, and Trend Micro disclosing a breach tied to it. Australia's Woolworths reported roughly $180 million in lost sales from a cyberattack, while RadNet disclosed three intrusions in three months. Europol-led police action dismantled much of the Akira ransomware group's infrastructure.",
+  "topStories": [
+    {
+      "title": "Nemesis IIS flaw exploited by worms, ransomware and AI-assisted intruders",
+      "summary": "A critical ASP.NET flaw in Microsoft IIS, patched December 8, is being exploited by a self-spreading worm that scans random countries' address ranges, and by ransomware crews that encrypt servers within a day. Attackers are also stealing machine keys so access survives patching, and researchers report an AI-assisted campaign that planted web shells on 81 US government servers.",
+      "refs": [
+        "cybersecurity-today-0",
+        "sans-stormcast-0",
+        "daily-defsec-brief-1",
+        "cyberhub-0",
+        "risky-business-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "tvm",
+        "ai"
+      ]
+    },
+    {
+      "title": "Woolworths cyberattack costs about A$180 million in sales",
+      "summary": "Australia's largest supermarket chain says a second cyber incident starting December 8 disrupted distribution and online shopping, with sales losses through December 13. Reports suggest the Nemesis flaw may be the entry point, and a seller claims to hold data on over 10 million people, which is unverified.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "operations"
+      ]
+    },
+    {
+      "title": "Trend Micro and RadNet disclose breaches",
+      "summary": "Trend Micro says attackers exploiting the IIS flaw stole partner portal data, including names, emails and portal passwords, and it has reset affected passwords. RadNet reported three incidents, including one tied to its Deep Health cloud environment, and said it is seeing rising AI-driven intrusion attempts.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Akira ransomware infrastructure dismantled in Operation Dystopia",
+      "summary": "Police across a dozen countries seized over 300 servers and domains and about $3 million in assets, and arrested a suspected bulletproof hosting provider in Romania. Akira is linked to thousands of attacks and roughly 355 million euros in extortion.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0",
+        "ai-daily-brief-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "cti"
+      ]
+    },
+    {
+      "title": "Supply-chain and identity attacks: Deutz updater and Hostile Harbor kit",
+      "summary": "Attackers compromised the update channel for German engine maker Deutz's diagnostic software, pushing credential stealers to over a thousand devices, with rapidly rewritten payloads. Separately, the Hostile Harbor phishing kit bypasses MFA and adds attacker authenticators to Microsoft 365 accounts.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-1",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Email spoofing via Microsoft 365 passes SPF and DMARC",
+      "summary": "Guardio reports a technique it named SoftSeal, in which attackers used trial Microsoft 365 tenants to send phishing mail that passed SPF and DMARC checks in the names of over 100 brands, including GitHub and Cisco. Microsoft has blocked the trick on its side.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "defensive",
+        "offensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "The cost of doing cybercrime.",
+      "publishedAt": "2026-12-15T21:30:00.000Z",
+      "minutes": 32,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2697/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "cti",
+        "ai",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Covers the Akira takedown, Ukrainian deepfake fraud raids, EU sanctions on an Iranian IRGC unit over supermarket refrigeration sabotage, the Nemesis worm, the Deutz supply-chain attack, and a cryptographers' letter on AI model access. Also includes a sponsored interview on AI voice agents with Pindrop."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Woolworths hack costs $115M, RadNet discloses three breaches, OpenAI offers Australia help",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/woolworths-hack-costs-115m-radnet-discloses-three-breaches-openai-offers-australia-help",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "operations"
+      ],
+      "core": true,
+      "summary": "Reports Woolworths' $115 million USD sales hit, RadNet's breaches, a New Zealand takedown of the Kazu ransomware operator, EU sanctions on Shahid Kaveh, and a Barnes & Noble vendor breach."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Holiday IR Planning; Oracle December CSPU; iCloud Private Relay Leak; NemesIIS Worm (Dec 16 2026)",
+      "publishedAt": "2026-12-16T04:25:11.000Z",
+      "minutes": 5,
+      "url": "https://isc.sans.edu/podcastdetail/10220",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "defensive",
+        "tvm"
+      ],
+      "core": true,
+      "summary": "Brief notes on holiday incident response decision-making, a large Oracle quarterly patch release, and an iCloud Private Relay IP leak reintroduced in an iOS update."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Worm exploits Microsoft NemesIIS flaw, Trend Micro breached in IIS attacks, Police take down Akira ransomware gang",
+      "publishedAt": "2026-12-16T01:15:00.000Z",
+      "minutes": 14,
+      "url": "https://cybersecuritytoday.libsyn.com/worm-exploits-microsoft-nemesiis-flaw-trend-micro-breached-in-iis-attacks-police-take-down-akira-ransomware-gang",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "appsec",
+        "tvm",
+        "cti"
+      ],
+      "core": true,
+      "summary": "Covers the Nemesis worm and related IIS compromises, the Trend Micro breach, the Woolworths hit, RadNet's intrusions, a call for weekly Microsoft patching, and the Akira takedown."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The Next Big Shift in How We Use AI",
+      "publishedAt": "2026-12-15T21:16:31.000Z",
+      "minutes": 28,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "engineering"
+      ],
+      "core": true,
+      "summary": "Discusses AI news including OpenAI's Skydive computer-use interface, new AI-generated math proofs, Time's person of the year, and Azure outages linked to patch volume. Includes sponsor content."
+    },
+    {
+      "show": "risky-business",
+      "title": "Risky Business #864 -- IIS had a bad week",
+      "publishedAt": "2026-12-16T04:43:53.000Z",
+      "minutes": 64,
+      "url": "https://risky.biz/RB864/",
+      "ref": "risky-business-0",
+      "domains": [
+        "news",
+        "ai",
+        "appsec"
+      ],
+      "summary": "Weekly roundup covering IIS problems, deception against AI-agent attackers, and a Chinese open-weight model's hacking ability, plus Trump's AI cybersecurity order. Includes sponsor content."
+    },
+    {
+      "show": "security-now",
+      "title": "SN 1109: Content Control via DNS - DNS Filtering Fiasco",
+      "publishedAt": "2026-12-16T03:17:37.000Z",
+      "minutes": 166,
+      "url": "https://twit.tv/shows/security-now/episodes/1109",
+      "ref": "security-now-0",
+      "domains": [
+        "news",
+        "privacy"
+      ],
+      "summary": "Covers DNS providers being pressured to block content by country, the IIS flaw, and cryptography researcher statements. Sponsored segments excluded."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "AI, Ernie Ford, UN, Hashicorp, CGI, Mailbird, Skydive, NemesIIS, and Aaran Leyland - SWN #642",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "minutes": 36,
+      "url": "https://hntvaudio.libsyn.com/ai-ernie-ford-un-hashicorp-cgi-mailbird-skydive-nemesiis-and-aaran-leyland-swn-642",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Weekly roundup touching on AI, the UN, HashiCorp, CGI, Mailbird, Skydive, and the Nemesis IIS flaw. Show notes only; no detailed content available."
+    },
+    {
+      "show": "hacked",
+      "title": "The Encryption Rumour That Moved Markets",
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "minutes": 79,
+      "url": "https://www.hackedpodcast.com",
+      "ref": "hacked-0",
+      "domains": [
+        "news",
+        "offensive"
+      ],
+      "summary": "Discusses a rumour about an AI cracking RSA, a large fake-job-interview crypto heist, the PHP2Shell issue, and a leaked game port effort. Show notes are limited; the episode is sponsored by NordLayer."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "SoftSeal attack: everything you need to know",
+      "publishedAt": "2026-12-15T15:12:42.000Z",
+      "minutes": 9,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "offensive"
+      ],
+      "summary": "Deep dive on the SoftSeal technique, which let attackers send phishing from Microsoft 365 that passed SPF and DMARC for over 100 brands."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "NemesIIS ransomware, SoftSeal DMARC spoofing, unpatched iPhone exploit | Cyber Security News Dec 15",
+      "publishedAt": "2026-12-15T15:12:24.000Z",
+      "minutes": 5,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "news",
+        "appsec",
+        "defensive"
+      ],
+      "summary": "Daily roundup covering Nemesis-driven ransomware, Hostile Harbor MFA bypass, SoftSeal spoofing, Deutz updater compromise, an unpatched iOS exploit, a worm targeting AI coding tools, and a tampered Mailbird installer."
+    },
+    {
+      "show": "cyberhub",
+      "title": "Who Gets Cut Off? SSA, NemesIIS, Woolworths A$180M, AI Coding Tools, Akira | CyberHub Ep 1222",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "minutes": 21,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "news",
+        "appsec",
+        "cti"
+      ],
+      "summary": "Covers a federal cybersecurity memo, SSA cutting state links, Vite and AI developer tool credential theft, Operation Dystopia, and quick hits including the Woolworths sales hit and a Cisco zero-day."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+      "publishedAt": "2026-12-15T13:15:05.000Z",
+      "minutes": 49,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-534-live-from-vienna-all-the-week-s-data-breaches",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "privacy",
+        "news"
+      ],
+      "summary": "Weekly update with a roundup of recent data breaches; the notes contain only a link, so detail is limited."
+    }
+  ]
+}
