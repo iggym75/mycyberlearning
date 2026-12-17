@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:34:49.763Z",
+  "windowHours": 24,
+  "headline": "Nemesis exploitation, VMware and vCenter attacks, and AI policy fears dominate",
+  "overview": "The Nemesis ASP.NET flaw is driving the day's biggest story, with Trend Micro's partner portal breached and thousands of servers compromised. Attacks on VMware vCenter and an Oracle database flaw dubbed Oracle 24 Shell add pressure on virtualisation and database teams. Policy debate over frontier AI, including proposed regulators and open-model identification rules, is intensifying.",
+  "topStories": [
+    {
+      "title": "Nemesis ASP.NET flaw exploited, hitting Trend Micro's partner portal",
+      "summary": "Attackers rapidly exploited the unauthenticated remote code execution flaw in ASP.NET disclosed December 8. Trend Micro said intruders took portal records from one system, though its core products were unaffected. Huntress reported more than 3,700 servers compromised worldwide with web shells, miners and ransomware.",
+      "refs": [
+        "cyberwire-daily-0",
+        "daily-defsec-brief-0",
+        "security-squawk-0",
+        "cyberhub-0",
+        "the-443-0",
+        "shadowtalk-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "news"
+      ]
+    },
+    {
+      "title": "VMware vCenter and ESXi attacks continue",
+      "summary": "CISA added a critical vCenter flaw to its actively exploited list, and an attacker reportedly used an AI-assisted method to create a rogue admin account. Separately, ransomware operators are abusing an older VMware Tools bypass, with calls to apply mitigations immediately.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cyberwire-daily-0",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "defensive",
+        "tvm",
+        "news"
+      ]
+    },
+    {
+      "title": "Oracle 24 Shell: unauthenticated database command execution",
+      "summary": "Oracle patched a 9.8-rated flaw in the XMLDB web login path that dates to the 2002 release of Oracle Database 9.2. Researchers at Zint, who published a working exploit, say it runs commands before any password check, reachable through the ordinary listener port. Patch level should be checked, not just the version banner.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "sans-stormcast-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "tvm",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Frontier AI safety fears and competing policy proposals",
+      "summary": "G20 leaders voiced urgent warnings about near-term AI incidents. Proposals ranged from a global Technology Stability Board suggested by Canada's prime minister to a US federal AI regulator from OpenAI, insurance-based governance, and a bill requiring identity checks for open-weight model downloads. Critics warn concentration of power is an underrated risk.",
+      "refs": [
+        "ai-daily-brief-0",
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "ai",
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "Phone PIN video guessing and AI-enabled research",
+      "summary": "Researchers reported an AI model guessing phone PINs correctly within ten attempts in several videos of thumb movements. Google said its Gemini Titanium model helped outside researchers report over 100 zero-days in critical systems during early testing.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "ai",
+        "offensive",
+        "hunting"
+      ]
+    },
+    {
+      "title": "Insurers hit by intrusions, and Principal 401(k) lockout",
+      "summary": "Several US insurers disclosed intrusions causing outages and data exposure, with All State planning to pay agencies for disruption. Principal Financial restricted customer systems, locking 401(k) users out since December 3, and a proposed class action followed.",
+      "refs": [
+        "cyberwire-daily-0",
+        "security-squawk-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "operations",
+        "grc"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "NemesIIS to meet you.",
+      "publishedAt": "2026-12-16T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2698/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "appsec",
+        "ai",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers the Nemesis exploitation and Trend Micro portal breach, VMware ransomware abuse, an unpatched iOS sandbox escape, insurer intrusions, an Israeli wiper, and a lawsuit seeking to freeze frontier AI training. Also includes an interview on default-deny security with ThreatLocker, which is sponsored content, and a space report on European satellite communications."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Gemini Titanium 100+ zero-days, Phone PINs from video, Oracle patches 2002 bug",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/gemini-titanium-100-zero-days-phone-pins-from-video-oracle-patches-2002-bug",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "ai",
+        "appsec",
+        "news",
+        "tvm"
+      ],
+      "core": true,
+      "summary": "Covers Google's Gemini Titanium zero-day results, a phone PIN video study, Oracle's 2002-era database bug, a fake police notice phishing campaign, the Rand Reaper wiper, CISA's VMware vCenter listing, Fortinet FortiWeb exploitation, and Omega customer data exposure. Contains a sponsor segment and promotional content, which is excluded."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Cisco ASA/FTD Exploited VPN RCE; BSI Keenadu Android Warnings; Oracle24Shell XDB RCE (Dec 17 2026)",
+      "publishedAt": "2026-12-17T02:55:12.000Z",
+      "minutes": 6,
+      "url": "https://isc.sans.edu/podcastdetail/10222",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "defensive",
+        "tvm",
+        "news"
+      ],
+      "core": true,
+      "summary": "Covers an exploited Cisco ASA and FTD remote access VPN flaw allowing root code execution, German pop-up warnings for Kinedoo Android malware, and the Oracle XMLDB remote code execution flaw."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The Two Great Fears Driving the AI Debate",
+      "publishedAt": "2026-12-16T22:07:57.000Z",
+      "minutes": 30,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "grc",
+        "news"
+      ],
+      "core": true,
+      "summary": "Explores the escalating AI policy debate around the G20, including doom warnings from Microsoft and UK officials, a Canadian proposal for a global governance board, OpenAI's federal regulator proposal, and the TRACE Act for identity checks on open-weight models. Sponsor segments are excluded."
+    },
+    {
+      "show": "smashing-security",
+      "title": "How Tetris and Frogger can slow down an AI hacker",
+      "publishedAt": "2026-12-17T00:00:02.000Z",
+      "minutes": 42,
+      "url": "https://www.smashingsecurity.com/497",
+      "ref": "smashing-security-0",
+      "domains": [
+        "ai",
+        "news",
+        "defensive"
+      ],
+      "summary": "Episode 497 covers how creative tools like Tetris and Frogger might slow AI hackers, and scammers replacing influencer videos with AI-generated content. Includes sponsor content, which is excluded."
+    },
+    {
+      "show": "shadowtalk",
+      "title": "NemesIIS: How Artex and AI Tools Accelerate Mass Exploitation",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "minutes": 27,
+      "url": "https://www.reliaquest.com/resources/podcast",
+      "ref": "shadowtalk-0",
+      "domains": [
+        "appsec",
+        "hunting",
+        "defensive"
+      ],
+      "summary": "Discusses NemesIIS exploitation within a day of patching, why stolen machine keys and cloud credentials outlast patches, and steps including hunting back to December 8 and rotating keys. Sponsored by ReliaQuest."
+    },
+    {
+      "show": "the-443",
+      "title": "A Rough Month in Cybersecurity | Inside the Red Cell | Episode 401",
+      "publishedAt": "2026-12-16T19:39:32.000Z",
+      "minutes": 48,
+      "url": "https://the443.podbean.com/e/a-rough-month-in-cybersecurity-inside-the-red-cell-episode-401/",
+      "ref": "the-443-0",
+      "domains": [
+        "news",
+        "appsec"
+      ],
+      "summary": "Reviews a month of business application breach disclosures, the rapidly exploited NemesIIS Windows Server issue, and rumours about cryptography claims."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "vCenter bypass exploited, Oracle24Shell, Redis CI secrets | Cyber Security News Dec 16",
+      "publishedAt": "2026-12-16T16:05:24.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "tvm",
+        "appsec",
+        "ai",
+        "news"
+      ],
+      "summary": "Covers exploited vCenter authentication bypass with signing key theft, a NetScaler SVM login bypass, an OnlyOffice Linux flaw, Oracle 24 Shell, a Redis CI secrets compromise, and a Hugging Face model hiding malware instructions in its chat template."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Oracle24Shell: everything you need to know",
+      "publishedAt": "2026-12-16T16:04:59.000Z",
+      "minutes": 10,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "appsec",
+        "offensive",
+        "tvm"
+      ],
+      "summary": "Deep dive on Oracle 24 Shell: an AWS-style authorization header bug in XMLDB that gives command execution before any password check, affecting versions 19, 21 and 23 and reachable via the standard listener port."
+    },
+    {
+      "show": "cyberhub",
+      "title": "Your Vendor's Breach Is Yours: Principal Exec Freeze, Trend Micro, DEUTZ, M365 | CyberHub Ep 1223",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "minutes": 16,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "news",
+        "grc",
+        "appsec"
+      ],
+      "summary": "Covers Principal's partial restoration of 401(k) access and executive trading freezes at over 26 companies, Trend Micro's NemesIIS-linked breach, a DEUTZ updater hijack, Hostile Harbor Microsoft 365 takeovers, and several quick hits. Sponsored content may be present."
+    },
+    {
+      "show": "security-squawk",
+      "title": "Principal 401(k) Lockout, Maryland's Cyber Emergency, and an AI Agent's 54 Hours Inside a Lender",
+      "publishedAt": "2026-12-16T12:22:22.000Z",
+      "minutes": 48,
+      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/principal-401k-lockout-marylands-cyber-emergency-and-an-ai-agents-54-hours-inside-a-lender-WUZFY4Fw/",
+      "ref": "security-squawk-0",
+      "domains": [
+        "news",
+        "grc",
+        "operations"
+      ],
+      "summary": "Covers the Principal Financial 401(k) lockout lawsuit, Maryland's state of emergency over unemployment system attacks, and an AI agent's 54-hour intrusion into a lender."
+    },
+    {
+      "show": "talkin-bout-infosec-news",
+      "title": "The Cyber Wrath of AI - 2026-12-14",
+      "publishedAt": "2026-12-16T10:00:00.000Z",
+      "minutes": 63,
+      "url": "https://bhisnews.transistor.fm/episodes/the-cyber-wrath-of-ai-2026-12-14",
+      "ref": "talkin-bout-infosec-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "A conversational episode with little concrete news; the notes mostly cover banter about the year ending and holiday plans, with no specific stories identified in the text."
+    }
+  ],
+  "quietCore": [
+    "cybersecurity-today"
+  ]
+}
