@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:35:36.710Z",
+  "windowHours": 25,
+  "headline": "AI-driven intrusions hit US agencies and insurers; Microsoft IIS and vCenter flaws exploited",
+  "overview": "AI-assisted attacks dominated the day, from a Microsoft IIS campaign that reached the US Justice Department to insurers disclosing breaches. Several actively exploited flaws were added to CISA's catalogue, and vendors and regulators pushed back on AI-speed threats and fragile patching.",
+  "topStories": [
+    {
+      "title": "AI-powered campaign exploiting Microsoft IIS reaches US government",
+      "summary": "An AI-driven intrusion tied to a December 9 IIS weakness reportedly swept roughly 80 US agencies, with the Justice Department confirming a breach of a legacy emergency alert system that has since been taken offline. Researchers only gained visibility after the attackers accidentally exposed their own data.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "offensive",
+        "news",
+        "cloud"
+      ]
+    },
+    {
+      "title": "Insurers hit by suspicious activity and data breaches",
+      "summary": "Allstate, MetLife and Athene disclosed incidents, with Allstate's filing pointing to AI-driven attacks that locked customers out of accounts over Thanksgiving; Allstate reportedly offered agents compensation and does not expect a material financial impact.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "news",
+        "grc"
+      ]
+    },
+    {
+      "title": "AI-assisted attacks and ransomware reach record levels",
+      "summary": "Reports indicate ransomware hit an all-time monthly high in November, with a newcomer group leading activity, and that many criminal groups now use AI to speed up attacks and data sorting. Swiss incidents also rose sharply in early December, with officials linking part of that to open source AI agent tools.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Exploited flaws in vCenter, SAP, Cisco and Fortinet products",
+      "summary": "A vCenter flaw was used in an AI-assisted attack that dumped a directory and stole a SAML signing key, while a critical SAP NetWeaver flaw was exploited to log in with privileged accounts. CISA added 22 exploited bugs across several vendors to its catalogue, and a Cisco ASA/FTD flaw with a maximum severity score is also being exploited.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyberhub-0"
+      ],
+      "domains": [
+        "tvm",
+        "news"
+      ]
+    },
+    {
+      "title": "Barracuda email gateway zero-day exploited on limited devices",
+      "summary": "Barracuda patched an unauthenticated command injection flaw in its email security gateway that has been exploited against a small number of devices; exposed web interfaces should be treated as potentially compromised.",
+      "refs": [
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "tvm",
+        "appsec"
+      ]
+    },
+    {
+      "title": "Linux Dirty Wrap flaw allows local root escalation",
+      "summary": "A newly published Linux kernel flaw lets an ordinary user overwrite a file's in-memory copy and gain root, with reports it can escape default containers on some systems; several major distributions had no fix available at the time of reporting.",
+      "refs": [
+        "daily-defsec-brief-2"
+      ],
+      "domains": [
+        "tvm",
+        "defensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "An open door in Washington.",
+      "publishedAt": "2026-12-17T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2699/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "offensive",
+        "tvm",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers the Microsoft IIS campaign reaching the Justice Department, the CISA catalogue additions, Swiss incident growth, record ransomware activity, a fake holiday invite lure using ScreenConnect, Germany's use of malware to warn victims, Google's Gemini Titanium cyber model, and a record EU fine against TikTok. Includes a sponsored interview with Anaconda's CEO on patching pace."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "DOJ breached in NemesIIS wave, US insurers hit by cyberattacks, Anthropic and Google pause Mercor",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/doj-breached-in-nemesiis-wave-us-insurers-hit-by-cyberattacks-anthropic-and-google-pause-mercor",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "offensive",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the DOJ breach in the IIS campaign, insurer incidents including Allstate, MetLife and Athene, Anthropic and Google pausing work with a data firm after an attack, a large Abbott breach, and criminal groups' use of AI. Also reports a spyware exploit through WeChat and an Alberta data incident."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
+      "publishedAt": "2026-12-18T03:05:10.000Z",
+      "minutes": 5,
+      "url": "https://isc.sans.edu/podcastdetail/10224",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "tvm",
+        "appsec",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers scanning and SSH login attempts against exposed AI tooling, a PHP security update with escaping and MySQL-related injection issues, and an actively exploited Barracuda email gateway command injection flaw."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "On the Eve of Disruption. Our Year End Discussion with David Shipley and Jim Love",
+      "publishedAt": "2026-12-18T05:15:00.000Z",
+      "minutes": 44,
+      "url": "https://cybersecuritytoday.libsyn.com/on-the-eve-of-disruption-our-year-end-discussion-with-david-shipley-and-jim-love",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "leadership",
+        "human",
+        "news"
+      ],
+      "core": true,
+      "summary": "A year-end discussion on Canada's cyber preparedness, critical infrastructure such as water and hospitals, personal resilience for households, burnout among security staff, and a personal credit card fraud experience."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+      "publishedAt": "2026-12-17T20:08:59.000Z",
+      "minutes": 28,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "career"
+      ],
+      "core": true,
+      "summary": "Covers OpenAI's IPO timing and funding struggles, Google's Titanium cyber model, Meta's Muse agent and token budgets, and a review of data on AI's effect on productivity, hiring and job anxiety."
+    },
+    {
+      "show": "click-here",
+      "title": "MIT scientists built a digital brain. What can it tell us about our own?",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "minutes": 18,
+      "url": "https://play.prx.org/listen?ge=prx_8376_27f927dc-5fd8-477b-88a8-790d48317e39&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "ai"
+      ],
+      "summary": "A rerun episode on MIT researchers building digital models of brain learning, memory and language. The notes do not cover any current security news."
+    },
+    {
+      "show": "risky-business",
+      "title": "Soap Box: AI assistants are being attacked via email",
+      "publishedAt": "2026-12-18T00:39:00.000Z",
+      "minutes": 30,
+      "url": "https://risky.biz/SOAPBOX114/",
+      "ref": "risky-business-0",
+      "domains": [
+        "ai",
+        "defensive"
+      ],
+      "summary": "A sponsored chat with Sublime Security's CEO about emerging email-based attacks targeting AI assistants."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "1Password breach root cause: a fake job interview, a stolen token, a tag that skipped review",
+      "publishedAt": "2026-12-18T00:31:35.000Z",
+      "minutes": 9,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "engineering"
+      ],
+      "summary": "Explains the root cause of the November 1Password breach, from a fake recruiter interview through to a production deployment bypass."
+    },
+    {
+      "show": "cyber-bites",
+      "title": "Cyber Bites - 18th December 2026",
+      "publishedAt": "2026-12-17T22:01:22Z",
+      "minutes": 6,
+      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-18th-december-2026/id1756244582",
+      "ref": "cyber-bites-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Looks back at recent cyber security activity in Australia. The notes do not describe specific stories."
+    },
+    {
+      "show": "security-weekly",
+      "title": "AI Is Great, Until Its Not - PSW #957",
+      "publishedAt": "2026-12-17T22:00:00.000Z",
+      "minutes": 128,
+      "url": "https://pswonly.libsyn.com/ai-is-great-until-its-not-psw-957",
+      "ref": "security-weekly-0",
+      "domains": [
+        "news",
+        "tvm",
+        "ai"
+      ],
+      "summary": "A broad news roundup covering a Cisco ASA/FTD zero-day, a NetScaler bootkit, AI-assisted exploit work, Mirai attacks on IoT and OT, and several breaches and sanctions."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Microsoft 365 account hacked: the cleanup steps, in order",
+      "publishedAt": "2026-12-17T21:46:53.000Z",
+      "minutes": 9,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "defensive",
+        "cloud",
+        "operations"
+      ],
+      "summary": "Walks through cleaning up a compromised Microsoft 365 account, covering rogue devices, sign-in methods, and why password resets alone are not enough."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Dirty Wrap (CVE-2026-145930): everything you need to know",
+      "publishedAt": "2026-12-17T14:54:49.000Z",
+      "minutes": 8,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-2",
+      "domains": [
+        "tvm",
+        "defensive"
+      ],
+      "summary": "Explains the Dirty Wrap Linux kernel flaw, how it gives local root and can escape containers, and which distributions lacked fixes."
+    },
+    {
+      "show": "cyberhub",
+      "title": "AI-Speed Attacks: Allstate, MetLife, Athene, vCenter & SAP Exploited | CyberHub Ep 1224",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "minutes": 19,
+      "url": "https://www.cyberhubpodcast.com",
+      "ref": "cyberhub-0",
+      "domains": [
+        "tvm",
+        "news",
+        "grc"
+      ],
+      "summary": "Covers AI-assisted attacks on vCenter and SAP NetWeaver, insurer disclosures, state emergencies over cyber attacks, and several KEV additions for Cisco, Fortinet and ONLYOFFICE."
+    }
+  ]
+}
