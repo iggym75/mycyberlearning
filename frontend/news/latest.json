@@ -1,262 +1,205 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T08:35:36.710Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T08:39:33.014Z",
   "windowHours": 25,
-  "headline": "AI-driven intrusions hit US agencies and insurers; Microsoft IIS and vCenter flaws exploited",
-  "overview": "AI-assisted attacks dominated the day, from a Microsoft IIS campaign that reached the US Justice Department to insurers disclosing breaches. Several actively exploited flaws were added to CISA's catalogue, and vendors and regulators pushed back on AI-speed threats and fragile patching.",
+  "headline": "Steel C returns as a RAT, Cisco ASA flaw exploited, Redis CI breach and PHP patches",
+  "overview": "Today's shows cover a revived info-stealer turned remote access trojan, a run of government and vendor breaches, and urgent patch advisories across firewalls, databases and backup software. Several episodes also looked at AI's growing role in finding vulnerabilities and at post-quantum cryptography timelines. The unifying theme is that patching pressure and attacker speed are both rising.",
   "topStories": [
     {
-      "title": "AI-powered campaign exploiting Microsoft IIS reaches US government",
-      "summary": "An AI-driven intrusion tied to a December 9 IIS weakness reportedly swept roughly 80 US agencies, with the Justice Department confirming a breach of a legacy emergency alert system that has since been taken offline. Researchers only gained visibility after the attackers accidentally exposed their own data.",
+      "title": "Steal C returns as a full remote access trojan",
+      "summary": "Stadia, a successor to the Steal C infostealer that was disrupted in June, has been sold on cybercrime forums as a malware-as-a-service with six modules, including hidden desktop control. Researchers say it appears to be in early active use, and its C2 was hosted in Russia.",
       "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0"
+        "cyberwire-daily-0"
       ],
       "domains": [
         "offensive",
         "news",
-        "cloud"
+        "defensive"
       ]
     },
     {
-      "title": "Insurers hit by suspicious activity and data breaches",
-      "summary": "Allstate, MetLife and Athene disclosed incidents, with Allstate's filing pointing to AI-driven attacks that locked customers out of accounts over Thanksgiving; Allstate reportedly offered agents compensation and does not expect a material financial impact.",
+      "title": "Government and critical service incidents continue",
+      "summary": "The US State Department took several systems offline amid a possible incident tied to a widely exploited IIS flaw, while Charles Schwab kept its Thinkorswim desktop platform offline after a security alert. Finland's security service warned that Russian intelligence is hijacking Signal accounts via recovery-key phishing and malicious QR codes.",
       "refs": [
-        "cyber-security-headlines-0",
-        "cyberhub-0"
-      ],
-      "domains": [
-        "news",
-        "grc"
-      ]
-    },
-    {
-      "title": "AI-assisted attacks and ransomware reach record levels",
-      "summary": "Reports indicate ransomware hit an all-time monthly high in November, with a newcomer group leading activity, and that many criminal groups now use AI to speed up attacks and data sorting. Swiss incidents also rose sharply in early December, with officials linking part of that to open source AI agent tools.",
-      "refs": [
-        "cyberwire-daily-0",
+        "cyberwire-daily-1",
         "cyber-security-headlines-0"
       ],
       "domains": [
         "news",
-        "offensive"
+        "defensive",
+        "cti"
       ]
     },
     {
-      "title": "Exploited flaws in vCenter, SAP, Cisco and Fortinet products",
-      "summary": "A vCenter flaw was used in an AI-assisted attack that dumped a directory and stole a SAML signing key, while a critical SAP NetWeaver flaw was exploited to log in with privileged accounts. CISA added 22 exploited bugs across several vendors to its catalogue, and a Cisco ASA/FTD flaw with a maximum severity score is also being exploited.",
+      "title": "Redis CI pipeline breach exposed secrets",
+      "summary": "Attackers breached a test result service, harvested credentials, and injected malicious GitHub workflows into Redis repositories, stealing CI secrets and backup data. Redis found no tampering with packages or images and is rotating signing keys.",
       "refs": [
-        "cyberwire-daily-0",
-        "cyberhub-0"
+        "cyberwire-daily-1"
       ],
       "domains": [
-        "tvm",
+        "appsec",
+        "defensive",
         "news"
       ]
     },
     {
-      "title": "Barracuda email gateway zero-day exploited on limited devices",
-      "summary": "Barracuda patched an unauthenticated command injection flaw in its email security gateway that has been exploited against a small number of devices; exposed web interfaces should be treated as potentially compromised.",
+      "title": "Critical flaws in Cisco ASA/FTD, Oracle XML DB and PHP",
+      "summary": "Cisco's maximum-severity VPN web server flaw is being exploited, with over 130,000 exposed hosts counted. Oracle patched a 24-year-old pre-authentication RCE in XML DB, and PHP released fixes for 15 flaws, five rated critical, with EOL branches urged to upgrade.",
       "refs": [
-        "sans-stormcast-0"
+        "cyberwire-daily-1"
       ],
       "domains": [
         "tvm",
+        "defensive",
         "appsec"
       ]
     },
     {
-      "title": "Linux Dirty Wrap flaw allows local root escalation",
-      "summary": "A newly published Linux kernel flaw lets an ordinary user overwrite a file's in-memory copy and gain root, with reports it can escape default containers on some systems; several major distributions had no fix available at the time of reporting.",
+      "title": "AI accelerates vulnerability discovery and the debt problem",
+      "summary": "Google's Gemini Titanium reportedly found over 100 zero-days in 48 hours of testing, and guests argued that remediation, not detection, is the real bottleneck. Craig McLuckie described a debt problem where AI makes chaining medium-severity flaws cheap and open-source maintainers are overwhelmed.",
       "refs": [
-        "daily-defsec-brief-2"
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
       ],
       "domains": [
-        "tvm",
-        "defensive"
+        "ai",
+        "appsec",
+        "engineering"
+      ]
+    },
+    {
+      "title": "Post-quantum cryptography urgency rises",
+      "summary": "An Anthropic-reported quantum algorithm weakens the lattice assumptions behind NIST's first PQC standards, though it is not an immediate break. A separate AI-found classical attack on legacy encryption prompted the NSA and others to urge faster migration, pushing timelines toward 2030 and making crypto agility essential.",
+      "refs": [
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "cloud",
+        "grc",
+        "ai"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "An open door in Washington.",
-      "publishedAt": "2026-12-17T21:30:00.000Z",
-      "minutes": 31,
-      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2699/notes",
+      "title": "The RAT is out of the bag. [Research Saturday]",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "minutes": 19,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/454/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "news",
         "offensive",
-        "tvm",
+        "news",
         "defensive"
       ],
       "core": true,
-      "summary": "Covers the Microsoft IIS campaign reaching the Justice Department, the CISA catalogue additions, Swiss incident growth, record ransomware activity, a fake holiday invite lure using ScreenConnect, Germany's use of malware to warn victims, Google's Gemini Titanium cyber model, and a record EU fine against TikTok. Includes a sponsored interview with Anaconda's CEO on patching pace."
+      "summary": "Research Saturday interview with Daniel Kelly of Veronis Threat Labs on Stadia, the successor to the Steal C infostealer, now operating as a RAT with six modules. Mostly the discussion covers its subscription pricing, the hidden desktop control module, and how operation endgame's takedown did not end the developers' operations. The episode is a reprint of prior research content."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "When diplomacy disconnects.",
+      "publishedAt": "2026-12-18T21:55:00.000Z",
+      "minutes": 32,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2700/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "tvm",
+        "cloud",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Daily briefing covering the State Department outage, Finnish warnings on Signal hijacking, PHP and Cisco patches, Schwab's trading outage, the Redis CI breach, Oracle XML DB flaw, Dark Apex phishing, and a Pennsylvania license plate reader legal question. Also an interview with Aliro Quantum co-founder Mike Kubudu on lattice cryptography and PQC timelines."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "DOJ breached in NemesIIS wave, US insurers hit by cyberattacks, Anthropic and Google pause Mercor",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/doj-breached-in-nemesiis-wave-us-insurers-hit-by-cyberattacks-anthropic-and-google-pause-mercor",
+      "title": "The Department of Know: Distracting agents, paying tech debt, GPT-6.3 reading lips",
+      "publishedAt": "2026-12-18T21:36:00.000Z",
+      "minutes": 33,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-distracting-agents-paying-tech-debt-gpt-63-reading-lips",
       "ref": "cyber-security-headlines-0",
       "domains": [
+        "ai",
         "news",
-        "offensive",
+        "grc",
         "privacy"
       ],
       "core": true,
-      "summary": "Covers the DOJ breach in the IIS campaign, insurer incidents including Allstate, MetLife and Athene, Anthropic and Google pausing work with a data firm after an attack, a large Abbott breach, and criminal groups' use of AI. Also reports a spyware exploit through WeChat and an Alberta data incident."
-    },
-    {
-      "show": "sans-stormcast",
-      "title": "MCP Scans and AI-Named SSH Logins; PHP Security Update; Exploited Barracuda ESG Flaw (Dec 18 2026)",
-      "publishedAt": "2026-12-18T03:05:10.000Z",
-      "minutes": 5,
-      "url": "https://isc.sans.edu/podcastdetail/10224",
-      "ref": "sans-stormcast-0",
-      "domains": [
-        "tvm",
-        "appsec",
-        "defensive"
-      ],
-      "core": true,
-      "summary": "Covers scanning and SSH login attempts against exposed AI tooling, a PHP security update with escaping and MySQL-related injection issues, and an actively exploited Barracuda email gateway command injection flaw."
+      "summary": "Panel discussion covering Google's Gemini Titanium vulnerability findings, RadNet's repeated breaches, OpenAI's offer to Australia, CISA's lapsed testing contract, technical debt as an exploitability issue, and GPT video processing privacy risks."
     },
     {
       "show": "cybersecurity-today",
-      "title": "On the Eve of Disruption. Our Year End Discussion with David Shipley and Jim Love",
-      "publishedAt": "2026-12-18T05:15:00.000Z",
-      "minutes": 44,
-      "url": "https://cybersecuritytoday.libsyn.com/on-the-eve-of-disruption-our-year-end-discussion-with-david-shipley-and-jim-love",
+      "title": "Kubernetes creator Craig McLuckie on the debtpocalypse: 30 years of bad code comes due",
+      "publishedAt": "2026-12-18T23:00:00.000Z",
+      "minutes": 27,
+      "url": "https://cybersecuritytoday.libsyn.com/kubernetes-creator-craig-mcluckie-on-the-debtpocalypse-30-years-of-bad-code-comes-due",
       "ref": "cybersecurity-today-0",
       "domains": [
-        "leadership",
-        "human",
-        "news"
+        "cloud",
+        "ai",
+        "architecture"
       ],
       "core": true,
-      "summary": "A year-end discussion on Canada's cyber preparedness, critical infrastructure such as water and hospitals, personal resilience for households, burnout among security staff, and a personal credit card fraud experience."
+      "summary": "Interview with Craig McLuckie on tech debt, the risks of concentrated hyperscaler and frontier-lab dependence, AI agent identity, and control of autonomous systems. The episode was recorded before several later government breaches, which it does not cover."
     },
     {
       "show": "ai-daily-brief",
-      "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
-      "publishedAt": "2026-12-17T20:08:59.000Z",
-      "minutes": 28,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+      "title": "AI Is Moving Faster Than Science Can Keep Up",
+      "publishedAt": "2026-12-18T20:45:11.000Z",
+      "minutes": 30,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "career"
+        "news"
       ],
       "core": true,
-      "summary": "Covers OpenAI's IPO timing and funding struggles, Google's Titanium cyber model, Meta's Muse agent and token budgets, and a review of data on AI's effect on productivity, hiring and job anxiety."
-    },
-    {
-      "show": "click-here",
-      "title": "MIT scientists built a digital brain. What can it tell us about our own?",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "minutes": 18,
-      "url": "https://play.prx.org/listen?ge=prx_8376_27f927dc-5fd8-477b-88a8-790d48317e39&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
-      "ref": "click-here-0",
-      "domains": [
-        "ai"
-      ],
-      "summary": "A rerun episode on MIT researchers building digital models of brain learning, memory and language. The notes do not cover any current security news."
-    },
-    {
-      "show": "risky-business",
-      "title": "Soap Box: AI assistants are being attacked via email",
-      "publishedAt": "2026-12-18T00:39:00.000Z",
-      "minutes": 30,
-      "url": "https://risky.biz/SOAPBOX114/",
-      "ref": "risky-business-0",
-      "domains": [
-        "ai",
-        "defensive"
-      ],
-      "summary": "A sponsored chat with Sublime Security's CEO about emerging email-based attacks targeting AI assistants."
+      "summary": "Headlines on Meta's enterprise Muse plans, OpenAI's delayed device, Mistral's new open-weight models, and cyber attacks on government and banking targets. The main episode covers Anthropic's Claude Conjectures initiative for biology research and debate about AI's role in science."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "1Password breach root cause: a fake job interview, a stolen token, a tag that skipped review",
-      "publishedAt": "2026-12-18T00:31:35.000Z",
-      "minutes": 9,
+      "title": "1Leak: what it is, how a web page measured 1Password's autofill menu, and what to do",
+      "publishedAt": "2026-12-19T03:54:30.000Z",
+      "minutes": 8,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
         "appsec",
-        "engineering"
+        "privacy",
+        "defensive"
       ],
-      "summary": "Explains the root cause of the November 1Password breach, from a fake recruiter interview through to a production deployment bypass."
+      "summary": "Covers the 1Leak research on 1Password's inline autofill menu, which lets a web page infer saved email addresses by measuring the menu's height. The card-digit and name leaks were fixed, but email suggestions remain on by default."
     },
     {
-      "show": "cyber-bites",
-      "title": "Cyber Bites - 18th December 2026",
-      "publishedAt": "2026-12-17T22:01:22Z",
-      "minutes": 6,
-      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-18th-december-2026/id1756244582",
-      "ref": "cyber-bites-0",
+      "show": "security-weekly-news",
+      "title": "ARTEX, Ghostbroker, DOJ, Backups, Cisco, Amazon Bee, Clarence Darrow, and Josh Marpet - SWN #643",
+      "publishedAt": "2026-12-18T22:00:00.000Z",
+      "minutes": 35,
+      "url": "https://hntvaudio.libsyn.com/artex-ghostbroker-doj-backups-cisco-amazon-bee-clarence-darrow-and-josh-marpet-swn-643",
+      "ref": "security-weekly-news-0",
       "domains": [
         "news"
       ],
-      "summary": "Looks back at recent cyber security activity in Australia. The notes do not describe specific stories."
-    },
-    {
-      "show": "security-weekly",
-      "title": "AI Is Great, Until Its Not - PSW #957",
-      "publishedAt": "2026-12-17T22:00:00.000Z",
-      "minutes": 128,
-      "url": "https://pswonly.libsyn.com/ai-is-great-until-its-not-psw-957",
-      "ref": "security-weekly-0",
-      "domains": [
-        "news",
-        "tvm",
-        "ai"
-      ],
-      "summary": "A broad news roundup covering a Cisco ASA/FTD zero-day, a NetScaler bootkit, AI-assisted exploit work, Mirai attacks on IoT and OT, and several breaches and sanctions."
+      "summary": "Episode notes list a broad mix of topics including ARTEX, Ghostbroker, DOJ, backups, Cisco and insurance, but the provided text contains no detail on what was covered beyond the topic list."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "Microsoft 365 account hacked: the cleanup steps, in order",
-      "publishedAt": "2026-12-17T21:46:53.000Z",
-      "minutes": 9,
+      "title": "Barracuda email gateway exploited, 1Password fake-job breach | Cyber Security News Dec 18",
+      "publishedAt": "2026-12-18T14:41:47.000Z",
+      "minutes": 6,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-1",
       "domains": [
+        "appsec",
         "defensive",
-        "cloud",
-        "operations"
-      ],
-      "summary": "Walks through cleaning up a compromised Microsoft 365 account, covering rogue devices, sign-in methods, and why password resets alone are not enough."
-    },
-    {
-      "show": "daily-defsec-brief",
-      "title": "Dirty Wrap (CVE-2026-145930): everything you need to know",
-      "publishedAt": "2026-12-17T14:54:49.000Z",
-      "minutes": 8,
-      "url": "https://riverside.com",
-      "ref": "daily-defsec-brief-2",
-      "domains": [
-        "tvm",
-        "defensive"
-      ],
-      "summary": "Explains the Dirty Wrap Linux kernel flaw, how it gives local root and can escape containers, and which distributions lacked fixes."
-    },
-    {
-      "show": "cyberhub",
-      "title": "AI-Speed Attacks: Allstate, MetLife, Athene, vCenter & SAP Exploited | CyberHub Ep 1224",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "minutes": 19,
-      "url": "https://www.cyberhubpodcast.com",
-      "ref": "cyberhub-0",
-      "domains": [
-        "tvm",
         "news",
-        "grc"
+        "tvm"
       ],
-      "summary": "Covers AI-assisted attacks on vCenter and SAP NetWeaver, insurer disclosures, state emergencies over cyber attacks, and several KEV additions for Cisco, Fortinet and ONLYOFFICE."
+      "summary": "Covers Barracuda email gateway exploitation through a new flaw, Ping Identity AM self-registration abuse, Acronis cPanel backup plugin flaws, SonicWall SMA 1000 login bypass, the 1Password breach origin via a fake job interview, Node.js 26 JSON crash flaw, and a leaked CI key in Julia packages."
     }
+  ],
+  "quietCore": [
+    "sans-stormcast"
   ]
 }
