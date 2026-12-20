@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:34:01.569Z",
+  "windowHours": 24,
+  "headline": "Quantum-era crypto urgency and space sovereignty take centre stage",
+  "overview": "Today's main episode centres on the shrinking timeline for cryptographic risk, with a guest arguing that post-quantum standards are resistant rather than proven safe and that crypto agility is now essential. A companion space briefing looks at how nations may build and own their own satellite constellations instead of leasing foreign capacity.",
+  "topStories": [
+    {
+      "title": "Post-quantum cryptography migration becomes more urgent",
+      "summary": "A special edition discusses a reported quantum algorithm that weakens structured lattice problems, which the guest says reduces confidence in long-term security but does not break post-quantum standards. Separately, agencies urged immediate migration because an AI-found weakness in current RSA and elliptic curve systems does not need a quantum computer.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "defensive",
+        "cti",
+        "architecture"
+      ]
+    },
+    {
+      "title": "Nations seek owned space infrastructure",
+      "summary": "In a space cyber briefing, a guest from Eclipse Space describes a model for sharing megaconstellation technology so countries can own satellite networks and manufacture them locally. The aim is to reduce reliance on leased foreign capacity and concerns about kill switches. The company is positioned as an international, ITAR-free provider.",
+      "refs": [
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "news",
+        "architecture",
+        "engineering"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Navigating quantum security: Insights from Michael Cubeddu. [Special Edition]",
+      "publishedAt": "2026-12-20T06:00:00.000Z",
+      "minutes": 41,
+      "url": "https://thecyberwire.com/podcasts/special-edition/114/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "defensive",
+        "cti",
+        "architecture"
+      ],
+      "core": true,
+      "summary": "A special edition with quantum security co-founder Michael Kubadou covers the lattice attack paper, the agency call for faster post-quantum migration, and the case for crypto agility. The discussion also covers the difference between quantum-resistant and quantum-safe, and the trade-offs of lattice designs."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "A new model for space sovereignty. [T-Minus: Space-Cyber Briefing]",
+      "publishedAt": "2026-12-20T06:00:00.000Z",
+      "minutes": 22,
+      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "architecture",
+        "engineering"
+      ],
+      "core": true,
+      "summary": "A space briefing, with a sponsor segment removed, interviews Eclipse Space's CEO about his career at SpaceX and his company's plan to share constellation technology. The episode covers in-country manufacturing, sovereignty concerns, and cost per delivered throughput. This is not a vendor pitch."
+    }
+  ],
+  "quietCore": [
+    "cyber-security-headlines",
+    "sans-stormcast",
+    "cybersecurity-today",
+    "ai-daily-brief"
+  ]
+}
