@@ -1,71 +1,163 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T08:34:01.569Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T08:34:18.071Z",
   "windowHours": 24,
-  "headline": "Quantum-era crypto urgency and space sovereignty take centre stage",
-  "overview": "Today's main episode centres on the shrinking timeline for cryptographic risk, with a guest arguing that post-quantum standards are resistant rather than proven safe and that crypto agility is now essential. A companion space briefing looks at how nations may build and own their own satellite constellations instead of leasing foreign capacity.",
+  "headline": "Mitel and SonicWall exploits, fake GitHub fixes, and a wave of government and retail breaches",
+  "overview": "Monday's shows lead with actively exploited flaws in Mitel's business telephony products, a SonicWall API authentication bypass and a LiteLLM vulnerability that exposes stored AI provider credentials. Attacks on energy firms, government agencies, payment processors and grocery and retail brands dominate the wider news, with several AI-assisted intrusions noted. A fake recruiter campaign that led to a password manager breach rounds out the day.",
   "topStories": [
     {
-      "title": "Post-quantum cryptography migration becomes more urgent",
-      "summary": "A special edition discusses a reported quantum algorithm that weakens structured lattice problems, which the guest says reduces confidence in long-term security but does not break post-quantum standards. Separately, agencies urged immediate migration because an AI-found weakness in current RSA and elliptic curve systems does not need a quantum computer.",
+      "title": "Mitel exploited flaws added to KEV catalog",
+      "summary": "Mitel identified eight vulnerabilities exploited in attacks earlier in December, and CISA added them to its catalog with a deadline for federal agencies to patch and triage. Affected products include MyCollab and related systems, with hardening advised for internet-reachable installs.",
       "refs": [
-        "cyberwire-daily-0"
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0",
+        "sans-stormcast-0"
       ],
       "domains": [
         "defensive",
-        "cti",
-        "architecture"
+        "tvm",
+        "news"
       ]
     },
     {
-      "title": "Nations seek owned space infrastructure",
-      "summary": "In a space cyber briefing, a guest from Eclipse Space describes a model for sharing megaconstellation technology so countries can own satellite networks and manufacture them locally. The aim is to reduce reliance on leased foreign capacity and concerns about kill switches. The company is positioned as an international, ITAR-free provider.",
+      "title": "Attacks on federal agencies and US states using AI-driven exploitation",
+      "summary": "Attackers reportedly used an AI hacking framework to exploit a Microsoft IIS flaw within hours of disclosure, breaching multiple federal agencies and courts, with accounts differing on scale. Missouri and Maryland declared cyber emergencies as unemployment systems in at least 17 states were hit.",
       "refs": [
-        "cyberwire-daily-1"
+        "cybersecurity-today-0"
       ],
       "domains": [
         "news",
-        "architecture",
-        "engineering"
+        "offensive",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Australian and Canadian breaches hit retail, payments and government",
+      "summary": "Australia's Home Affairs department responded to an incident, and a wave of attacks has hit more than 60 Australian organisations, with a major supermarket losing data on up to 14 million customers and taking online shopping offline. In Canada, the largest payment processor confirmed a breach of merchant tools, with many merchants still lacking full access.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "privacy",
+        "operations"
+      ]
+    },
+    {
+      "title": "Polish energy companies disrupted by cyber attacks",
+      "summary": "Two of Poland's largest energy firms disclosed attacks that disrupted operations and may have exposed data. Fuel station payments were hit at one, and the distributor's sales systems were compromised at the other, with no evidence yet linking the two.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "icsot"
+      ]
+    },
+    {
+      "title": "SonicWall and LiteLLM vulnerabilities to patch",
+      "summary": "A SonicWall SMA 1000 API authentication bypass can expose appliance configuration and secrets, with full appliance access possible if the API and management interface are internet-exposed. A LiteLLM flaw exposes stored AI provider credentials and environment variables, with patches available for enterprise versions.",
+      "refs": [
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "ai",
+        "tvm"
+      ]
+    },
+    {
+      "title": "Fake GitHub fixes push malware to developers",
+      "summary": "Threat actors posted tailored fake fixes on bug reports in GitHub repositories, tricking users into running a PowerShell command that installs malware. One researcher counted dozens of malicious comments from many accounts across numerous repositories.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "news"
       ]
     }
   ],
   "episodes": [
     {
-      "show": "cyberwire-daily",
-      "title": "Navigating quantum security: Insights from Michael Cubeddu. [Special Edition]",
-      "publishedAt": "2026-12-20T06:00:00.000Z",
-      "minutes": 41,
-      "url": "https://thecyberwire.com/podcasts/special-edition/114/notes",
-      "ref": "cyberwire-daily-0",
-      "domains": [
-        "defensive",
-        "cti",
-        "architecture"
-      ],
-      "core": true,
-      "summary": "A special edition with quantum security co-founder Michael Kubadou covers the lattice attack paper, the agency call for faster post-quantum migration, and the case for crypto agility. The discussion also covers the difference between quantum-resistant and quantum-safe, and the trade-offs of lattice designs."
-    },
-    {
-      "show": "cyberwire-daily",
-      "title": "A new model for space sovereignty. [T-Minus: Space-Cyber Briefing]",
-      "publishedAt": "2026-12-20T06:00:00.000Z",
-      "minutes": 22,
-      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes",
-      "ref": "cyberwire-daily-1",
+      "show": "cyber-security-headlines",
+      "title": "Mitel's exploited flaws, Fake GitHub fixes, Microsoft accelerates PQC",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/mitels-exploited-flaws-fake-github-fixes-microsoft-accelerates-pqc",
+      "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "architecture",
-        "engineering"
+        "defensive",
+        "appsec",
+        "privacy"
       ],
       "core": true,
-      "summary": "A space briefing, with a sponsor segment removed, interviews Eclipse Space's CEO about his career at SpaceX and his company's plan to share constellation technology. The episode covers in-country manufacturing, sovereignty concerns, and cost per delivered throughput. This is not a vendor pitch."
+      "summary": "Covers Mitel's exploited flaws, fake fixes on GitHub issues pushing malware, Microsoft's post-quantum timeline, a UK tax agency breach affecting 8.5 million people, a UK retail breach wave, a fake Meta app campaign, a password manager's root cause analysis, and a FreshBooks outage. The show includes a sponsor message, which is ignored here."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
+      "publishedAt": "2026-12-21T02:05:03.000Z",
+      "minutes": 5,
+      "url": "https://isc.sans.edu/podcastdetail/10226",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "defensive",
+        "appsec",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "Covers guidance on proactive leadership communication before incidents, a SonicWall SMA 1000 API authentication bypass, and a LiteLLM vulnerability that exposes stored provider credentials, along with the Mitel exploitation."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Australia's Home Affairs hit, Top Canadian payment processor hit, Missouri declares cyber emergency",
+      "publishedAt": "2026-12-21T00:55:00.000Z",
+      "minutes": 19,
+      "url": "https://cybersecuritytoday.libsyn.com/australias-home-affairs-hit-top-canadian-payment-processor-hit-missouri-declares-cyber-emergency",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "offensive",
+        "defensive",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers Polish energy firms hit by attacks, US federal agencies breached via an AI-assisted exploit, Missouri's and Maryland's emergency declarations, a Canadian payment processor breach, Australian government and retail attacks, a password manager breach via a fake recruiter, and a Barracuda email gateway zero-day."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "12 Ways Real People Are Using AI",
+      "publishedAt": "2026-12-20T13:08:33.000Z",
+      "minutes": 24,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "engineering",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "A case-study roundup of twelve real-world uses of AI across schools, businesses, and developers, covering lessons on overbuilding, compliance hurdles, and institutional barriers. Not a security news episode; sponsor messages are ignored."
+    },
+    {
+      "show": "shared-security",
+      "title": "Live Rewind: The Privacy Cost of a Smarter Apple Watch",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "minutes": 10,
+      "url": "https://sharedsecurity.net/2026/12/21/live-rewind-the-privacy-cost-of-a-smarter-apple-watch/",
+      "ref": "shared-security-0",
+      "domains": [
+        "privacy",
+        "ai"
+      ],
+      "summary": "A live rewind discussing Apple's delay of Live Rewind and Siri Recap Watch features after reports they could record nearby conversations, and the consent and privacy questions this raises. Only the opening discussion is covered."
     }
   ],
   "quietCore": [
-    "cyber-security-headlines",
-    "sans-stormcast",
-    "cybersecurity-today",
-    "ai-daily-brief"
+    "cyberwire-daily"
   ]
 }
