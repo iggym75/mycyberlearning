@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T08:34:49.999Z",
+  "windowHours": 24,
+  "headline": "Nvidia chip export curbs, Quest and Guitar Center breaches, Mitel and Keycloak flaws",
+  "overview": "US lawmakers moved to tighten AI chip export controls after reports of advanced chips reaching China, while a wave of breach notifications hit health care, retail, gaming and consumer brands. Security teams also face urgent patching for Mitel, Keycloak, LiteLLM, ConnectWise and Apache Traffic Server, plus a supply-chain abuse campaign against open source CI pipelines.",
+  "topStories": [
+    {
+      "title": "US moves to tighten AI chip export controls",
+      "summary": "The Senate unanimously passed a bipartisan package of bills, including location verification for exported chips and tighter sales restrictions to China and other countries of concern, after reports that advanced chips reached Beijing. The House was expected to consider similar measures.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "news",
+        "ai",
+        "engineering"
+      ]
+    },
+    {
+      "title": "Quest Diagnostics breach hits about 2.45 million people",
+      "summary": "Quest says an October intrusion into its lab services platform exposed personal and medical data, including social security numbers and test results. Related breach notices include Guitar Center, which may affect about 4.4 million people, and Konami, which lost customer registration and shipping records.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "privacy",
+        "grc"
+      ]
+    },
+    {
+      "title": "Mitel MiCollab exploited via eight new flaws",
+      "summary": "Mitel confirmed attackers are exploiting eight further flaws in MiCollab and MiVoice Business, beyond five exploited in November. One lets an attacker run commands with only a conference call ID, and web shells have been seen in the conference slides folder.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "tvm"
+      ]
+    },
+    {
+      "title": "Pull request tricks leak the Gemini CLI API key",
+      "summary": "An outside account used a pull request that was never merged to run a secret-stealing script inside the project's automated tests, which published an encrypted copy of the Gemini API key. The same campaign hit around eleven open source projects and several preview build services.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "engineering",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Keycloak login bypass and LiteLLM gateway flaws",
+      "summary": "A Keycloak flaw lets a user signing in through an external identity provider impersonate other accounts, MFA notwithstanding. Separately, LiteLLM fixed five flaws, one letting any virtual key read the master key and take over the gateway.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "cloud",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Apache Traffic Server patches 39 vulnerabilities",
+      "summary": "The Apache Software Foundation released fixes for 39 flaws in Traffic Server, including two rated critical and several involving access control bypass and request smuggling. No active exploitation has been reported.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "appsec",
+        "tvm",
+        "defensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "The chips are down for Nvidia.",
+      "publishedAt": "2026-12-21T21:30:00.000Z",
+      "minutes": 28,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2701/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "ai",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers the Senate chip export control bills, Apache Traffic Server patches, a run of breach notices including Quest and Guitar Center, a bot farm exposed in an S3 bucket, FreshBooks going offline after a threat, the stalled national cyber director nomination, and a Russian hacker's sentence."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "AT&T's $75M security pledge, Quest breach hits 2.45M, Cyber insurance claims surge",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "minutes": 6,
+      "url": "https://cisoseries.libsyn.com/atts-75m-security-pledge-quest-breach-hits-245m-cyber-insurance-claims-surge",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "grc",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Reports AT&T agreeing to spend $75 million on security and pay $15 million to settle an FCC probe into its 2024 breach, the Quest breach affecting about 2.45 million people, record cyber insurance claims, a LastPass phishing campaign, a Eurostar booking scam warning, and Coinbase customer data exposed through a verification vendor."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Honeypot Log Analysis Script; Post-Quantum YubiKey SSH; Google Messages RCS RCE (Dec 22nd, 2026)",
+      "publishedAt": "2026-12-22T02:00:02.000Z",
+      "minutes": 6,
+      "url": "https://isc.sans.edu/podcastdetail/10228",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "defensive",
+        "hunting",
+        "cloud"
+      ],
+      "core": true,
+      "summary": "Covers a honeypot log analysis script written with AI help, post-quantum SSH support for older YubiKeys through an updated agent tool, and details of a Google Messages RCS remote code execution chain on Android that should be patched quickly."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "publishedAt": "2026-12-21T19:19:24.000Z",
+      "minutes": 31,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "news",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "Discusses Anthropic's policy blocking its next Opus model from LLM pre-training research, the compute multiplier argument behind it, and the strong reactions from developers, open source advocates and safety researchers."
+    },
+    {
+      "show": "click-here",
+      "title": "Smuggling secrets out of the Soviet Union",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "minutes": 34,
+      "url": "https://play.prx.org/listen?ge=prx_8376_c6949d58-b497-429e-b7b4-ad5585f8552c&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "stories",
+        "human"
+      ],
+      "summary": "The episode description covers a Cold War story about smuggling secrets out of the Soviet Union in 1985; it is a non-security story rather than a cyber news roundup."
+    },
+    {
+      "show": "risky-business",
+      "title": "How the World Got Owned: The 1990s, Part Two",
+      "publishedAt": "2026-12-21T18:48:15.000Z",
+      "minutes": 46,
+      "url": "https://risky.biz/HTWGO03/",
+      "ref": "risky-business-0",
+      "domains": [
+        "stories",
+        "offensive",
+        "career"
+      ],
+      "summary": "A documentary episode continuing the history of hacking in the 1990s, covering Kevin Mitnick's time on the run, the evolution of bug disclosure, hostile vendor relations and the early cybersecurity industry."
+    },
+    {
+      "show": "bite-sized-cyber-crime",
+      "title": "NemesIIS Vulnerability Leads to Thousands of Attacks",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "minutes": 7,
+      "url": "https://bitesizedcybercrime.podbean.com/e/nemesiis-vulnerability-leads-to-thousands-of-attacks/",
+      "ref": "bite-sized-cyber-crime-0",
+      "domains": [
+        "offensive",
+        "tvm",
+        "news"
+      ],
+      "summary": "Covers the NemesIS vulnerability, linked to a large number of attacks on US government infrastructure and other organisations, which may have spread quickly due to widely adopted AI attack frameworks."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "A 13-second pull request took Gemini CLI's API key",
+      "publishedAt": "2026-12-21T16:37:47.000Z",
+      "minutes": 9,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "engineering",
+        "offensive"
+      ],
+      "summary": "Deep dive into how a pull request from an outside account stole the Gemini CLI API key via automated tests, and how the same campaign affected other open source projects and preview build services."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Mitel MiCollab exploited, Keycloak login bypass, fake GitHub fixes | Cyber Security News Dec 21",
+      "publishedAt": "2026-12-21T15:26:15.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "appsec",
+        "defensive",
+        "offensive"
+      ],
+      "summary": "Seven-story roundup: Mitel MiCollab exploitation, a Keycloak identity provider login bypass, the Gemini CLI key theft, a critical ConnectWise RoneSoft backup agent flaw, LiteLLM gateway flaws, fake GitHub bug-report fixes pushing malware, and more."
+    }
+  ],
+  "quietCore": [
+    "cybersecurity-today"
+  ]
+}

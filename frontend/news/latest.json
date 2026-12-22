@@ -1,163 +1,217 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T08:34:18.071Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T08:34:49.999Z",
   "windowHours": 24,
-  "headline": "Mitel and SonicWall exploits, fake GitHub fixes, and a wave of government and retail breaches",
-  "overview": "Monday's shows lead with actively exploited flaws in Mitel's business telephony products, a SonicWall API authentication bypass and a LiteLLM vulnerability that exposes stored AI provider credentials. Attacks on energy firms, government agencies, payment processors and grocery and retail brands dominate the wider news, with several AI-assisted intrusions noted. A fake recruiter campaign that led to a password manager breach rounds out the day.",
+  "headline": "Nvidia chip export curbs, Quest and Guitar Center breaches, Mitel and Keycloak flaws",
+  "overview": "US lawmakers moved to tighten AI chip export controls after reports of advanced chips reaching China, while a wave of breach notifications hit health care, retail, gaming and consumer brands. Security teams also face urgent patching for Mitel, Keycloak, LiteLLM, ConnectWise and Apache Traffic Server, plus a supply-chain abuse campaign against open source CI pipelines.",
   "topStories": [
     {
-      "title": "Mitel exploited flaws added to KEV catalog",
-      "summary": "Mitel identified eight vulnerabilities exploited in attacks earlier in December, and CISA added them to its catalog with a deadline for federal agencies to patch and triage. Affected products include MyCollab and related systems, with hardening advised for internet-reachable installs.",
+      "title": "US moves to tighten AI chip export controls",
+      "summary": "The Senate unanimously passed a bipartisan package of bills, including location verification for exported chips and tighter sales restrictions to China and other countries of concern, after reports that advanced chips reached Beijing. The House was expected to consider similar measures.",
       "refs": [
-        "cyber-security-headlines-0",
-        "cybersecurity-today-0",
-        "sans-stormcast-0"
-      ],
-      "domains": [
-        "defensive",
-        "tvm",
-        "news"
-      ]
-    },
-    {
-      "title": "Attacks on federal agencies and US states using AI-driven exploitation",
-      "summary": "Attackers reportedly used an AI hacking framework to exploit a Microsoft IIS flaw within hours of disclosure, breaching multiple federal agencies and courts, with accounts differing on scale. Missouri and Maryland declared cyber emergencies as unemployment systems in at least 17 states were hit.",
-      "refs": [
-        "cybersecurity-today-0"
+        "cyberwire-daily-0"
       ],
       "domains": [
         "news",
-        "offensive",
-        "defensive"
+        "ai",
+        "engineering"
       ]
     },
     {
-      "title": "Australian and Canadian breaches hit retail, payments and government",
-      "summary": "Australia's Home Affairs department responded to an incident, and a wave of attacks has hit more than 60 Australian organisations, with a major supermarket losing data on up to 14 million customers and taking online shopping offline. In Canada, the largest payment processor confirmed a breach of merchant tools, with many merchants still lacking full access.",
+      "title": "Quest Diagnostics breach hits about 2.45 million people",
+      "summary": "Quest says an October intrusion into its lab services platform exposed personal and medical data, including social security numbers and test results. Related breach notices include Guitar Center, which may affect about 4.4 million people, and Konami, which lost customer registration and shipping records.",
       "refs": [
-        "cybersecurity-today-0"
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0"
       ],
       "domains": [
         "news",
         "privacy",
-        "operations"
+        "grc"
       ]
     },
     {
-      "title": "Polish energy companies disrupted by cyber attacks",
-      "summary": "Two of Poland's largest energy firms disclosed attacks that disrupted operations and may have exposed data. Fuel station payments were hit at one, and the distributor's sales systems were compromised at the other, with no evidence yet linking the two.",
+      "title": "Mitel MiCollab exploited via eight new flaws",
+      "summary": "Mitel confirmed attackers are exploiting eight further flaws in MiCollab and MiVoice Business, beyond five exploited in November. One lets an attacker run commands with only a conference call ID, and web shells have been seen in the conference slides folder.",
       "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "news",
-        "icsot"
-      ]
-    },
-    {
-      "title": "SonicWall and LiteLLM vulnerabilities to patch",
-      "summary": "A SonicWall SMA 1000 API authentication bypass can expose appliance configuration and secrets, with full appliance access possible if the API and management interface are internet-exposed. A LiteLLM flaw exposes stored AI provider credentials and environment variables, with patches available for enterprise versions.",
-      "refs": [
-        "sans-stormcast-0"
+        "daily-defsec-brief-1"
       ],
       "domains": [
         "appsec",
         "defensive",
-        "ai",
         "tvm"
       ]
     },
     {
-      "title": "Fake GitHub fixes push malware to developers",
-      "summary": "Threat actors posted tailored fake fixes on bug reports in GitHub repositories, tricking users into running a PowerShell command that installs malware. One researcher counted dozens of malicious comments from many accounts across numerous repositories.",
+      "title": "Pull request tricks leak the Gemini CLI API key",
+      "summary": "An outside account used a pull request that was never merged to run a secret-stealing script inside the project's automated tests, which published an encrypted copy of the Gemini API key. The same campaign hit around eleven open source projects and several preview build services.",
       "refs": [
-        "cyber-security-headlines-0"
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
       ],
       "domains": [
         "appsec",
-        "offensive",
-        "news"
+        "engineering",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Keycloak login bypass and LiteLLM gateway flaws",
+      "summary": "A Keycloak flaw lets a user signing in through an external identity provider impersonate other accounts, MFA notwithstanding. Separately, LiteLLM fixed five flaws, one letting any virtual key read the master key and take over the gateway.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "cloud",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Apache Traffic Server patches 39 vulnerabilities",
+      "summary": "The Apache Software Foundation released fixes for 39 flaws in Traffic Server, including two rated critical and several involving access control bypass and request smuggling. No active exploitation has been reported.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "appsec",
+        "tvm",
+        "defensive"
       ]
     }
   ],
   "episodes": [
     {
+      "show": "cyberwire-daily",
+      "title": "The chips are down for Nvidia.",
+      "publishedAt": "2026-12-21T21:30:00.000Z",
+      "minutes": 28,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2701/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "ai",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers the Senate chip export control bills, Apache Traffic Server patches, a run of breach notices including Quest and Guitar Center, a bot farm exposed in an S3 bucket, FreshBooks going offline after a threat, the stalled national cyber director nomination, and a Russian hacker's sentence."
+    },
+    {
       "show": "cyber-security-headlines",
-      "title": "Mitel's exploited flaws, Fake GitHub fixes, Microsoft accelerates PQC",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "minutes": 8,
-      "url": "https://cisoseries.libsyn.com/mitels-exploited-flaws-fake-github-fixes-microsoft-accelerates-pqc",
+      "title": "AT&T's $75M security pledge, Quest breach hits 2.45M, Cyber insurance claims surge",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "minutes": 6,
+      "url": "https://cisoseries.libsyn.com/atts-75m-security-pledge-quest-breach-hits-245m-cyber-insurance-claims-surge",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "defensive",
-        "appsec",
+        "grc",
         "privacy"
       ],
       "core": true,
-      "summary": "Covers Mitel's exploited flaws, fake fixes on GitHub issues pushing malware, Microsoft's post-quantum timeline, a UK tax agency breach affecting 8.5 million people, a UK retail breach wave, a fake Meta app campaign, a password manager's root cause analysis, and a FreshBooks outage. The show includes a sponsor message, which is ignored here."
+      "summary": "Reports AT&T agreeing to spend $75 million on security and pay $15 million to settle an FCC probe into its 2024 breach, the Quest breach affecting about 2.45 million people, record cyber insurance claims, a LastPass phishing campaign, a Eurostar booking scam warning, and Coinbase customer data exposed through a verification vendor."
     },
     {
       "show": "sans-stormcast",
-      "title": "Proactive Leadership Communication; Mitel and SonicWall 0-Days; LiteLLM Patch (Dec 21st, 2026)",
-      "publishedAt": "2026-12-21T02:05:03.000Z",
-      "minutes": 5,
-      "url": "https://isc.sans.edu/podcastdetail/10226",
+      "title": "Honeypot Log Analysis Script; Post-Quantum YubiKey SSH; Google Messages RCS RCE (Dec 22nd, 2026)",
+      "publishedAt": "2026-12-22T02:00:02.000Z",
+      "minutes": 6,
+      "url": "https://isc.sans.edu/podcastdetail/10228",
       "ref": "sans-stormcast-0",
       "domains": [
         "defensive",
-        "appsec",
-        "leadership"
+        "hunting",
+        "cloud"
       ],
       "core": true,
-      "summary": "Covers guidance on proactive leadership communication before incidents, a SonicWall SMA 1000 API authentication bypass, and a LiteLLM vulnerability that exposes stored provider credentials, along with the Mitel exploitation."
-    },
-    {
-      "show": "cybersecurity-today",
-      "title": "Australia's Home Affairs hit, Top Canadian payment processor hit, Missouri declares cyber emergency",
-      "publishedAt": "2026-12-21T00:55:00.000Z",
-      "minutes": 19,
-      "url": "https://cybersecuritytoday.libsyn.com/australias-home-affairs-hit-top-canadian-payment-processor-hit-missouri-declares-cyber-emergency",
-      "ref": "cybersecurity-today-0",
-      "domains": [
-        "news",
-        "offensive",
-        "defensive",
-        "privacy"
-      ],
-      "core": true,
-      "summary": "Covers Polish energy firms hit by attacks, US federal agencies breached via an AI-assisted exploit, Missouri's and Maryland's emergency declarations, a Canadian payment processor breach, Australian government and retail attacks, a password manager breach via a fake recruiter, and a Barracuda email gateway zero-day."
+      "summary": "Covers a honeypot log analysis script written with AI help, post-quantum SSH support for older YubiKeys through an updated agent tool, and details of a Google Messages RCS remote code execution chain on Android that should be patched quickly."
     },
     {
       "show": "ai-daily-brief",
-      "title": "12 Ways Real People Are Using AI",
-      "publishedAt": "2026-12-20T13:08:33.000Z",
-      "minutes": 24,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "publishedAt": "2026-12-21T19:19:24.000Z",
+      "minutes": 31,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "engineering",
+        "news",
         "leadership"
       ],
       "core": true,
-      "summary": "A case-study roundup of twelve real-world uses of AI across schools, businesses, and developers, covering lessons on overbuilding, compliance hurdles, and institutional barriers. Not a security news episode; sponsor messages are ignored."
+      "summary": "Discusses Anthropic's policy blocking its next Opus model from LLM pre-training research, the compute multiplier argument behind it, and the strong reactions from developers, open source advocates and safety researchers."
     },
     {
-      "show": "shared-security",
-      "title": "Live Rewind: The Privacy Cost of a Smarter Apple Watch",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "minutes": 10,
-      "url": "https://sharedsecurity.net/2026/12/21/live-rewind-the-privacy-cost-of-a-smarter-apple-watch/",
-      "ref": "shared-security-0",
+      "show": "click-here",
+      "title": "Smuggling secrets out of the Soviet Union",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "minutes": 34,
+      "url": "https://play.prx.org/listen?ge=prx_8376_c6949d58-b497-429e-b7b4-ad5585f8552c&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
       "domains": [
-        "privacy",
-        "ai"
+        "stories",
+        "human"
       ],
-      "summary": "A live rewind discussing Apple's delay of Live Rewind and Siri Recap Watch features after reports they could record nearby conversations, and the consent and privacy questions this raises. Only the opening discussion is covered."
+      "summary": "The episode description covers a Cold War story about smuggling secrets out of the Soviet Union in 1985; it is a non-security story rather than a cyber news roundup."
+    },
+    {
+      "show": "risky-business",
+      "title": "How the World Got Owned: The 1990s, Part Two",
+      "publishedAt": "2026-12-21T18:48:15.000Z",
+      "minutes": 46,
+      "url": "https://risky.biz/HTWGO03/",
+      "ref": "risky-business-0",
+      "domains": [
+        "stories",
+        "offensive",
+        "career"
+      ],
+      "summary": "A documentary episode continuing the history of hacking in the 1990s, covering Kevin Mitnick's time on the run, the evolution of bug disclosure, hostile vendor relations and the early cybersecurity industry."
+    },
+    {
+      "show": "bite-sized-cyber-crime",
+      "title": "NemesIIS Vulnerability Leads to Thousands of Attacks",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "minutes": 7,
+      "url": "https://bitesizedcybercrime.podbean.com/e/nemesiis-vulnerability-leads-to-thousands-of-attacks/",
+      "ref": "bite-sized-cyber-crime-0",
+      "domains": [
+        "offensive",
+        "tvm",
+        "news"
+      ],
+      "summary": "Covers the NemesIS vulnerability, linked to a large number of attacks on US government infrastructure and other organisations, which may have spread quickly due to widely adopted AI attack frameworks."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "A 13-second pull request took Gemini CLI's API key",
+      "publishedAt": "2026-12-21T16:37:47.000Z",
+      "minutes": 9,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "engineering",
+        "offensive"
+      ],
+      "summary": "Deep dive into how a pull request from an outside account stole the Gemini CLI API key via automated tests, and how the same campaign affected other open source projects and preview build services."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Mitel MiCollab exploited, Keycloak login bypass, fake GitHub fixes | Cyber Security News Dec 21",
+      "publishedAt": "2026-12-21T15:26:15.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "appsec",
+        "defensive",
+        "offensive"
+      ],
+      "summary": "Seven-story roundup: Mitel MiCollab exploitation, a Keycloak identity provider login bypass, the Gemini CLI key theft, a critical ConnectWise RoneSoft backup agent flaw, LiteLLM gateway flaws, fake GitHub bug-report fixes pushing malware, and more."
     }
   ],
   "quietCore": [
-    "cyberwire-daily"
+    "cybersecurity-today"
   ]
 }
