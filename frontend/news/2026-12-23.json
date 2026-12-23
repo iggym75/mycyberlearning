@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T08:36:44.177Z",
+  "windowHours": 25,
+  "headline": "Ivanti cloud outage, AI-driven attacks swamp responders, banks hit worldwide",
+  "overview": "AI-assisted attack tooling dominated the day's security news, with Ivanti's cloud service desk offline after credentials were stolen from its database and used against some customer Microsoft 365 environments. Banking, pharmacy and postal disruptions spread across several countries, while incident responders report being overwhelmed and burning out. Apple patched a targeted iPhone flaw and a Dutch case alleging a murder-for-hire plot against a researcher drew attention.",
+  "topStories": [
+    {
+      "title": "Ivanti cloud service desk taken offline after AI-driven credential theft",
+      "summary": "Ivanti suspended its cloud IT service management platform after attackers used an automated, AI-powered framework to steal customer credentials from its database. Some were used against customer Microsoft 365 environments, with mailbox searches reported. Ivanti has given no restoration date and urges customers to rotate exposed credentials.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "cloud",
+        "offensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "AI-powered attacks overwhelm incident responders",
+      "summary": "Response firms report turning away clients as AI-assisted intrusions rise sharply. A survey of responders found most are burning out, citing heavy workloads and too few people, with AI adding to stress for many.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "operations",
+        "offensive",
+        "human"
+      ]
+    },
+    {
+      "title": "Banks and critical services disrupted across multiple countries",
+      "summary": "Portugal's largest bank took its website and app offline after a cyberattack, and banking apps were suspended in a dozen or more countries as precautions. Russian pharmacy chains suspended operations after a suspected attack, and Australia's disruptions prompted government calls for shoppers to carry on as normal.",
+      "refs": [
+        "cybersecurity-today-0",
+        "cyber-security-headlines-0",
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "news",
+        "operations"
+      ]
+    },
+    {
+      "title": "Alleged Shiny Hunters leader accused of plotting killings",
+      "summary": "Dutch prosecutors allege a convicted hacker tied to the Shiny Hunters group offered payment to have a former Google threat researcher and another former member killed. The accused denies that the orders were meant seriously.",
+      "refs": [
+        "cyberwire-daily-0",
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "cti",
+        "news"
+      ]
+    },
+    {
+      "title": "Apple patches targeted iPhone zero-day",
+      "summary": "Apple released updates fixing a flaw in mobile backup processing that it says may have been used in a sophisticated attack against specific individuals. Apple did not say who was targeted, and a separate sandbox escape remains unpatched in the update.",
+      "refs": [
+        "cyberwire-daily-0",
+        "sans-stormcast-0"
+      ],
+      "domains": [
+        "defensive",
+        "appsec"
+      ]
+    },
+    {
+      "title": "Malicious AI agent skills and Entra app secrets abused",
+      "summary": "Thousands of malicious skills for AI coding agents were found on a public directory, installing infostealers on Windows. Separately, marketing platform Click took its service offline after attackers abused customer app secrets stored in Microsoft Entra.",
+      "refs": [
+        "sans-stormcast-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "ai",
+        "cloud"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "No room in the war room.",
+      "publishedAt": "2026-12-22T21:30:00.000Z",
+      "minutes": 32,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2702/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "offensive",
+        "cloud",
+        "cti"
+      ],
+      "core": true,
+      "summary": "Covers AI-driven attacks overwhelming responders, the Ivanti outage, an alleged Shiny Hunters murder-for-hire plot, the AdvancedMD outage, an Apple iPhone zero-day, a breach in Australia, and a fraud strategy op-ed. Also includes an interview with Microsoft's Terrell Cox about a new podcast, plus a holiday tech-support tip piece."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/ivanti-cloud-offline-clinics-and-pharmacies-disrupted-usps-confirms-cyberattack",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "cloud",
+        "cti"
+      ],
+      "core": true,
+      "summary": "Covers the Ivanti cloud shutdown, AdvancedMD and Russian pharmacy disruptions, a USPS incident, Shiny Hunters charges, Australian attacks, a Signal-related spying case, and rising AI-assisted intrusions against defense suppliers."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "1.1.1.1 Blocked in Belgium; Apple Emergency Patch; skills.sh Infostealer; Good Bye (Dec 23rd, 2026)",
+      "publishedAt": "2026-12-23T02:00:02.000Z",
+      "minutes": 9,
+      "url": "https://isc.sans.edu/podcastdetail/10230",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "defensive",
+        "appsec",
+        "news"
+      ],
+      "core": true,
+      "summary": "Covers Cloudflare DNS resolvers being blocked in Belgium and workarounds for hard-coded IoT DNS, an Apple emergency update fixing an exploited SQLite flaw, and malicious skills on skills.sh delivering Windows infostealers. Host's final episode."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Banks under Cyber Attack Worldwide",
+      "publishedAt": "2026-12-22T23:00:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/banks-under-cyber-attack-worldwide",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "human",
+        "ai"
+      ],
+      "core": true,
+      "summary": "Covers bank outages in Portugal and other countries, a Libyan telecom attack, a Russian pharmacy shutdown, the alleged Shiny Hunters plot, an incident responder burnout survey, and concerns about AI model guardrails affecting defenders."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "Claude Opus 5.6: Everything You Need to Know",
+      "publishedAt": "2026-12-23T00:29:50.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai"
+      ],
+      "core": true,
+      "summary": "Reviews Anthropic's Claude Opus 5.6 release, covering benchmark results, early user reactions, and concerns about new guardrails blocking some research and creative work. Not a security news episode."
+    },
+    {
+      "show": "security-now",
+      "title": "SN 1110: Gemini Titanium - When Malware Warns You",
+      "publishedAt": "2026-12-23T01:28:46.000Z",
+      "minutes": 159,
+      "url": "https://twit.tv/shows/security-now/episodes/1110",
+      "ref": "security-now-0",
+      "domains": [
+        "news",
+        "appsec",
+        "ai"
+      ],
+      "summary": "The episode summary mentions Google's Gemini Titanium cyber tool, the NemesIS aftermath, a Cisco VPN flaw, a MediaTek router driver issue and PHP updates, but the notes are brief and the summary is largely a list of headlines."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "AI, Quantum Computing, Your bitcoin wallet, Great Aunt Ida's House, and Aaran Leyland - SWN #644",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "minutes": 37,
+      "url": "https://hntvaudio.libsyn.com/ai-quantum-computing-your-bitcoin-wallet-great-aunt-idas-house-and-aaran-leyland-swn-644",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "ai",
+        "news"
+      ],
+      "summary": "The notes indicate a two-part discussion of AI, quantum computing and aging cryptocurrency risks. Little detail is given in the notes."
+    },
+    {
+      "show": "the-443",
+      "title": "An Update on NemesIIS | Inside the Red Cell | Ep 402",
+      "publishedAt": "2026-12-22T17:45:08.000Z",
+      "minutes": 42,
+      "url": "https://the443.podbean.com/e/an-update-on-nemesiis-inside-the-red-cell-ep-402/",
+      "ref": "the-443-0",
+      "domains": [
+        "offensive",
+        "defensive",
+        "news"
+      ],
+      "summary": "A post-mortem on the NemesIS incident, covering response statistics and post-exploit activity, plus a review of a joint EU statement on AI-powered offensive frameworks."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Ivanti cloud ITSM breach: how a vendor's stored key opened customers' Microsoft 365",
+      "publishedAt": "2026-12-22T17:41:23.000Z",
+      "minutes": 14,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "cloud",
+        "offensive",
+        "appsec"
+      ],
+      "summary": "Deep dive on the Ivanti cloud service desk breach, explaining how stored app secrets gave attackers access to customer Microsoft 365 tenants, the timeline, and what remains unclear."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Ivanti cloud breach hits Microsoft 365, OpenAI agents plan a wedding | Cyber Security News Dec 22",
+      "publishedAt": "2026-12-22T15:24:01.000Z",
+      "minutes": 7,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "cloud",
+        "defensive",
+        "appsec",
+        "ai"
+      ],
+      "summary": "Covers seven stories: Ivanti credential abuse, Click marketing platform app secret abuse, an Apple iPhone flaw, a Movable Type Six Apart vulnerability, malicious AI agent skills, and a help-desk social engineering case."
+    }
+  ]
+}
