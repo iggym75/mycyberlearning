@@ -1,46 +1,52 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T08:36:44.177Z",
-  "windowHours": 25,
-  "headline": "Ivanti cloud outage, AI-driven attacks swamp responders, banks hit worldwide",
-  "overview": "AI-assisted attack tooling dominated the day's security news, with Ivanti's cloud service desk offline after credentials were stolen from its database and used against some customer Microsoft 365 environments. Banking, pharmacy and postal disruptions spread across several countries, while incident responders report being overwhelmed and burning out. Apple patched a targeted iPhone flaw and a Dutch case alleging a murder-for-hire plot against a researcher drew attention.",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T08:36:14.296Z",
+  "windowHours": 24,
+  "headline": "AI-driven attacks, Postal Service breach and the W3C validator intrusion",
+  "overview": "Today's shows cover a busy close to 2026: a cyber attack on the US Postal Service, a fresh wave of exploited network and remote-access flaws, and a breach of the W3C through a public web validator. AI dominates the commentary, from new restricted cyber models and post-quantum migration urgency to debate over two-tier access to frontier models.",
   "topStories": [
     {
-      "title": "Ivanti cloud service desk taken offline after AI-driven credential theft",
-      "summary": "Ivanti suspended its cloud IT service management platform after attackers used an automated, AI-powered framework to steal customer credentials from its database. Some were used against customer Microsoft 365 environments, with mailbox searches reported. Ivanti has given no restoration date and urges customers to rotate exposed credentials.",
+      "title": "W3C validator breach via a flawed open-source checker",
+      "summary": "Attackers abused a critical flaw in the open-source HTML checker behind the W3C validator to run commands on its servers, then spent about thirty-two hours moving through internal systems and copying account credentials and staff mailboxes. A fixed version has been released, and anyone running the software as a web service should upgrade.",
       "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0",
         "daily-defsec-brief-0",
         "daily-defsec-brief-1"
       ],
       "domains": [
-        "cloud",
+        "appsec",
         "offensive",
         "operations"
       ]
     },
     {
-      "title": "AI-powered attacks overwhelm incident responders",
-      "summary": "Response firms report turning away clients as AI-assisted intrusions rise sharply. A survey of responders found most are burning out, citing heavy workloads and too few people, with AI adding to stress for many.",
+      "title": "Trellix HX appliance zero-day under active exploitation",
+      "summary": "Attackers have exploited a flaw in Trellix HX endpoint security appliances facing the internet, with a small number of customers reporting attacks before a fix. Trellix advises disconnecting exposed DMZ appliances, applying its hotfix, verifying the security content update and rotating keys if compromise is suspected.",
       "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0",
-        "cybersecurity-today-0"
+        "daily-defsec-brief-1"
       ],
       "domains": [
-        "operations",
-        "offensive",
-        "human"
+        "defensive",
+        "tvm"
       ]
     },
     {
-      "title": "Banks and critical services disrupted across multiple countries",
-      "summary": "Portugal's largest bank took its website and app offline after a cyberattack, and banking apps were suspended in a dozen or more countries as precautions. Russian pharmacy chains suspended operations after a suspected attack, and Australia's disruptions prompted government calls for shoppers to carry on as normal.",
+      "title": "AI cyber capability and the push for faster defenses",
+      "summary": "OpenAI's restricted GPT cyber model was rated critical for cyber risk, able to discover and exploit unknown flaws without source code. The UK's prime minister ordered faster cyber defenses for government and critical infrastructure, while Microsoft's CEO urged frontier labs to give defenders early access and rethink pricing.",
       "refs": [
-        "cybersecurity-today-0",
-        "cyber-security-headlines-0",
+        "cyberwire-daily-1",
         "cyberwire-daily-0"
+      ],
+      "domains": [
+        "ai",
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Postal Service cyber attack and extortion claims",
+      "summary": "The US Postal Service confirmed it contained and remediated a cyber attack amid claims by the extortion group Cabal of stolen customer and financial data. The Postal Service said there were no signs of a widespread intrusion and that systems remain operational; the claims remain unverified.",
+      "refs": [
+        "cyberwire-daily-1"
       ],
       "domains": [
         "news",
@@ -48,188 +54,149 @@
       ]
     },
     {
-      "title": "Alleged Shiny Hunters leader accused of plotting killings",
-      "summary": "Dutch prosecutors allege a convicted hacker tied to the Shiny Hunters group offered payment to have a former Google threat researcher and another former member killed. The accused denies that the orders were meant seriously.",
+      "title": "Data exposures at Yazio, a dating-service database and malicious agent skills",
+      "summary": "Health app Yazio disclosed a breach of analytics data affecting at least 26.5 million users, though passwords and full card numbers were reportedly not exposed. A cloud database linked to a dating site exposed millions of images and apparent ID documents, and fake AI agent skills on a skills directory were used to deliver an info-stealer.",
       "refs": [
-        "cyberwire-daily-0",
-        "cyber-security-headlines-0",
-        "cybersecurity-today-0"
+        "cyberwire-daily-1"
       ],
       "domains": [
-        "cti",
+        "privacy",
+        "appsec",
         "news"
       ]
     },
     {
-      "title": "Apple patches targeted iPhone zero-day",
-      "summary": "Apple released updates fixing a flaw in mobile backup processing that it says may have been used in a sophisticated attack against specific individuals. Apple did not say who was targeted, and a separate sandbox escape remains unpatched in the update.",
+      "title": "Two-tier access to frontier AI models and the policy debate",
+      "summary": "OpenAI's Voyager program gives select partners early access to new models, prompting debate over whether this is iterative deployment or a split between those who get powerful AI and those who do not. Separately, Congress passed chip export controls that drew strong reactions from China and industry.",
       "refs": [
-        "cyberwire-daily-0",
-        "sans-stormcast-0"
+        "ai-daily-brief-0"
       ],
       "domains": [
-        "defensive",
-        "appsec"
-      ]
-    },
-    {
-      "title": "Malicious AI agent skills and Entra app secrets abused",
-      "summary": "Thousands of malicious skills for AI coding agents were found on a public directory, installing infostealers on Windows. Separately, marketing platform Click took its service offline after attackers abused customer app secrets stored in Microsoft Entra.",
-      "refs": [
-        "sans-stormcast-0",
-        "daily-defsec-brief-1"
-      ],
-      "domains": [
-        "appsec",
         "ai",
-        "cloud"
+        "leadership",
+        "news"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "No room in the war room.",
-      "publishedAt": "2026-12-22T21:30:00.000Z",
-      "minutes": 32,
-      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2702/notes",
+      "title": "What can 2026 tell us about AI security in 2027? [Encore]",
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "minutes": 47,
+      "url": "https://thecyberwire.com/podcasts/ai-security-brief/18/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "news",
-        "offensive",
-        "cloud",
-        "cti"
+        "ai",
+        "leadership",
+        "appsec"
       ],
       "core": true,
-      "summary": "Covers AI-driven attacks overwhelming responders, the Ivanti outage, an alleged Shiny Hunters murder-for-hire plot, the AdvancedMD outage, an Apple iPhone zero-day, a breach in Australia, and a fraud strategy op-ed. Also includes an interview with Microsoft's Terrell Cox about a new podcast, plus a holiday tech-support tip piece."
+      "summary": "A year-end encore episode reviewing 2026 AI security themes, including AI-driven token economics, autonomous attacks, patch volume and AI governance, with a lightning round of predictions for 2027."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "The postage is due.",
+      "publishedAt": "2026-12-23T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2703/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "privacy",
+        "ai",
+        "cloud"
+      ],
+      "core": true,
+      "summary": "Covers the USPS cyber attack claim, UK cyber defense push, Roblox FTC lawsuit, the Yazio and dating database exposures, fake agent skills, OpenAI's restricted cyber model, and a post-quantum interview, closing with a look back at 2026."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack",
-      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "title": "MOTT botnet targets Android devices, InfraTrust flags exploited network flaws, Cloudflare response calls jump 3000%",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
       "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/ivanti-cloud-offline-clinics-and-pharmacies-disrupted-usps-confirms-cyberattack",
+      "url": "https://cisoseries.libsyn.com/mott-botnet-targets-android-devices-infratrust-flags-exploited-network-flaws-cloudflare-response-calls-jump-3000",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "cloud",
-        "cti"
-      ],
-      "core": true,
-      "summary": "Covers the Ivanti cloud shutdown, AdvancedMD and Russian pharmacy disruptions, a USPS incident, Shiny Hunters charges, Australian attacks, a Signal-related spying case, and rising AI-assisted intrusions against defense suppliers."
-    },
-    {
-      "show": "sans-stormcast",
-      "title": "1.1.1.1 Blocked in Belgium; Apple Emergency Patch; skills.sh Infostealer; Good Bye (Dec 23rd, 2026)",
-      "publishedAt": "2026-12-23T02:00:02.000Z",
-      "minutes": 9,
-      "url": "https://isc.sans.edu/podcastdetail/10230",
-      "ref": "sans-stormcast-0",
-      "domains": [
         "defensive",
-        "appsec",
-        "news"
+        "appsec"
       ],
       "core": true,
-      "summary": "Covers Cloudflare DNS resolvers being blocked in Belgium and workarounds for hard-coded IoT DNS, an Apple emergency update fixing an exploited SQLite flaw, and malicious skills on skills.sh delivering Windows infostealers. Host's final episode."
-    },
-    {
-      "show": "cybersecurity-today",
-      "title": "Banks under Cyber Attack Worldwide",
-      "publishedAt": "2026-12-22T23:00:00.000Z",
-      "minutes": 15,
-      "url": "https://cybersecuritytoday.libsyn.com/banks-under-cyber-attack-worldwide",
-      "ref": "cybersecurity-today-0",
-      "domains": [
-        "news",
-        "human",
-        "ai"
-      ],
-      "core": true,
-      "summary": "Covers bank outages in Portugal and other countries, a Libyan telecom attack, a Russian pharmacy shutdown, the alleged Shiny Hunters plot, an incident responder burnout survey, and concerns about AI model guardrails affecting defenders."
+      "summary": "Short headlines covering a Mot botnet targeting Android devices, network device flaws in an exploited-flaws report, a spike in incident response calls at Cloudflare, a Sejeet banking link shutdown, a ServiceNow patch deadline, a Grafana critical flaw and a ransomware attack on Omaha and Douglas County."
     },
     {
       "show": "ai-daily-brief",
-      "title": "Claude Opus 5.6: Everything You Need to Know",
-      "publishedAt": "2026-12-23T00:29:50.000Z",
-      "minutes": 26,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+      "title": "The Coming Two-Tier AI Economy",
+      "publishedAt": "2026-12-23T22:27:55.000Z",
+      "minutes": 33,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
       "ref": "ai-daily-brief-0",
       "domains": [
-        "ai"
+        "ai",
+        "news",
+        "leadership"
       ],
       "core": true,
-      "summary": "Reviews Anthropic's Claude Opus 5.6 release, covering benchmark results, early user reactions, and concerns about new guardrails blocking some research and creative work. Not a security news episode."
+      "summary": "Discusses OpenAI's Voyager partner program and GPT-ADA, US Congress chip export control bills and China's response, a Senate push on the Nvidia and Hugging Face deal, and debate over AI labs restricting frontier models and safety commitments."
     },
     {
-      "show": "security-now",
-      "title": "SN 1110: Gemini Titanium - When Malware Warns You",
-      "publishedAt": "2026-12-23T01:28:46.000Z",
-      "minutes": 159,
-      "url": "https://twit.tv/shows/security-now/episodes/1110",
-      "ref": "security-now-0",
+      "show": "smashing-security",
+      "title": "Christmas special 2026",
+      "publishedAt": "2026-12-23T19:00:46.000Z",
+      "minutes": 32,
+      "url": "https://www.smashingsecurity.com/498",
+      "ref": "smashing-security-0",
       "domains": [
-        "news",
-        "appsec",
-        "ai"
-      ],
-      "summary": "The episode summary mentions Google's Gemini Titanium cyber tool, the NemesIS aftermath, a Cisco VPN flaw, a MediaTek router driver issue and PHP updates, but the notes are brief and the summary is largely a list of headlines."
-    },
-    {
-      "show": "security-weekly-news",
-      "title": "AI, Quantum Computing, Your bitcoin wallet, Great Aunt Ida's House, and Aaran Leyland - SWN #644",
-      "publishedAt": "2026-12-22T22:00:00.000Z",
-      "minutes": 37,
-      "url": "https://hntvaudio.libsyn.com/ai-quantum-computing-your-bitcoin-wallet-great-aunt-idas-house-and-aaran-leyland-swn-644",
-      "ref": "security-weekly-news-0",
-      "domains": [
-        "ai",
+        "human",
         "news"
       ],
-      "summary": "The notes indicate a two-part discussion of AI, quantum computing and aging cryptocurrency risks. Little detail is given in the notes."
-    },
-    {
-      "show": "the-443",
-      "title": "An Update on NemesIIS | Inside the Red Cell | Ep 402",
-      "publishedAt": "2026-12-22T17:45:08.000Z",
-      "minutes": 42,
-      "url": "https://the443.podbean.com/e/an-update-on-nemesiis-inside-the-red-cell-ep-402/",
-      "ref": "the-443-0",
-      "domains": [
-        "offensive",
-        "defensive",
-        "news"
-      ],
-      "summary": "A post-mortem on the NemesIS incident, covering response statistics and post-exploit activity, plus a review of a joint EU statement on AI-powered offensive frameworks."
+      "summary": "Festive episode marking ten years of the show. It is a light-hearted panel quiz with no cybersecurity news content, and sponsor messages are excluded from this summary."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "Ivanti cloud ITSM breach: how a vendor's stored key opened customers' Microsoft 365",
-      "publishedAt": "2026-12-22T17:41:23.000Z",
-      "minutes": 14,
+      "title": "How a free web page checker got an attacker inside the W3C",
+      "publishedAt": "2026-12-23T17:29:36.000Z",
+      "minutes": 18,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
-        "cloud",
-        "offensive",
-        "appsec"
+        "appsec",
+        "offensive"
       ],
-      "summary": "Deep dive on the Ivanti cloud service desk breach, explaining how stored app secrets gave attackers access to customer Microsoft 365 tenants, the timeline, and what remains unclear."
+      "summary": "Deep dive into how attackers broke into the W3C through a flaw in the free HTML checker, enabling command execution and lateral movement across internal systems."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "Ivanti cloud breach hits Microsoft 365, OpenAI agents plan a wedding | Cyber Security News Dec 22",
-      "publishedAt": "2026-12-22T15:24:01.000Z",
+      "title": "Trellix HX zero-day, W3C validator breach, Samba domain takeover flaws | Cyber Security News Dec 23",
+      "publishedAt": "2026-12-23T15:33:27.000Z",
       "minutes": 7,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-1",
       "domains": [
-        "cloud",
         "defensive",
+        "tvm",
         "appsec",
-        "ai"
+        "cloud"
       ],
-      "summary": "Covers seven stories: Ivanti credential abuse, Click marketing platform app secret abuse, an Apple iPhone flaw, a Movable Type Six Apart vulnerability, malicious AI agent skills, and a help-desk social engineering case."
+      "summary": "Daily brief covering the Trellix HX zero-day, the W3C validator breach, a Dicker Data tenant compromise via temporary access passes, Samba domain takeover flaws, and a malicious PyMilvus package release."
+    },
+    {
+      "show": "talkin-bout-infosec-news",
+      "title": "The Final Countdown of the Year - 2026-12-21",
+      "publishedAt": "2026-12-23T11:23:00.000Z",
+      "minutes": 67,
+      "url": "https://bhisnews.transistor.fm/episodes/the-final-countdown-of-the-year-2026-12-21",
+      "ref": "talkin-bout-infosec-news-0",
+      "domains": [
+        "human",
+        "offensive"
+      ],
+      "summary": "A casual year-end banter episode about AI red teaming tools and personal tech anecdotes. The notes do not describe specific security news stories in a clear way."
     }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "cybersecurity-today"
   ]
 }

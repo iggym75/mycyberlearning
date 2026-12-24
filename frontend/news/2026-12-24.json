@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T08:36:14.296Z",
+  "windowHours": 24,
+  "headline": "AI-driven attacks, Postal Service breach and the W3C validator intrusion",
+  "overview": "Today's shows cover a busy close to 2026: a cyber attack on the US Postal Service, a fresh wave of exploited network and remote-access flaws, and a breach of the W3C through a public web validator. AI dominates the commentary, from new restricted cyber models and post-quantum migration urgency to debate over two-tier access to frontier models.",
+  "topStories": [
+    {
+      "title": "W3C validator breach via a flawed open-source checker",
+      "summary": "Attackers abused a critical flaw in the open-source HTML checker behind the W3C validator to run commands on its servers, then spent about thirty-two hours moving through internal systems and copying account credentials and staff mailboxes. A fixed version has been released, and anyone running the software as a web service should upgrade.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "offensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "Trellix HX appliance zero-day under active exploitation",
+      "summary": "Attackers have exploited a flaw in Trellix HX endpoint security appliances facing the internet, with a small number of customers reporting attacks before a fix. Trellix advises disconnecting exposed DMZ appliances, applying its hotfix, verifying the security content update and rotating keys if compromise is suspected.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "defensive",
+        "tvm"
+      ]
+    },
+    {
+      "title": "AI cyber capability and the push for faster defenses",
+      "summary": "OpenAI's restricted GPT cyber model was rated critical for cyber risk, able to discover and exploit unknown flaws without source code. The UK's prime minister ordered faster cyber defenses for government and critical infrastructure, while Microsoft's CEO urged frontier labs to give defenders early access and rethink pricing.",
+      "refs": [
+        "cyberwire-daily-1",
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "ai",
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Postal Service cyber attack and extortion claims",
+      "summary": "The US Postal Service confirmed it contained and remediated a cyber attack amid claims by the extortion group Cabal of stolen customer and financial data. The Postal Service said there were no signs of a widespread intrusion and that systems remain operational; the claims remain unverified.",
+      "refs": [
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "news",
+        "operations"
+      ]
+    },
+    {
+      "title": "Data exposures at Yazio, a dating-service database and malicious agent skills",
+      "summary": "Health app Yazio disclosed a breach of analytics data affecting at least 26.5 million users, though passwords and full card numbers were reportedly not exposed. A cloud database linked to a dating site exposed millions of images and apparent ID documents, and fake AI agent skills on a skills directory were used to deliver an info-stealer.",
+      "refs": [
+        "cyberwire-daily-1"
+      ],
+      "domains": [
+        "privacy",
+        "appsec",
+        "news"
+      ]
+    },
+    {
+      "title": "Two-tier access to frontier AI models and the policy debate",
+      "summary": "OpenAI's Voyager program gives select partners early access to new models, prompting debate over whether this is iterative deployment or a split between those who get powerful AI and those who do not. Separately, Congress passed chip export controls that drew strong reactions from China and industry.",
+      "refs": [
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "ai",
+        "leadership",
+        "news"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "What can 2026 tell us about AI security in 2027? [Encore]",
+      "publishedAt": "2026-12-24T06:00:00.000Z",
+      "minutes": 47,
+      "url": "https://thecyberwire.com/podcasts/ai-security-brief/18/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "ai",
+        "leadership",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "A year-end encore episode reviewing 2026 AI security themes, including AI-driven token economics, autonomous attacks, patch volume and AI governance, with a lightning round of predictions for 2027."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "The postage is due.",
+      "publishedAt": "2026-12-23T21:30:00.000Z",
+      "minutes": 31,
+      "url": "https://www.thecyberwire.com/podcasts/daily-podcast/2703/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "privacy",
+        "ai",
+        "cloud"
+      ],
+      "core": true,
+      "summary": "Covers the USPS cyber attack claim, UK cyber defense push, Roblox FTC lawsuit, the Yazio and dating database exposures, fake agent skills, OpenAI's restricted cyber model, and a post-quantum interview, closing with a look back at 2026."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "MOTT botnet targets Android devices, InfraTrust flags exploited network flaws, Cloudflare response calls jump 3000%",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/mott-botnet-targets-android-devices-infratrust-flags-exploited-network-flaws-cloudflare-response-calls-jump-3000",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "defensive",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Short headlines covering a Mot botnet targeting Android devices, network device flaws in an exploited-flaws report, a spike in incident response calls at Cloudflare, a Sejeet banking link shutdown, a ServiceNow patch deadline, a Grafana critical flaw and a ransomware attack on Omaha and Douglas County."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The Coming Two-Tier AI Economy",
+      "publishedAt": "2026-12-23T22:27:55.000Z",
+      "minutes": 33,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "news",
+        "leadership"
+      ],
+      "core": true,
+      "summary": "Discusses OpenAI's Voyager partner program and GPT-ADA, US Congress chip export control bills and China's response, a Senate push on the Nvidia and Hugging Face deal, and debate over AI labs restricting frontier models and safety commitments."
+    },
+    {
+      "show": "smashing-security",
+      "title": "Christmas special 2026",
+      "publishedAt": "2026-12-23T19:00:46.000Z",
+      "minutes": 32,
+      "url": "https://www.smashingsecurity.com/498",
+      "ref": "smashing-security-0",
+      "domains": [
+        "human",
+        "news"
+      ],
+      "summary": "Festive episode marking ten years of the show. It is a light-hearted panel quiz with no cybersecurity news content, and sponsor messages are excluded from this summary."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "How a free web page checker got an attacker inside the W3C",
+      "publishedAt": "2026-12-23T17:29:36.000Z",
+      "minutes": 18,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "offensive"
+      ],
+      "summary": "Deep dive into how attackers broke into the W3C through a flaw in the free HTML checker, enabling command execution and lateral movement across internal systems."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Trellix HX zero-day, W3C validator breach, Samba domain takeover flaws | Cyber Security News Dec 23",
+      "publishedAt": "2026-12-23T15:33:27.000Z",
+      "minutes": 7,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "defensive",
+        "tvm",
+        "appsec",
+        "cloud"
+      ],
+      "summary": "Daily brief covering the Trellix HX zero-day, the W3C validator breach, a Dicker Data tenant compromise via temporary access passes, Samba domain takeover flaws, and a malicious PyMilvus package release."
+    },
+    {
+      "show": "talkin-bout-infosec-news",
+      "title": "The Final Countdown of the Year - 2026-12-21",
+      "publishedAt": "2026-12-23T11:23:00.000Z",
+      "minutes": 67,
+      "url": "https://bhisnews.transistor.fm/episodes/the-final-countdown-of-the-year-2026-12-21",
+      "ref": "talkin-bout-infosec-news-0",
+      "domains": [
+        "human",
+        "offensive"
+      ],
+      "summary": "A casual year-end banter episode about AI red teaming tools and personal tech anecdotes. The notes do not describe specific security news stories in a clear way."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "cybersecurity-today"
+  ]
+}
