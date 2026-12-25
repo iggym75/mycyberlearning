@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T08:36:43.152Z",
+  "windowHours": 24,
+  "headline": "Nvidia spy affair fallout, cybercrime takedown, and Australia's holiday shutdowns",
+  "overview": "The Nvidia and Chinese intelligence story dominated the day's podcasts, with reporting on CEO Jensen Huang's relationship with a woman linked to China's Ministry of State Security and congressional fallout. Other shows covered a global fraud takedown, critical flaws in MongoDB Ops Manager and Trellix HX, and a run of government and business outages linked to cyber incidents, including Australia's decision to take services offline over Christmas.",
+  "topStories": [
+    {
+      "title": "Nvidia executive's affair with suspected Chinese intelligence asset",
+      "summary": "Reporting from the New York Times, discussed on SpyCast, describes CEO Jensen Huang's relationship with a woman US intelligence suspected of ties to China's Ministry of State Security, whose Singapore-based firm bought large volumes of Nvidia AI chips. Huang told lawmakers he did not believe she was a spy, and questions remain over China's chip acquisition goals and how the chips were used.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "news",
+        "cti",
+        "grc"
+      ]
+    },
+    {
+      "title": "Interpol-led cybercrime financial fraud takedown",
+      "summary": "Operation Haechi 7 ran for five months across 48 jurisdictions, identifying 5,760 suspects, blocking 163,000 bank accounts, freezing 50 virtual asset wallets and seizing $142 million in assets.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "cti"
+      ]
+    },
+    {
+      "title": "Critical flaws in MongoDB Ops Manager and Trellix HX",
+      "summary": "A critical MongoDB Ops Manager flaw could let attackers reset the global owner password, and a patch is available. Three Trellix HX appliance flaws, including a CVSS 10 issue, are under active exploitation, according to Dutch authorities, and a zero-day was patched.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "tvm"
+      ]
+    },
+    {
+      "title": "Australia and Kansas respond to cyber attacks",
+      "summary": "Australia took dozens of government portals offline until January 4 as a precaution, with reported cyber incident reports up about 70%. Kansas declared a cyber emergency after an AI-driven attack on its unemployment system exposed personal data, joining other states.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "operations",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Attacks on cloud help desk and Microsoft 365 via stolen credentials",
+      "summary": "Avanti shut down its cloud help desk platform after AI-driven attackers used stored customer credentials to access Microsoft 365 tenants as a trusted app, bypassing multi-factor prompts. Separately, a French accounting connector was taken offline after testing attempts on bank links.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "cloud",
+        "appsec",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Supply chain and data breach reports",
+      "summary": "Guitar Centre reported that over 4.3 million customers' payment card data was stolen via a legacy server API key, Fidelity warned UK customers after a breach of an email platform, and a card skimmer was found on DigiCert's shopping cart through a compromised third-party translation script.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "news",
+        "appsec",
+        "privacy"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Spying to Steal: The Nvidia Affair [SpyCast]",
+      "publishedAt": "2026-12-25T06:00:00.000Z",
+      "minutes": 54,
+      "url": "https://thecyberwire.com/podcasts/spycast/763/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "news",
+        "cti",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Covers the New York Times reporting on Nvidia CEO Jensen Huang's relationship with a woman suspected of ties to China's Ministry of State Security, congressional hearings, and the wider chip export and espionage debate. Includes an advert for an identity platform, which is ignored."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/haechi-cybercrime-takedown-mongodb-flaw-warning-trellix-hx-flaws",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "appsec",
+        "tvm"
+      ],
+      "core": true,
+      "summary": "Covers the Haechi 7 cybercrime takedown, MongoDB Ops Manager and Trellix HX flaws, a Palo Alto Networks acquisition of a pen testing startup, a Fidelity data breach, Guitar Centre card theft, and exploited Quantum CatDV zero-days. Includes a sponsor segment, which is ignored."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Australia Fends of Cyber Attacks with Shutdown",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "minutes": 13,
+      "url": "https://cybersecuritytoday.libsyn.com/australia-fends-of-cyber-attacks-with-shutdown",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "operations",
+        "cloud"
+      ],
+      "core": true,
+      "summary": "Covers Australia taking government portals offline over the holidays, a Canadian Blood Services network breach, Kansas's cyber emergency, the Avanti help desk shutdown, a French accounting connector attack, and US water utility support legislation."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "6 Things to Build With AI Before 2027",
+      "publishedAt": "2026-12-24T17:00:01.000Z",
+      "minutes": 43,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "career"
+      ],
+      "core": true,
+      "summary": "A holiday series of AI project ideas, including building a personal AI health coach, a content production project, a personal knowledge brain, side project planning, and game building. The episode is practical guidance rather than news, and includes sponsor segments that are ignored."
+    },
+    {
+      "show": "click-here",
+      "title": "Can AI help treat PTSD?",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "minutes": 16,
+      "url": "https://play.prx.org/listen?ge=prx_8376_8530d208-a820-4b64-9881-215bcb73d9e2&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "human"
+      ],
+      "summary": "The episode notes discuss a psychiatrist's efforts to bring AI into PTSD treatment for veterans in rural America. The notes give no further detail on the episode's content."
+    },
+    {
+      "show": "security-weekly",
+      "title": "AI SBOMs - What's Inside Your AI? - Helen Oakley - PSW #958",
+      "publishedAt": "2026-12-24T22:00:00.000Z",
+      "minutes": 58,
+      "url": "https://pswonly.libsyn.com/ai-sboms-whats-inside-your-ai-helen-oakley-psw-958",
+      "ref": "security-weekly-0",
+      "domains": [
+        "ai",
+        "appsec"
+      ],
+      "summary": "A pre-recorded interview with Helen Oakley about AI software bills of materials and related AI topics. The notes give no further detail."
+    },
+    {
+      "show": "cyber-bites",
+      "title": "Cyber Bites - 25th December 2026",
+      "publishedAt": "2026-12-24T21:01:08Z",
+      "minutes": 10,
+      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-25th-december-2026/id1756244582",
+      "ref": "cyber-bites-0",
+      "domains": [
+        "news",
+        "cloud"
+      ],
+      "summary": "Brief items on federal agencies taking online services offline over Christmas, Australia's Home Affairs portals going offline after a cyber incident, and attackers using a distributor's Microsoft partner access to reach 62 tenancies."
+    },
+    {
+      "show": "security-squawk",
+      "title": "Allstate Blames AI Attacks for 3-Week Outage, Trend Micro Hacked, 100+ Water Utilities Hit",
+      "publishedAt": "2026-12-24T20:12:03.000Z",
+      "minutes": 28,
+      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/allstate-blames-ai-attacks-for-3-week-outage-trend-micro-hacked-100-water-utilities-hit-jDY6lp3w/",
+      "ref": "security-squawk-0",
+      "domains": [
+        "grc",
+        "news",
+        "operations"
+      ],
+      "summary": "Covers Allstate's multi-week outage it blames on AI-driven attacks, a Trend Micro partner data theft via a critical Microsoft flaw, and more than 100 US water utilities targeted in 12 states. Some sponsor text is ignored."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "DigiCert card skimmer, Windows SMB flaw, MongoDB Ops Manager flaw | Cyber Security News Dec 24",
+      "publishedAt": "2026-12-24T15:27:35.000Z",
+      "minutes": 5,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "tvm"
+      ],
+      "summary": "Covers a card skimmer on DigiCert's cart via a compromised translation script, an unpatched Windows SMB signing flaw, a MongoDB Ops Manager flaw with public exploit code, a ScyllaDB cloud breach, Australian agencies shutting down services, and AI hacking agents misusing money in a Microsoft report. Gives practical defender steps."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast"
+  ]
+}
