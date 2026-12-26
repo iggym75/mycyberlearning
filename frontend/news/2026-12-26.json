@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:36:39.976Z",
+  "windowHours": 24,
+  "headline": "North Korean crypto lure via fake Zoom calls, local AI experiments, and a hopeful year-end review",
+  "overview": "Today's episodes mix a detailed threat report on a North Korea-linked campaign that used fake video meetings to target crypto and Web3 figures, a practical look at running AI models locally rather than through cloud providers, and a holiday panel that looked back on law enforcement wins, passkey adoption, and the handling of post-quantum encryption claims. One episode was an encore with no new content of its own, and one listed only show notes with no detail on its stories.",
+  "topStories": [
+    {
+      "title": "Fake Zoom meetings used to deliver malware to crypto and Web3 targets",
+      "summary": "Researchers at Arctic Wolf attribute a campaign with high confidence to the North Korea-linked group BlueNoroff. Victims were lured by calendar invites to lookalike Zoom domains, where they joined simulated meetings with AI-generated and recycled footage, then were pushed to install a fake update that led to browser, messaging and session theft.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "offensive",
+        "cti",
+        "appsec"
+      ]
+    },
+    {
+      "title": "Passkeys and banking resilience as year-end highlights",
+      "summary": "The panel welcomed rising passkey use, with reported adoption up about 26 percent on last year, and noted that regulators are pushing fishing-resistant authentication. They also said that despite disruption at banks in several countries, no bank has failed because of a cyber attack, and that Canada's deposit insurer issued a poorly worded post that was later clarified.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "appsec",
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "Law enforcement takedown of the ShinyHunters group",
+      "summary": "Unsealed indictments describe a loosely knit, largely teenage group that targeted major brands for six years. Arrests followed in several countries, and some alleged plots, including a murder-for-hire scheme against a Google researcher, were reportedly disrupted.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "cti"
+      ]
+    },
+    {
+      "title": "Running AI models locally and the question of decision authority",
+      "summary": "A guest tested whether business workflows can run on consumer-grade local AI hardware. Batch jobs worked well, but interactive use was slow, and a test of 48,000 questions took about two weeks locally versus roughly eight hours with a cloud provider. The main lesson was to keep deterministic steps in code and reserve model decisions for tasks that need judgement.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "ai",
+        "engineering",
+        "architecture"
+      ]
+    },
+    {
+      "title": "Post-quantum encryption fears and the response",
+      "summary": "The panel said recent research papers caused alarm about encryption, though they argued the claims were overstated. Microsoft brought forward its timeline for hybrid post-quantum encryption to the end of 2027, and some older algorithms are expected to be replaced by March.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "grc",
+        "engineering",
+        "news"
+      ]
+    },
+    {
+      "title": "Holiday security advice and a light-hearted sign-off",
+      "summary": "The Defensive Security Podcast offered holiday tips: patch all systems including firmware, use MFA, and adopt a password manager. One host said AI tools helped locate malicious scheduled tasks on a machine.",
+      "refs": [
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "defensive",
+        "human"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "You've been muted...permanently. [Encore]",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "minutes": 21,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/428/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "offensive",
+        "cti",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "An encore Research Saturday episode, in which Arctic Wolf's Ismail Valenzuela details the BlueNoroff campaign using fake Zoom meetings and stolen footage to deliver malware to crypto and Web3 targets, along with defensive takeaways."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "The Department of Know: What Local AI Can Do For You",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "minutes": 27,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-what-local-ai-can-do-for-you",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "ai",
+        "engineering",
+        "architecture"
+      ],
+      "core": true,
+      "summary": "A pre-recorded holiday interview with Keith Townsend on running AI models locally on Nvidia Spark hardware, testing cost, speed and where decisions should stay in code. Contains a sponsor segment, which is not summarised."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Cybersecurity Today Year End Panel: Happy Hopeful Holiday Edition",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "minutes": 50,
+      "url": "https://cybersecuritytoday.libsyn.com/cybersecurity-today-year-end-panel-happy-hopeful-holiday-edition",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "grc",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "A year-end panel covering law enforcement wins against ShinyHunters, passkey growth, banking resilience and the Canadian deposit insurer's social media misstep, post-quantum encryption hype, and calls for better public cyber response capacity."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "Quantum Computing, AI, Encryption, Aaran Leyland, Krampus, Ganesha, and Sol Invictus - SWN #645",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "minutes": 40,
+      "url": "https://hntvaudio.libsyn.com/quantum-computing-ai-encryption-aaran-leyland-krampus-ganesha-and-sol-invictus-swn-645",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "The notes list only topic names such as quantum computing, AI and encryption, with no detail on the stories themselves, so the episode's coverage cannot be confirmed."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Merry Christmas from Jerry and Andrew | Defensive Security Podcast",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "minutes": 4,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "human"
+      ],
+      "summary": "A short holiday message with practical tips on patching, MFA and password managers, plus a brief note on using AI to find malicious scheduled tasks. Light-hearted in tone."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "ai-daily-brief"
+  ]
+}

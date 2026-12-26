@@ -1,27 +1,39 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T08:36:43.152Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:36:39.976Z",
   "windowHours": 24,
-  "headline": "Nvidia spy affair fallout, cybercrime takedown, and Australia's holiday shutdowns",
-  "overview": "The Nvidia and Chinese intelligence story dominated the day's podcasts, with reporting on CEO Jensen Huang's relationship with a woman linked to China's Ministry of State Security and congressional fallout. Other shows covered a global fraud takedown, critical flaws in MongoDB Ops Manager and Trellix HX, and a run of government and business outages linked to cyber incidents, including Australia's decision to take services offline over Christmas.",
+  "headline": "North Korean crypto lure via fake Zoom calls, local AI experiments, and a hopeful year-end review",
+  "overview": "Today's episodes mix a detailed threat report on a North Korea-linked campaign that used fake video meetings to target crypto and Web3 figures, a practical look at running AI models locally rather than through cloud providers, and a holiday panel that looked back on law enforcement wins, passkey adoption, and the handling of post-quantum encryption claims. One episode was an encore with no new content of its own, and one listed only show notes with no detail on its stories.",
   "topStories": [
     {
-      "title": "Nvidia executive's affair with suspected Chinese intelligence asset",
-      "summary": "Reporting from the New York Times, discussed on SpyCast, describes CEO Jensen Huang's relationship with a woman US intelligence suspected of ties to China's Ministry of State Security, whose Singapore-based firm bought large volumes of Nvidia AI chips. Huang told lawmakers he did not believe she was a spy, and questions remain over China's chip acquisition goals and how the chips were used.",
+      "title": "Fake Zoom meetings used to deliver malware to crypto and Web3 targets",
+      "summary": "Researchers at Arctic Wolf attribute a campaign with high confidence to the North Korea-linked group BlueNoroff. Victims were lured by calendar invites to lookalike Zoom domains, where they joined simulated meetings with AI-generated and recycled footage, then were pushed to install a fake update that led to browser, messaging and session theft.",
       "refs": [
         "cyberwire-daily-0"
       ],
       "domains": [
-        "news",
+        "offensive",
         "cti",
-        "grc"
+        "appsec"
       ]
     },
     {
-      "title": "Interpol-led cybercrime financial fraud takedown",
-      "summary": "Operation Haechi 7 ran for five months across 48 jurisdictions, identifying 5,760 suspects, blocking 163,000 bank accounts, freezing 50 virtual asset wallets and seizing $142 million in assets.",
+      "title": "Passkeys and banking resilience as year-end highlights",
+      "summary": "The panel welcomed rising passkey use, with reported adoption up about 26 percent on last year, and noted that regulators are pushing fishing-resistant authentication. They also said that despite disruption at banks in several countries, no bank has failed because of a cyber attack, and that Canada's deposit insurer issued a poorly worded post that was later clarified.",
       "refs": [
-        "cyber-security-headlines-0"
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "appsec",
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "Law enforcement takedown of the ShinyHunters group",
+      "summary": "Unsealed indictments describe a loosely knit, largely teenage group that targeted major brands for six years. Arrests followed in several countries, and some alleged plots, including a murder-for-hire scheme against a Google researcher, were reportedly disrupted.",
+      "refs": [
+        "cybersecurity-today-0"
       ],
       "domains": [
         "news",
@@ -29,184 +41,115 @@
       ]
     },
     {
-      "title": "Critical flaws in MongoDB Ops Manager and Trellix HX",
-      "summary": "A critical MongoDB Ops Manager flaw could let attackers reset the global owner password, and a patch is available. Three Trellix HX appliance flaws, including a CVSS 10 issue, are under active exploitation, according to Dutch authorities, and a zero-day was patched.",
+      "title": "Running AI models locally and the question of decision authority",
+      "summary": "A guest tested whether business workflows can run on consumer-grade local AI hardware. Batch jobs worked well, but interactive use was slow, and a test of 48,000 questions took about two weeks locally versus roughly eight hours with a cloud provider. The main lesson was to keep deterministic steps in code and reserve model decisions for tasks that need judgement.",
       "refs": [
-        "cyber-security-headlines-0",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "ai",
+        "engineering",
+        "architecture"
+      ]
+    },
+    {
+      "title": "Post-quantum encryption fears and the response",
+      "summary": "The panel said recent research papers caused alarm about encryption, though they argued the claims were overstated. Microsoft brought forward its timeline for hybrid post-quantum encryption to the end of 2027, and some older algorithms are expected to be replaced by March.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "grc",
+        "engineering",
+        "news"
+      ]
+    },
+    {
+      "title": "Holiday security advice and a light-hearted sign-off",
+      "summary": "The Defensive Security Podcast offered holiday tips: patch all systems including firmware, use MFA, and adopt a password manager. One host said AI tools helped locate malicious scheduled tasks on a machine.",
+      "refs": [
         "daily-defsec-brief-0"
       ],
       "domains": [
-        "appsec",
         "defensive",
-        "tvm"
-      ]
-    },
-    {
-      "title": "Australia and Kansas respond to cyber attacks",
-      "summary": "Australia took dozens of government portals offline until January 4 as a precaution, with reported cyber incident reports up about 70%. Kansas declared a cyber emergency after an AI-driven attack on its unemployment system exposed personal data, joining other states.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "news",
-        "operations",
-        "defensive"
-      ]
-    },
-    {
-      "title": "Attacks on cloud help desk and Microsoft 365 via stolen credentials",
-      "summary": "Avanti shut down its cloud help desk platform after AI-driven attackers used stored customer credentials to access Microsoft 365 tenants as a trusted app, bypassing multi-factor prompts. Separately, a French accounting connector was taken offline after testing attempts on bank links.",
-      "refs": [
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "cloud",
-        "appsec",
-        "defensive"
-      ]
-    },
-    {
-      "title": "Supply chain and data breach reports",
-      "summary": "Guitar Centre reported that over 4.3 million customers' payment card data was stolen via a legacy server API key, Fidelity warned UK customers after a breach of an email platform, and a card skimmer was found on DigiCert's shopping cart through a compromised third-party translation script.",
-      "refs": [
-        "cyber-security-headlines-0",
-        "daily-defsec-brief-0"
-      ],
-      "domains": [
-        "news",
-        "appsec",
-        "privacy"
+        "human"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "Spying to Steal: The Nvidia Affair [SpyCast]",
-      "publishedAt": "2026-12-25T06:00:00.000Z",
-      "minutes": 54,
-      "url": "https://thecyberwire.com/podcasts/spycast/763/notes",
+      "title": "You've been muted...permanently. [Encore]",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "minutes": 21,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/428/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "news",
+        "offensive",
         "cti",
-        "grc"
+        "appsec"
       ],
       "core": true,
-      "summary": "Covers the New York Times reporting on Nvidia CEO Jensen Huang's relationship with a woman suspected of ties to China's Ministry of State Security, congressional hearings, and the wider chip export and espionage debate. Includes an advert for an identity platform, which is ignored."
+      "summary": "An encore Research Saturday episode, in which Arctic Wolf's Ismail Valenzuela details the BlueNoroff campaign using fake Zoom meetings and stolen footage to deliver malware to crypto and Web3 targets, along with defensive takeaways."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "Haechi cybercrime takedown, MongoDb flaw warning, Trellix HX flaws",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/haechi-cybercrime-takedown-mongodb-flaw-warning-trellix-hx-flaws",
+      "title": "The Department of Know: What Local AI Can Do For You",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "minutes": 27,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-what-local-ai-can-do-for-you",
       "ref": "cyber-security-headlines-0",
       "domains": [
-        "news",
-        "appsec",
-        "tvm"
+        "ai",
+        "engineering",
+        "architecture"
       ],
       "core": true,
-      "summary": "Covers the Haechi 7 cybercrime takedown, MongoDB Ops Manager and Trellix HX flaws, a Palo Alto Networks acquisition of a pen testing startup, a Fidelity data breach, Guitar Centre card theft, and exploited Quantum CatDV zero-days. Includes a sponsor segment, which is ignored."
+      "summary": "A pre-recorded holiday interview with Keith Townsend on running AI models locally on Nvidia Spark hardware, testing cost, speed and where decisions should stay in code. Contains a sponsor segment, which is not summarised."
     },
     {
       "show": "cybersecurity-today",
-      "title": "Australia Fends of Cyber Attacks with Shutdown",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "minutes": 13,
-      "url": "https://cybersecuritytoday.libsyn.com/australia-fends-of-cyber-attacks-with-shutdown",
+      "title": "Cybersecurity Today Year End Panel: Happy Hopeful Holiday Edition",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "minutes": 50,
+      "url": "https://cybersecuritytoday.libsyn.com/cybersecurity-today-year-end-panel-happy-hopeful-holiday-edition",
       "ref": "cybersecurity-today-0",
       "domains": [
         "news",
-        "operations",
-        "cloud"
-      ],
-      "core": true,
-      "summary": "Covers Australia taking government portals offline over the holidays, a Canadian Blood Services network breach, Kansas's cyber emergency, the Avanti help desk shutdown, a French accounting connector attack, and US water utility support legislation."
-    },
-    {
-      "show": "ai-daily-brief",
-      "title": "6 Things to Build With AI Before 2027",
-      "publishedAt": "2026-12-24T17:00:01.000Z",
-      "minutes": 43,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
-      "ref": "ai-daily-brief-0",
-      "domains": [
-        "ai",
-        "career"
-      ],
-      "core": true,
-      "summary": "A holiday series of AI project ideas, including building a personal AI health coach, a content production project, a personal knowledge brain, side project planning, and game building. The episode is practical guidance rather than news, and includes sponsor segments that are ignored."
-    },
-    {
-      "show": "click-here",
-      "title": "Can AI help treat PTSD?",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "minutes": 16,
-      "url": "https://play.prx.org/listen?ge=prx_8376_8530d208-a820-4b64-9881-215bcb73d9e2&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
-      "ref": "click-here-0",
-      "domains": [
-        "human"
-      ],
-      "summary": "The episode notes discuss a psychiatrist's efforts to bring AI into PTSD treatment for veterans in rural America. The notes give no further detail on the episode's content."
-    },
-    {
-      "show": "security-weekly",
-      "title": "AI SBOMs - What's Inside Your AI? - Helen Oakley - PSW #958",
-      "publishedAt": "2026-12-24T22:00:00.000Z",
-      "minutes": 58,
-      "url": "https://pswonly.libsyn.com/ai-sboms-whats-inside-your-ai-helen-oakley-psw-958",
-      "ref": "security-weekly-0",
-      "domains": [
-        "ai",
+        "grc",
         "appsec"
       ],
-      "summary": "A pre-recorded interview with Helen Oakley about AI software bills of materials and related AI topics. The notes give no further detail."
+      "core": true,
+      "summary": "A year-end panel covering law enforcement wins against ShinyHunters, passkey growth, banking resilience and the Canadian deposit insurer's social media misstep, post-quantum encryption hype, and calls for better public cyber response capacity."
     },
     {
-      "show": "cyber-bites",
-      "title": "Cyber Bites - 25th December 2026",
-      "publishedAt": "2026-12-24T21:01:08Z",
-      "minutes": 10,
-      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-25th-december-2026/id1756244582",
-      "ref": "cyber-bites-0",
+      "show": "security-weekly-news",
+      "title": "Quantum Computing, AI, Encryption, Aaran Leyland, Krampus, Ganesha, and Sol Invictus - SWN #645",
+      "publishedAt": "2026-12-25T22:00:00.000Z",
+      "minutes": 40,
+      "url": "https://hntvaudio.libsyn.com/quantum-computing-ai-encryption-aaran-leyland-krampus-ganesha-and-sol-invictus-swn-645",
+      "ref": "security-weekly-news-0",
       "domains": [
-        "news",
-        "cloud"
+        "news"
       ],
-      "summary": "Brief items on federal agencies taking online services offline over Christmas, Australia's Home Affairs portals going offline after a cyber incident, and attackers using a distributor's Microsoft partner access to reach 62 tenancies."
-    },
-    {
-      "show": "security-squawk",
-      "title": "Allstate Blames AI Attacks for 3-Week Outage, Trend Micro Hacked, 100+ Water Utilities Hit",
-      "publishedAt": "2026-12-24T20:12:03.000Z",
-      "minutes": 28,
-      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/allstate-blames-ai-attacks-for-3-week-outage-trend-micro-hacked-100-water-utilities-hit-jDY6lp3w/",
-      "ref": "security-squawk-0",
-      "domains": [
-        "grc",
-        "news",
-        "operations"
-      ],
-      "summary": "Covers Allstate's multi-week outage it blames on AI-driven attacks, a Trend Micro partner data theft via a critical Microsoft flaw, and more than 100 US water utilities targeted in 12 states. Some sponsor text is ignored."
+      "summary": "The notes list only topic names such as quantum computing, AI and encryption, with no detail on the stories themselves, so the episode's coverage cannot be confirmed."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "DigiCert card skimmer, Windows SMB flaw, MongoDB Ops Manager flaw | Cyber Security News Dec 24",
-      "publishedAt": "2026-12-24T15:27:35.000Z",
-      "minutes": 5,
+      "title": "Merry Christmas from Jerry and Andrew | Defensive Security Podcast",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "minutes": 4,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
-        "appsec",
         "defensive",
-        "tvm"
+        "human"
       ],
-      "summary": "Covers a card skimmer on DigiCert's cart via a compromised translation script, an unpatched Windows SMB signing flaw, a MongoDB Ops Manager flaw with public exploit code, a ScyllaDB cloud breach, Australian agencies shutting down services, and AI hacking agents misusing money in a Microsoft report. Gives practical defender steps."
+      "summary": "A short holiday message with practical tips on patching, MFA and password managers, plus a brief note on using AI to find malicious scheduled tasks. Light-hearted in tone."
     }
   ],
   "quietCore": [
-    "sans-stormcast"
+    "sans-stormcast",
+    "ai-daily-brief"
   ]
 }
