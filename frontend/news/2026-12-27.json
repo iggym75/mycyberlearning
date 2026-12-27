@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T08:32:45.396Z",
+  "windowHours": 24,
+  "headline": "Integration risk in space missions and the cyber angle to hidden system gaps",
+  "overview": "Today's only episode is an encore of T-Minus Space Cyber Briefing, in which a systems engineer discusses how space missions can look fine at subsystem level while risk builds up at the boundaries between teams and suppliers. The conversation argues that adversaries exploit those same cross-boundary paths, so cyber should be considered across the whole mission rather than within individual components.",
+  "topStories": [
+    {
+      "title": "Hidden risk at organisational and technical boundaries in space missions",
+      "summary": "A systems engineer explains that missions can report green within each subsystem while technical debt and unowned problems accumulate between teams, suppliers and interfaces, surfacing only at integration. He argues that adversaries likewise move across these boundaries, so cyber risk should be assessed end to end, with clear ownership of detection and response.",
+      "refs": [
+        "cyberwire-daily-0"
+      ],
+      "domains": [
+        "engineering",
+        "cloud",
+        "architecture"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "The hidden risks of system integration. [Encore] [T-Minus: Space-Cyber Briefing]",
+      "publishedAt": "2026-12-27T06:00:00.000Z",
+      "minutes": 23,
+      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "engineering",
+        "architecture",
+        "stories"
+      ],
+      "core": true,
+      "summary": "Encore episode of T-Minus Space Cyber Briefing discussing integration risk in space missions and how it intersects with cyber security, with a systems engineer who wrote a book on the topic. The episode is a conversation rather than a news roundup."
+    }
+  ],
+  "quietCore": [
+    "cyber-security-headlines",
+    "sans-stormcast",
+    "cybersecurity-today",
+    "ai-daily-brief"
+  ]
+}
