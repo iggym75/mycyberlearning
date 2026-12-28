@@ -21,7 +21,7 @@
     "send:preview": "node scripts/send-digest.mjs --preview"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.2"
   },
   "engines": {
     "node": ">=22.5"
