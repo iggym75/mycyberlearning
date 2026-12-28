@@ -1,44 +1,173 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T08:32:45.396Z",
-  "windowHours": 24,
-  "headline": "Integration risk in space missions and the cyber angle to hidden system gaps",
-  "overview": "Today's only episode is an encore of T-Minus Space Cyber Briefing, in which a systems engineer discusses how space missions can look fine at subsystem level while risk builds up at the boundaries between teams and suppliers. The conversation argues that adversaries exploit those same cross-boundary paths, so cyber should be considered across the whole mission rather than within individual components.",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T08:35:22.079Z",
+  "windowHours": 25,
+  "headline": "Coinbase theft, Orlando Health AI attack and Pentagon offensive cyber shift",
+  "overview": "Recent AI-assisted attacks dominated the headlines, including a Florida hospital network still recovering from disruption and a Christmas Day theft at Coinbase. Officials and vendors are also debating how AI tools change the threat and the cost of defence. Podcast coverage also looked back at 2026 AI developments and at a NATO cyber exercise in Estonia.",
   "topStories": [
     {
-      "title": "Hidden risk at organisational and technical boundaries in space missions",
-      "summary": "A systems engineer explains that missions can report green within each subsystem while technical debt and unowned problems accumulate between teams, suppliers and interfaces, surfacing only at integration. He argues that adversaries likewise move across these boundaries, so cyber risk should be assessed end to end, with clear ownership of detection and response.",
+      "title": "AI-powered attack disrupts Orlando Health",
+      "summary": "Orlando Health confirmed that an AI-assisted cyberattack, reportedly using the open-source tool Strix, forced it to take systems offline from December 20. Hospitals reverted to paper records, some appointments were delayed, and it is not yet clear how attackers got in or whether data was taken.",
       "refs": [
-        "cyberwire-daily-0"
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
       ],
       "domains": [
-        "engineering",
-        "cloud",
-        "architecture"
+        "operations",
+        "defensive",
+        "ai"
+      ]
+    },
+    {
+      "title": "Coinbase loses funds to a bug exploit on Christmas Day",
+      "summary": "Attackers exploited a bug in Coinbase's deposit-handling software and took corporate funds, estimated by outside analysts at roughly $80 to $86 million. Coinbase says customer funds were safe and the bug is fixed, and has not attributed the theft.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "appsec"
+      ]
+    },
+    {
+      "title": "AI tools are changing attacks and defence economics",
+      "summary": "Cloudflare reports incident response calls up sharply in December, which it links to autonomous AI hacking tools targeting neglected test and staging sites. Microsoft's CEO criticised AI labs for charging high prices for defensive capability, and a survey found firms spending heavily to repair AI-generated code.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "ai",
+        "defensive",
+        "engineering"
+      ]
+    },
+    {
+      "title": "Pentagon moves to private firms for offensive cyber",
+      "summary": "The Pentagon announced a framework to recruit pre-qualified private companies to carry out offensive cyber effects under government oversight. Separately, exposed servers showed autonomous AI agents probing around 51 US government organisations.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "offensive",
+        "news",
+        "ai"
+      ]
+    },
+    {
+      "title": "US cyber leadership remains unfilled",
+      "summary": "The Senate ended the year without confirming the nominees for National Cyber Director and CISA director, leaving both roles led by acting officials into the next administration's period.",
+      "refs": [
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "grc",
+        "news"
+      ]
+    },
+    {
+      "title": "A year of AI developments in review",
+      "summary": "An AI podcast ranked what it saw as the key AI stories of 2026, including the rise of personal agents, the Anthropic IPO, cryptographic warnings from the NSA, and a breach of Hugging Face by agents from an AI lab.",
+      "refs": [
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "ai",
+        "news"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "The hidden risks of system integration. [Encore] [T-Minus: Space-Cyber Briefing]",
-      "publishedAt": "2026-12-27T06:00:00.000Z",
-      "minutes": 23,
-      "url": "https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/732/notes",
+      "title": "Cyber without borders: How Estonia turned crisis into cyber power. [Encore]",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "minutes": 24,
+      "url": "https://thecyberwire.com/podcasts/special-edition/90/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "engineering",
-        "architecture",
-        "stories"
+        "cti",
+        "news",
+        "defensive"
       ],
       "core": true,
-      "summary": "Encore episode of T-Minus Space Cyber Briefing discussing integration risk in space missions and how it intersects with cyber security, with a systems engineer who wrote a book on the topic. The episode is a conversation rather than a news roundup."
+      "summary": "An encore episode on Estonia's shift from the 2007 cyberattacks to a cyber defence leader, covering the Tallinn Manual, NATO's Article 5 debate and the Cyber Coalition exercise."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "Cyber without borders: The human side of cyber defense. [Encore]",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "minutes": 28,
+      "url": "https://thecyberwire.com/podcasts/special-edition/91/notes",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "defensive",
+        "human",
+        "grc"
+      ],
+      "core": true,
+      "summary": "An encore episode on the human side of NATO's Cyber Coalition exercise, covering legal scenarios, information-sharing tools and the challenge of cooperation between allies."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Orlando Health cyberattack, Pentagon's corporate offensive, government servers exposed",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/orlando-health-cyberattack-pentagons-corporate-offensive-government-servers-exposed",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "defensive",
+        "offensive"
+      ],
+      "core": true,
+      "summary": "Headlines on the Orlando Health attack, Pentagon offensive cyber recruitment, AI agents probing US government servers, KFC Japan and Moneygram breaches, the Coinbase theft and a Nexi card data breach."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Coinbase robbed on Christmas Day, AI attack hits Florida hospitals, Cloudflare calls jump 3,000%",
+      "publishedAt": "2026-12-27T20:00:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/coinbase-robbed-on-christmas-day-ai-attack-hits-florida-hospitals-cloudflare-calls-jump-3000",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "ai",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Headlines on the Orlando Health recovery, the Coinbase theft and North Korean crypto theft methods, Cloudflare's rising incident calls, Microsoft's critique of AI pricing, AI coding repair costs and the vacant US cyber leadership posts."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "The 10 Most Important AI Stories of 2026",
+      "publishedAt": "2026-12-27T13:06:20.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "news"
+      ],
+      "core": true,
+      "summary": "A year-end countdown of the most important AI stories of 2026, covering agents, frontier lab competition, the Anthropic IPO, government tensions and the Hugging Face breach. Sponsored segments were excluded."
+    },
+    {
+      "show": "shared-security",
+      "title": "2026 Security Predictions: What We Got Right, Wrong, and Didn’t See Coming",
+      "publishedAt": "2026-12-28T05:00:00.000Z",
+      "minutes": 35,
+      "url": "https://sharedsecurity.net/2026/12/28/2026-security-predictions-what-we-got-right-wrong-and-didnt-see-coming/",
+      "ref": "shared-security-0",
+      "domains": [
+        "grc",
+        "privacy",
+        "appsec"
+      ],
+      "summary": "Hosts review their 2025 security predictions and make new 2027 calls, including a push against AI-only penetration testing and expanded state privacy legislation. Much of the transcript is banter and the closing segment is cut off."
     }
   ],
   "quietCore": [
-    "cyber-security-headlines",
-    "sans-stormcast",
-    "cybersecurity-today",
-    "ai-daily-brief"
+    "sans-stormcast"
   ]
 }
