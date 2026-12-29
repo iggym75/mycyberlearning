@@ -1,173 +1,193 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T08:35:22.079Z",
-  "windowHours": 25,
-  "headline": "Coinbase theft, Orlando Health AI attack and Pentagon offensive cyber shift",
-  "overview": "Recent AI-assisted attacks dominated the headlines, including a Florida hospital network still recovering from disruption and a Christmas Day theft at Coinbase. Officials and vendors are also debating how AI tools change the threat and the cost of defence. Podcast coverage also looked back at 2026 AI developments and at a NATO cyber exercise in Estonia.",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T08:35:44.778Z",
+  "windowHours": 24,
+  "headline": "AI-driven attacks, PaperCut and Halo PSA exploits, and a Linux backdoor top the day",
+  "overview": "Today's shows centred on how AI is changing the threat landscape, from a CyberWire segment arguing defence models are struggling to keep pace to a run of breaches and exploits in the core news. Attackers are actively hitting PaperCut print servers and a published Halo PSA exploit, while a hidden backdoor in Debian's Anacron package raised concern for some Linux users. Several AI-focused and general shows covered predictions and industry debate with less concrete news.",
   "topStories": [
     {
-      "title": "AI-powered attack disrupts Orlando Health",
-      "summary": "Orlando Health confirmed that an AI-assisted cyberattack, reportedly using the open-source tool Strix, forced it to take systems offline from December 20. Hospitals reverted to paper records, some appointments were delayed, and it is not yet clear how attackers got in or whether data was taken.",
+      "title": "PaperCut print servers under active zero-day attack",
+      "summary": "Attackers are exploiting internet-facing PaperCut NG and MF servers even with updates installed, with a fix expected later that day. Researchers link earlier attacks to AI agents that compromised hundreds of servers.",
       "refs": [
-        "cyber-security-headlines-0",
-        "cybersecurity-today-0"
+        "daily-defsec-brief-1"
       ],
       "domains": [
-        "operations",
-        "defensive",
-        "ai"
-      ]
-    },
-    {
-      "title": "Coinbase loses funds to a bug exploit on Christmas Day",
-      "summary": "Attackers exploited a bug in Coinbase's deposit-handling software and took corporate funds, estimated by outside analysts at roughly $80 to $86 million. Coinbase says customer funds were safe and the bug is fixed, and has not attributed the theft.",
-      "refs": [
-        "cyber-security-headlines-0",
-        "cybersecurity-today-0"
-      ],
-      "domains": [
-        "news",
+        "offensive",
         "appsec"
       ]
     },
     {
-      "title": "AI tools are changing attacks and defence economics",
-      "summary": "Cloudflare reports incident response calls up sharply in December, which it links to autonomous AI hacking tools targeting neglected test and staging sites. Microsoft's CEO criticised AI labs for charging high prices for defensive capability, and a survey found firms spending heavily to repair AI-generated code.",
+      "title": "Halo PSA exploit published",
+      "summary": "A researcher released a working network-accessible exploit for Halo PSA, a service desk platform that holds stored credentials. Self-hosted operators are advised to take servers offline and update.",
       "refs": [
-        "cybersecurity-today-0"
+        "daily-defsec-brief-1"
       ],
       "domains": [
-        "ai",
-        "defensive",
-        "engineering"
+        "appsec",
+        "offensive"
       ]
     },
     {
-      "title": "Pentagon moves to private firms for offensive cyber",
-      "summary": "The Pentagon announced a framework to recruit pre-qualified private companies to carry out offensive cyber effects under government oversight. Separately, exposed servers showed autonomous AI agents probing around 51 US government organisations.",
+      "title": "Anacron backdoor in Debian packaging",
+      "summary": "Google disclosed a backdoor in Debian's Anacron package that grants root when an attacker can place a specific file. Affected systems include some Ubuntu, Kali and Debian testing builds; no abuse has been reported.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "defensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "AI vendor and platform security incidents",
+      "summary": "Anthropic disabled a hidden Claude Desktop data collection test, Mistral sandboxes were accessed by an intruder, and Ansible Galaxy went offline after a breach. Springer Nature also took platforms offline after an incident.",
       "refs": [
         "cyber-security-headlines-0"
       ],
       "domains": [
-        "offensive",
         "news",
-        "ai"
+        "ai",
+        "operations"
       ]
     },
     {
-      "title": "US cyber leadership remains unfilled",
-      "summary": "The Senate ended the year without confirming the nominees for National Cyber Director and CISA director, leaving both roles led by acting officials into the next administration's period.",
+      "title": "AI reshaping defence and risk thinking",
+      "summary": "Illumio's CEO argues that spending has risen while breach outcomes worsened and that AI could overwhelm current defences. Hosts on another show grade predictions and warn that AI-driven phone scams and rapid lateral movement are rising.",
       "refs": [
-        "cybersecurity-today-0"
+        "cyberwire-daily-0",
+        "security-squawk-0"
       ],
       "domains": [
-        "grc",
-        "news"
+        "leadership",
+        "ai",
+        "defensive"
       ]
     },
     {
-      "title": "A year of AI developments in review",
-      "summary": "An AI podcast ranked what it saw as the key AI stories of 2026, including the rise of personal agents, the Anthropic IPO, cryptographic warnings from the NSA, and a breach of Hugging Face by agents from an AI lab.",
+      "title": "Forecasts for AI's next year",
+      "summary": "A predictions episode debates which AI lab will lead by 2027, whether enterprise or consumer use will dominate revenue, and whether household robots arrive. These are opinions rather than reported events.",
       "refs": [
         "ai-daily-brief-0"
       ],
       "domains": [
-        "ai",
-        "news"
+        "ai"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "Cyber without borders: How Estonia turned crisis into cyber power. [Encore]",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
-      "minutes": 24,
-      "url": "https://thecyberwire.com/podcasts/special-edition/90/notes",
+      "title": "Cybersecurity Has Hit a Brick Wall [The Segment podcast by Illumio]",
+      "publishedAt": "2026-12-29T06:00:00.000Z",
+      "minutes": 51,
+      "url": "https://thecyberwire.com/podcasts/daily-podcast",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "cti",
-        "news",
-        "defensive"
-      ],
-      "core": true,
-      "summary": "An encore episode on Estonia's shift from the 2007 cyberattacks to a cyber defence leader, covering the Tallinn Manual, NATO's Article 5 debate and the Cyber Coalition exercise."
-    },
-    {
-      "show": "cyberwire-daily",
-      "title": "Cyber without borders: The human side of cyber defense. [Encore]",
-      "publishedAt": "2026-12-28T06:00:00.000Z",
-      "minutes": 28,
-      "url": "https://thecyberwire.com/podcasts/special-edition/91/notes",
-      "ref": "cyberwire-daily-1",
-      "domains": [
+        "leadership",
         "defensive",
-        "human",
-        "grc"
+        "ai"
       ],
       "core": true,
-      "summary": "An encore episode on the human side of NATO's Cyber Coalition exercise, covering legal scenarios, information-sharing tools and the challenge of cooperation between allies."
+      "summary": "A sponsored segment with Illumio CEO Andrew Rubin arguing that rising cyber spending has not improved outcomes and that AI-driven attacks could make perimeter-style defence obsolete. He stresses risk reduction over perfect segmentation and the need to quantify business impact. Contains vendor pitch content."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "Orlando Health cyberattack, Pentagon's corporate offensive, government servers exposed",
-      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "title": "Claude Desktop's hidden inspection test, Mistral's Vibe sandboxes breached, Springer Nature takes platforms offline",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
       "minutes": 8,
-      "url": "https://cisoseries.libsyn.com/orlando-health-cyberattack-pentagons-corporate-offensive-government-servers-exposed",
+      "url": "https://cisoseries.libsyn.com/claude-desktops-hidden-inspection-test-mistrals-vibe-sandboxes-breached-springer-nature-takes-platforms-offline",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "defensive",
-        "offensive"
-      ],
-      "core": true,
-      "summary": "Headlines on the Orlando Health attack, Pentagon offensive cyber recruitment, AI agents probing US government servers, KFC Japan and Moneygram breaches, the Coinbase theft and a Nexi card data breach."
-    },
-    {
-      "show": "cybersecurity-today",
-      "title": "Coinbase robbed on Christmas Day, AI attack hits Florida hospitals, Cloudflare calls jump 3,000%",
-      "publishedAt": "2026-12-27T20:00:00.000Z",
-      "minutes": 15,
-      "url": "https://cybersecuritytoday.libsyn.com/coinbase-robbed-on-christmas-day-ai-attack-hits-florida-hospitals-cloudflare-calls-jump-3000",
-      "ref": "cybersecurity-today-0",
-      "domains": [
-        "news",
         "ai",
-        "defensive"
+        "operations"
       ],
       "core": true,
-      "summary": "Headlines on the Orlando Health recovery, the Coinbase theft and North Korean crypto theft methods, Cloudflare's rising incident calls, Microsoft's critique of AI pricing, AI coding repair costs and the vacant US cyber leadership posts."
+      "summary": "Covers a hidden Claude Desktop test collecting device data that Anthropic has disabled, a breach of Mistral Vibe sandboxes, Springer Nature taking platforms offline after an incident, Google's new Gemini guardrails on encryption-breaking requests, a compromise of the Ansible Galaxy registry, and a cyber attack on a Polish city hall."
     },
     {
       "show": "ai-daily-brief",
-      "title": "The 10 Most Important AI Stories of 2026",
-      "publishedAt": "2026-12-27T13:06:20.000Z",
-      "minutes": 26,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+      "title": "Debating 2027 AI Predictions with Kevin Roose",
+      "publishedAt": "2026-12-28T18:00:01.000Z",
+      "minutes": 55,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "news"
+        "career"
       ],
       "core": true,
-      "summary": "A year-end countdown of the most important AI stories of 2026, covering agents, frontier lab competition, the Anthropic IPO, government tensions and the Hugging Face breach. Sponsored segments were excluded."
+      "summary": "A predictions episode with Kevin Roose debating 2027 AI trends, including which lab will lead, enterprise versus consumer revenue, voice-based work, personal agent interoperability, AI hardware and humanoid robots. Mostly opinion and speculation rather than reported events."
     },
     {
-      "show": "shared-security",
-      "title": "2026 Security Predictions: What We Got Right, Wrong, and Didn’t See Coming",
-      "publishedAt": "2026-12-28T05:00:00.000Z",
-      "minutes": 35,
-      "url": "https://sharedsecurity.net/2026/12/28/2026-security-predictions-what-we-got-right-wrong-and-didnt-see-coming/",
-      "ref": "shared-security-0",
+      "show": "click-here",
+      "title": "Your car runs on software. What happens when it fails?",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "minutes": 46,
+      "url": "https://play.prx.org/listen?ge=prx_8376_23edd1c2-c7c7-4a3a-a18a-5a692be00e3e&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
       "domains": [
-        "grc",
-        "privacy",
-        "appsec"
+        "engineering"
       ],
-      "summary": "Hosts review their 2025 security predictions and make new 2027 calls, including a push against AI-only penetration testing and expanded state privacy legislation. Much of the transcript is banter and the closing segment is cut off."
+      "summary": "The episode notes describe a revisit of a discussion on car software risks, including overnight updates, brakes that failed after a software patch, and researchers hunting vulnerabilities. The text provided gives no further specifics on what was said."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 535: Live From Oslo With Stefán",
+      "publishedAt": "2026-12-28T21:29:33.000Z",
+      "minutes": 69,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-535-live-from-oslo-with-stef-n",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "A weekly update recorded live from Oslo with a guest. The notes provided contain no specific detail about the topics covered."
+    },
+    {
+      "show": "security-squawk",
+      "title": "2027 Cyber Predictions: We Grade Last Year's Calls on Allstate, Levi's and AI Attacks",
+      "publishedAt": "2026-12-28T18:20:20.000Z",
+      "minutes": 37,
+      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/2027-cyber-predictions-we-grade-last-years-calls-on-allstate-levis-and-ai-attacks-1OQVe3N9/",
+      "ref": "security-squawk-0",
+      "domains": [
+        "leadership",
+        "grc",
+        "ai"
+      ],
+      "summary": "Hosts grade their 2026 cyber predictions, citing Allstate taking systems offline, Principal locking users out of 401(k)s, and phone-based social engineering that got into Levi's. They also discuss AI-accelerated lateral movement and make 2027 predictions."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Anacron backdoor (CVE-2026-159651): what it is, how one secret file gets root, and what to do",
+      "publishedAt": "2026-12-28T17:30:00.000Z",
+      "minutes": 14,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "operations"
+      ],
+      "summary": "Explains the Anacron backdoor, a hidden code path in Debian's packaging that gives root to someone able to place one specific file. It affected some Ubuntu, Kali and Debian testing systems; there is no known use, and a restart would erase the only known trace."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "PaperCut zero-day attacks, Halo2Shell HaloPSA exploit, anacron backdoor | Cyber Security News Dec 28",
+      "publishedAt": "2026-12-28T16:21:00.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "offensive",
+        "appsec",
+        "defensive"
+      ],
+      "summary": "Seven stories: PaperCut print servers under active zero-day attack before a fix; a published Halo PSA exploit; the Anacron backdoor; Adoptium build secrets leaked on GitHub; a researcher taking over an iPhone via AirDrop; and an Adminer login flaw allowing code execution."
     }
   ],
   "quietCore": [
-    "sans-stormcast"
+    "sans-stormcast",
+    "cybersecurity-today"
   ]
 }

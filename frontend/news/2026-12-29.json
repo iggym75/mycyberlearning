@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T08:35:44.778Z",
+  "windowHours": 24,
+  "headline": "AI-driven attacks, PaperCut and Halo PSA exploits, and a Linux backdoor top the day",
+  "overview": "Today's shows centred on how AI is changing the threat landscape, from a CyberWire segment arguing defence models are struggling to keep pace to a run of breaches and exploits in the core news. Attackers are actively hitting PaperCut print servers and a published Halo PSA exploit, while a hidden backdoor in Debian's Anacron package raised concern for some Linux users. Several AI-focused and general shows covered predictions and industry debate with less concrete news.",
+  "topStories": [
+    {
+      "title": "PaperCut print servers under active zero-day attack",
+      "summary": "Attackers are exploiting internet-facing PaperCut NG and MF servers even with updates installed, with a fix expected later that day. Researchers link earlier attacks to AI agents that compromised hundreds of servers.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "offensive",
+        "appsec"
+      ]
+    },
+    {
+      "title": "Halo PSA exploit published",
+      "summary": "A researcher released a working network-accessible exploit for Halo PSA, a service desk platform that holds stored credentials. Self-hosted operators are advised to take servers offline and update.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "offensive"
+      ]
+    },
+    {
+      "title": "Anacron backdoor in Debian packaging",
+      "summary": "Google disclosed a backdoor in Debian's Anacron package that grants root when an attacker can place a specific file. Affected systems include some Ubuntu, Kali and Debian testing builds; no abuse has been reported.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "defensive",
+        "operations"
+      ]
+    },
+    {
+      "title": "AI vendor and platform security incidents",
+      "summary": "Anthropic disabled a hidden Claude Desktop data collection test, Mistral sandboxes were accessed by an intruder, and Ansible Galaxy went offline after a breach. Springer Nature also took platforms offline after an incident.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "ai",
+        "operations"
+      ]
+    },
+    {
+      "title": "AI reshaping defence and risk thinking",
+      "summary": "Illumio's CEO argues that spending has risen while breach outcomes worsened and that AI could overwhelm current defences. Hosts on another show grade predictions and warn that AI-driven phone scams and rapid lateral movement are rising.",
+      "refs": [
+        "cyberwire-daily-0",
+        "security-squawk-0"
+      ],
+      "domains": [
+        "leadership",
+        "ai",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Forecasts for AI's next year",
+      "summary": "A predictions episode debates which AI lab will lead by 2027, whether enterprise or consumer use will dominate revenue, and whether household robots arrive. These are opinions rather than reported events.",
+      "refs": [
+        "ai-daily-brief-0"
+      ],
+      "domains": [
+        "ai"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Cybersecurity Has Hit a Brick Wall [The Segment podcast by Illumio]",
+      "publishedAt": "2026-12-29T06:00:00.000Z",
+      "minutes": 51,
+      "url": "https://thecyberwire.com/podcasts/daily-podcast",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "leadership",
+        "defensive",
+        "ai"
+      ],
+      "core": true,
+      "summary": "A sponsored segment with Illumio CEO Andrew Rubin arguing that rising cyber spending has not improved outcomes and that AI-driven attacks could make perimeter-style defence obsolete. He stresses risk reduction over perfect segmentation and the need to quantify business impact. Contains vendor pitch content."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Claude Desktop's hidden inspection test, Mistral's Vibe sandboxes breached, Springer Nature takes platforms offline",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/claude-desktops-hidden-inspection-test-mistrals-vibe-sandboxes-breached-springer-nature-takes-platforms-offline",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "ai",
+        "operations"
+      ],
+      "core": true,
+      "summary": "Covers a hidden Claude Desktop test collecting device data that Anthropic has disabled, a breach of Mistral Vibe sandboxes, Springer Nature taking platforms offline after an incident, Google's new Gemini guardrails on encryption-breaking requests, a compromise of the Ansible Galaxy registry, and a cyber attack on a Polish city hall."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "Debating 2027 AI Predictions with Kevin Roose",
+      "publishedAt": "2026-12-28T18:00:01.000Z",
+      "minutes": 55,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "career"
+      ],
+      "core": true,
+      "summary": "A predictions episode with Kevin Roose debating 2027 AI trends, including which lab will lead, enterprise versus consumer revenue, voice-based work, personal agent interoperability, AI hardware and humanoid robots. Mostly opinion and speculation rather than reported events."
+    },
+    {
+      "show": "click-here",
+      "title": "Your car runs on software. What happens when it fails?",
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "minutes": 46,
+      "url": "https://play.prx.org/listen?ge=prx_8376_23edd1c2-c7c7-4a3a-a18a-5a692be00e3e&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "engineering"
+      ],
+      "summary": "The episode notes describe a revisit of a discussion on car software risks, including overnight updates, brakes that failed after a software patch, and researchers hunting vulnerabilities. The text provided gives no further specifics on what was said."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 535: Live From Oslo With Stefán",
+      "publishedAt": "2026-12-28T21:29:33.000Z",
+      "minutes": 69,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-535-live-from-oslo-with-stef-n",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "A weekly update recorded live from Oslo with a guest. The notes provided contain no specific detail about the topics covered."
+    },
+    {
+      "show": "security-squawk",
+      "title": "2027 Cyber Predictions: We Grade Last Year's Calls on Allstate, Levi's and AI Attacks",
+      "publishedAt": "2026-12-28T18:20:20.000Z",
+      "minutes": 37,
+      "url": "https://www.podserve.fm/listen/security-squawk-fiPvu4ii/2027-cyber-predictions-we-grade-last-years-calls-on-allstate-levis-and-ai-attacks-1OQVe3N9/",
+      "ref": "security-squawk-0",
+      "domains": [
+        "leadership",
+        "grc",
+        "ai"
+      ],
+      "summary": "Hosts grade their 2026 cyber predictions, citing Allstate taking systems offline, Principal locking users out of 401(k)s, and phone-based social engineering that got into Levi's. They also discuss AI-accelerated lateral movement and make 2027 predictions."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Anacron backdoor (CVE-2026-159651): what it is, how one secret file gets root, and what to do",
+      "publishedAt": "2026-12-28T17:30:00.000Z",
+      "minutes": 14,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "defensive",
+        "operations"
+      ],
+      "summary": "Explains the Anacron backdoor, a hidden code path in Debian's packaging that gives root to someone able to place one specific file. It affected some Ubuntu, Kali and Debian testing systems; there is no known use, and a restart would erase the only known trace."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "PaperCut zero-day attacks, Halo2Shell HaloPSA exploit, anacron backdoor | Cyber Security News Dec 28",
+      "publishedAt": "2026-12-28T16:21:00.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "offensive",
+        "appsec",
+        "defensive"
+      ],
+      "summary": "Seven stories: PaperCut print servers under active zero-day attack before a fix; a published Halo PSA exploit; the Anacron backdoor; Adoptium build secrets leaked on GitHub; a researcher taking over an iPhone via AirDrop; and an Adminer login flaw allowing code execution."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "cybersecurity-today"
+  ]
+}
