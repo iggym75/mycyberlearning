@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:36:20.306Z",
+  "windowHours": 25,
+  "headline": "Google Gemini code theft, Wyoming cyber emergency, and Citrix cloud credential exposure",
+  "overview": "The day's core news was dominated by a Christmas-period run of intrusions: attackers copied code from Google's Gemini models, Wyoming and several other states declared cyber emergencies, and Dutch banks and a German automation firm were disrupted. Daily briefings also covered a Blackboard shutdown across nearly 1,000 schools and urgent patch guidance for Halo PSA, PaperCut and Citrix. Several shows were of lesser relevance, including a host transition at SANS StormCast and retrospectives on AI usage and 2026 security events.",
+  "topStories": [
+    {
+      "title": "Attackers copy Google Gemini model code",
+      "summary": "Google told regulators an intruder got into a cloud testing environment over Christmas through an employee credential flaw and copied code from two public Gemini models. Google says customer data and unreleased models were not touched, but has not said whether model weights were taken.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "ai",
+        "news",
+        "cloud"
+      ]
+    },
+    {
+      "title": "State governments declare cyber emergencies",
+      "summary": "Wyoming declared a state of emergency after Christmas Day attacks exposed personal data, calling in National Guard members and a security review of state systems. It is reportedly the fourth state to declare an emergency this month, after Maryland, Missouri and Kansas.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Citrix Cloud breach may expose customer credentials",
+      "summary": "An attacker reached Citrix's endpoint management cloud service via a known flaw in outdated Apache software and may have accessed customer databases and backups. Citrix is telling customers to rotate passwords, certificates and keys, and an outside estimate puts affected organisations at about 1,700.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "news",
+        "tvm",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Blackboard shutdown after single sign-on break-in",
+      "summary": "Blackboard shut its learning platform off for nearly 1,000 schools after attackers got into some schools' sites through single sign-on. Blackboard has not named the affected schools or explained the entry point, and it attributes the cause to a configuration issue alongside security updates.",
+      "refs": [
+        "daily-defsec-brief-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
+        "news"
+      ]
+    },
+    {
+      "title": "Actively exploited flaws in Halo PSA, PaperCut and MailCow",
+      "summary": "Attackers are exploiting a Halo PSA flaw on self-hosted servers, PaperCut print servers are under attack with a fix now available, and a MailCow webmail flaw can expose mailbox master logins. Advice centres on isolating unpatched servers, preserving logs and checking for compromise before updating.",
+      "refs": [
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "tvm",
+        "appsec",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Other incidents: Dutch banks, Phoenix Contact, University of Arizona",
+      "summary": "Dutch banks NIBC and AAVENS took services offline as a precaution while BNG, which serves most Dutch towns, suffered a security incident affecting benefit payments. German automation firm Phoenix Contact reported data theft and took IT systems offline, and the University of Arizona is still recovering from a Christmas attack.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "operations"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "A career spent defending the internet [CyberWire Daily Interview]",
+      "publishedAt": "2026-12-30T08:00:00Z",
+      "minutes": 13,
+      "url": "https://podcasts.apple.com/gb/podcast/a-career-spent-defending-the-internet-cyberwire/id1071831261",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "human",
+        "stories",
+        "career"
+      ],
+      "core": true,
+      "summary": "An interview with Johannes Ulrich, long-time host of the SANS Internet Storm Center's daily podcast, looking back at the origins of the storm centre and the podcast, and his planned retirement and handover of the show."
+    },
+    {
+      "show": "cyberwire-daily",
+      "title": "Cyber without borders: Standing guard 210 kilometers from risk. [Encore]",
+      "publishedAt": "2026-12-30T06:00:00Z",
+      "minutes": 25,
+      "url": "https://podcasts.apple.com/gb/podcast/cyber-without-borders-standing-guard-210-kilometers/id1071831261",
+      "ref": "cyberwire-daily-1",
+      "domains": [
+        "news",
+        "cloud",
+        "stories"
+      ],
+      "core": true,
+      "summary": "An encore episode of a multi-part series on NATO's 2025 cyber coalition exercise, reflecting on the cyber range visit, the emphasis on human coordination over tools, and the security stakes for Estonia near the Russian border. The episode also includes sponsor content, which was ignored."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Gemini 4 model code stolen, Wyoming declares cyber emergency, Dutch banks take services offline",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "minutes": 6,
+      "url": "https://cisoseries.libsyn.com/gemini-4-model-code-stolen-wyoming-declares-cyber-emergency-dutch-banks-take-services-offline",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "defensive",
+        "operations"
+      ],
+      "core": true,
+      "summary": "Covers the Gemini code theft at Google, Wyoming's cyber emergency, Dutch bank outages, the Phoenix Contact attack, University of Arizona recovery, Citrix Cloud exposure and a yacht camera extortion story, plus a Yale New Haven Health settlement over a 2025 breach."
+    },
+    {
+      "show": "sans-stormcast",
+      "title": "Host Transition: Meet Jesse La Grew; January Co-Hosts; Deep Dives; Feedback for Stickers (Dec 28th, 2026)",
+      "publishedAt": "2026-12-29T15:39:31.000Z",
+      "minutes": 7,
+      "url": "https://isc.sans.edu/podcastdetail/10232",
+      "ref": "sans-stormcast-0",
+      "domains": [
+        "operations",
+        "career"
+      ],
+      "core": true,
+      "summary": "A host-transition episode in which Johannes Ullrich introduces Jesse LaGrew as the new StormCast host. Plans include short daily news, occasional deep dives and guest co-hosts, and listeners are invited to send feedback."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "Google's Gemini hacked, Citrix breach exposes customer keys, Hacker conference gets hacked",
+      "publishedAt": "2026-12-30T00:17:00.000Z",
+      "minutes": 15,
+      "url": "https://cybersecuritytoday.libsyn.com/googles-gemini-hacked-citrix-breach-exposes-customer-keys-hacker-conference-gets-hacked",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "news",
+        "ai",
+        "appsec"
+      ],
+      "core": true,
+      "summary": "Covers the Gemini code theft, a ByteDance UI-TARS flaw that remains exploitable through package downloads, Wyoming's state of emergency, a Chaos Computer Club email hijack, the Citrix Cloud breach, and Russia's arrest of a security company head on treason charges."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "How I Use AI Now vs. a Year Ago",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "minutes": 29,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "engineering"
+      ],
+      "core": true,
+      "summary": "A year-end reflection on how people use AI now compared with a year ago, covering the shift from typing to voice, assistants to agents, terminals to cloud interfaces, and single models to multiple models. The episode contains sponsor messages, which were ignored."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "The attack of the 50 Ft. Agentic AI, Brent Midwood, Ozymandias, and the end of 2026. - Brent Midwood - SWN #646",
+      "publishedAt": "2026-12-29T22:00:00.000Z",
+      "minutes": 36,
+      "url": "https://hntvaudio.libsyn.com/the-attack-of-the-50-ft-agentic-ai-brent-midwood-ozymandias-and-the-end-of-2026-brent-midwood-swn-646",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "ai",
+        "news"
+      ],
+      "summary": "Show notes only, listing a discussion of agentic AI attacks and the end of 2026 with guest Brent Midwood. The notes give no detail on specific stories."
+    },
+    {
+      "show": "security-now",
+      "title": "SN 1111: Best of 2026 - The Biggest Security Stories of 2026",
+      "publishedAt": "2026-12-29T18:15:00.000Z",
+      "minutes": 180,
+      "url": "https://twit.tv/shows/security-now/episodes/1111",
+      "ref": "security-now-0",
+      "domains": [
+        "news",
+        "ai",
+        "cti"
+      ],
+      "summary": "A year-end review of 2026's major security stories, including MongoDB and OpenClaw exposures, Cisco's warning about the CVE pipeline, an AI-run ransomware attack, the Binance heist, and the OpenSSH authentication flaw."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "The Blackboard breach: what single sign-on trusts, and what schools need to check",
+      "publishedAt": "2026-12-29T15:52:30.000Z",
+      "minutes": 8,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "news"
+      ],
+      "summary": "A deep dive into the Blackboard breach, explaining how single sign-on and SAML assertions work, the limited public detail on affected schools, and the steps schools should take to check their configuration."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "Citrix cloud breach, HaloPSA exploit attacks, Blackboard SSO break-in | Cyber Security News Dec 29",
+      "publishedAt": "2026-12-29T15:02:00.000Z",
+      "minutes": 7,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "tvm",
+        "appsec",
+        "news"
+      ],
+      "summary": "Daily roundup covering the Citrix Cloud breach, PaperCut and Halo PSA exploitation, a MailCow webmail flaw, the Blackboard SSO break-in and an Ansible Galaxy compromise, with specific containment and check steps."
+    }
+  ]
+}
