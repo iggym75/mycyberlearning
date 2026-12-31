@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:35:02.032Z",
+  "windowHours": 24,
+  "headline": "Singapore cyberattacks, NSA crypto guidance, Citrix and GLPI exploitation",
+  "overview": "Today's news centred on a wave of attacks in Singapore that exposed passport and other personal data, and on NSA guidance urging organisations to speed up their move to post-quantum encryption. CISA also flagged seven actively exploited flaws, with several attacks and campaigns reported against help desk and firewall software. The Daily DefSec Brief covered a Linux firewall bypass, a large tax-filing data breach and a Proxmox virtual machine escape.",
+  "topStories": [
+    {
+      "title": "Singapore cyberattacks expose millions",
+      "summary": "Singapore faces a run of attacks including a ransom demand against an HIV nonprofit and a December breach at Changi Airport that exposed passport data for 1.7 million passengers. The state lottery, banks and healthcare providers were also hit, and the national cyber agency raised its threat alert. Many attacks exploited basic gaps such as unpatched software.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "NSA urges faster move to post-quantum cryptography",
+      "summary": "The NSA says organisations should prioritise elliptic curve options such as P256 and Ed25519 after AI-assisted mathematical work raised concerns. It stresses this is not a warning of an attack today, but asks organisations to accelerate the shift to post-quantum encryption rather than wait.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "cti",
+        "engineering"
+      ]
+    },
+    {
+      "title": "CISA adds seven actively exploited flaws to its catalogue",
+      "summary": "CISA added seven exploited vulnerabilities covering products from Movable Type, SonicWall, GLPI and others. Federal agencies must patch three by the end of the day and the rest by January 1. One flaw in a validator was used in an attack on the World Wide Web Consortium.",
+      "refs": [
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "tvm",
+        "news"
+      ]
+    },
+    {
+      "title": "GLPI help desk servers and Generic Object plugin under attack",
+      "summary": "Attackers are running code on GLPI help desk servers through the Generic Object plugin, combined with a second weakness. Administrators are advised to save a copy of exposed servers, check for signs of compromise before patching, update the plugin, and plan upgrades for older GLPI versions. A 2020 flaw in GLPI itself is also being used.",
+      "refs": [
+        "daily-defsec-brief-2"
+      ],
+      "domains": [
+        "tvm",
+        "hunting",
+        "operations"
+      ]
+    },
+    {
+      "title": "ezTaxReturn data breach affects about 2.6 million",
+      "summary": "Tax-filing site Easy Tax Return reported a December 10 breach affecting names, Social Security numbers and W-2 wage data, according to Wisconsin and Oregon listings. The IRS identity protection PIN system is offline until mid-January, so affected users are advised to set up their IRS online accounts now and request the PIN later.",
+      "refs": [
+        "daily-defsec-brief-1",
+        "daily-defsec-brief-2",
+        "cyber-security-headlines-0"
+      ],
+      "domains": [
+        "privacy",
+        "news"
+      ]
+    },
+    {
+      "title": "BunkerBuster Linux kernel flaw bypasses server firewalls over IPv6",
+      "summary": "A Linux kernel flaw lets attackers send split IPv6 packets that get past the server's firewall, reaching services it should block. Researchers demonstrated it against SSH on Ubuntu, though no attacks or public exploit code have been reported. Several major distributions have not yet shipped a fix.",
+      "refs": [
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "tvm",
+        "offensive"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "Queens of Code with author Eileen Buckholtz. [Special Edition]",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "minutes": 33,
+      "url": "https://thecyberwire.com/podcasts/special-edition/114/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "stories",
+        "human",
+        "career"
+      ],
+      "core": true,
+      "summary": "A special edition interview with author Eileen Buckholtz about her book on the women computer scientists at the NSA during the early decades of computing. Covers their training, careers and the secrecy they worked under."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "Singapore cyberattacks expose millions, NSA names crypto risks, CISA flags seven exploited flaws",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "minutes": 7,
+      "url": "https://cisoseries.libsyn.com/singapore-cyberattacks-expose-millions-nsa-names-crypto-risks-cisa-flags-seven-exploited-flaws",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "news",
+        "tvm",
+        "cti",
+        "defensive"
+      ],
+      "core": true,
+      "summary": "Covers Singapore cyberattacks, the NSA's post-quantum cryptography guidance, seven CISA-catalogued exploited flaws, a phishing campaign using Princess Cruises booking data, a Citrix authentication bypass, a Rhode Island court system outage, and a fake IT support campaign. Includes a sponsor segment, which is omitted here."
+    },
+    {
+      "show": "ai-daily-brief",
+      "title": "A 2027 AI Strategy Playbook for Your Team",
+      "publishedAt": "2026-12-30T19:42:23.000Z",
+      "minutes": 63,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
+      "ref": "ai-daily-brief-0",
+      "domains": [
+        "ai",
+        "leadership",
+        "engineering"
+      ],
+      "core": true,
+      "summary": "A guide for organisations planning AI strategy for 2027, set out as ten planning questions covering goals, budget, build-versus-buy decisions and infrastructure. The episode is largely a discussion and includes sponsor segments, which are omitted here."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "BunkerBuster (CVE-2026-157642): what it is, how split packets beat a Linux firewall, and what to do",
+      "publishedAt": "2026-12-30T17:30:00.000Z",
+      "minutes": 13,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "tvm",
+        "offensive"
+      ],
+      "summary": "Deep dive on the BunkerBuster Linux kernel flaw, which lets split IPv6 packets bypass server firewalls and reach services such as SSH. Explains how the attack works, which servers are at risk, and that no attacks have been reported yet."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "ezTaxReturn data breach: how a thief files your tax return, and the IRS PIN that blocks it",
+      "publishedAt": "2026-12-30T17:17:00.000Z",
+      "minutes": 13,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-1",
+      "domains": [
+        "privacy",
+        "news"
+      ],
+      "summary": "Deep dive on the Easy Tax Return breach, explaining how stolen tax data can be used for fraudulent returns and why the IRS identity protection PIN is currently unavailable. Advises checking IRS online account setup."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "GLPI help desk attacks, ezTaxReturn breach, Proxmox VM escape | Cyber Security News Dec 30",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "minutes": 8,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-2",
+      "domains": [
+        "tvm",
+        "news",
+        "operations"
+      ],
+      "summary": "Roundup covering GLPI plugin attacks, MCP server exploitation attempts, a QEMU escape enabling takeover of Proxmox hosts, the Easy Tax Return breach, and an iOS connectivity assist issue that lets blocked sites load."
+    },
+    {
+      "show": "smashing-security",
+      "title": "Preview: The year of the AI apocalypse? (a PLUS bonus)",
+      "publishedAt": "2026-12-30T10:34:09.000Z",
+      "minutes": 3,
+      "url": "https://plus.smashingsecurity.com/posts/smashing-soapbox-179765498",
+      "ref": "smashing-security-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Only a preview of a members-only bonus episode is available, so no specific stories are covered in the material provided. The text describes general themes on AI and data breaches without details."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "cybersecurity-today"
+  ]
+}
