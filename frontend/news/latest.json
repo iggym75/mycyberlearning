@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T08:35:02.032Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:34:05.549Z",
   "windowHours": 24,
-  "headline": "Singapore cyberattacks, NSA crypto guidance, Citrix and GLPI exploitation",
-  "overview": "Today's news centred on a wave of attacks in Singapore that exposed passport and other personal data, and on NSA guidance urging organisations to speed up their move to post-quantum encryption. CISA also flagged seven actively exploited flaws, with several attacks and campaigns reported against help desk and firewall software. The Daily DefSec Brief covered a Linux firewall bypass, a large tax-filing data breach and a Proxmox virtual machine escape.",
+  "headline": "Enterprise exposure, AI-driven attacks and urgent patches dominate the New Year's briefing",
+  "overview": "Security leaders are looking back at a year that exposed how fragile enterprise digital infrastructure is, with AI agents creating new access risks and attacks on AI systems rising sharply. Early January news covers a GitHub Actions workflow flaw, European banks restricting online services after attacks, a Zoho customer data theft, and a run of urgent Linux and VMware vCenter vulnerabilities with active exploitation.",
   "topStories": [
     {
-      "title": "Singapore cyberattacks expose millions",
-      "summary": "Singapore faces a run of attacks including a ransom demand against an HIV nonprofit and a December breach at Changi Airport that exposed passport data for 1.7 million passengers. The state lottery, banks and healthcare providers were also hit, and the national cyber agency raised its threat alert. Many attacks exploited basic gaps such as unpatched software.",
+      "title": "European banks restrict online services amid AI-enabled attack fears",
+      "summary": "At least 18 banks in six European countries have limited online services over two weeks, some after breaches and others as a precaution, following warnings from the Bank of England about frontier-technology attacks.",
       "refs": [
         "cyber-security-headlines-0"
       ],
@@ -17,162 +17,194 @@
       ]
     },
     {
-      "title": "NSA urges faster move to post-quantum cryptography",
-      "summary": "The NSA says organisations should prioritise elliptic curve options such as P256 and Ed25519 after AI-assisted mathematical work raised concerns. It stresses this is not a warning of an attack today, but asks organisations to accelerate the shift to post-quantum encryption rather than wait.",
+      "title": "Woolworths Australia raises cyberattack sales losses",
+      "summary": "The retailer says losses from two December cyberattacks have reached about $1 billion in lost sales, with its online shopping shut down and internal systems hit.",
       "refs": [
-        "cyber-security-headlines-0"
+        "cyber-security-headlines-0",
+        "cyber-bites-0"
       ],
       "domains": [
-        "cti",
-        "engineering"
-      ]
-    },
-    {
-      "title": "CISA adds seven actively exploited flaws to its catalogue",
-      "summary": "CISA added seven exploited vulnerabilities covering products from Movable Type, SonicWall, GLPI and others. Federal agencies must patch three by the end of the day and the rest by January 1. One flaw in a validator was used in an attack on the World Wide Web Consortium.",
-      "refs": [
-        "cyber-security-headlines-0"
-      ],
-      "domains": [
-        "tvm",
-        "news"
-      ]
-    },
-    {
-      "title": "GLPI help desk servers and Generic Object plugin under attack",
-      "summary": "Attackers are running code on GLPI help desk servers through the Generic Object plugin, combined with a second weakness. Administrators are advised to save a copy of exposed servers, check for signs of compromise before patching, update the plugin, and plan upgrades for older GLPI versions. A 2020 flaw in GLPI itself is also being used.",
-      "refs": [
-        "daily-defsec-brief-2"
-      ],
-      "domains": [
-        "tvm",
-        "hunting",
+        "news",
         "operations"
       ]
     },
     {
-      "title": "ezTaxReturn data breach affects about 2.6 million",
-      "summary": "Tax-filing site Easy Tax Return reported a December 10 breach affecting names, Social Security numbers and W-2 wage data, according to Wisconsin and Oregon listings. The IRS identity protection PIN system is offline until mid-January, so affected users are advised to set up their IRS online accounts now and request the PIN later.",
+      "title": "Exposed enterprise fundamentals and rising AI-system attacks",
+      "summary": "Guests argue 2026 revealed how exposed enterprises are, with over-permissioned AI agents and attacks on AI systems rising far faster than other attack types, making agent observability a priority.",
       "refs": [
-        "daily-defsec-brief-1",
-        "daily-defsec-brief-2",
-        "cyber-security-headlines-0"
+        "cyberwire-daily-0",
+        "ai-daily-brief-0"
       ],
       "domains": [
-        "privacy",
+        "ai",
+        "architecture",
+        "grc"
+      ]
+    },
+    {
+      "title": "Critical flaws under active exploitation: vCenter, Trellix, PaperCut, ByteDance UI-TARS",
+      "summary": "CISA added several flaws to its exploited list, including VMware vCenter and Trellix HX Console, and a maximum-severity flaw in ByteDance's UI-TARS agent is being exploited to run commands without authentication.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "tvm",
+        "operations"
+      ]
+    },
+    {
+      "title": "GitHub Actions flaw, Zoho social engineering breach, and Linux glibc root exploit",
+      "summary": "GitHub quietly fixed a control-plane flaw in its CI/CD Actions platform, Zoho says staff were tricked into giving up credentials that exposed customer records, and public exploit code now exists for a glibc flaw that turns logins into root on some Linux systems.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "daily-defsec-brief-1"
+      ],
+      "domains": [
+        "appsec",
+        "defensive",
         "news"
       ]
     },
     {
-      "title": "BunkerBuster Linux kernel flaw bypasses server firewalls over IPv6",
-      "summary": "A Linux kernel flaw lets attackers send split IPv6 packets that get past the server's firewall, reaching services it should block. Researchers demonstrated it against SSH on Ubuntu, though no attacks or public exploit code have been reported. Several major distributions have not yet shipped a fix.",
+      "title": "1Password breach traced through a fake recruiter and chained control gaps",
+      "summary": "A developer targeted by a fake recruiter ran a coding challenge on a personal computer, and attackers used an SSH link, a missing security agent, a stolen token and an unapproved tagged release to copy customer records. The write-up stresses that each missing control was a point where the chain could have been broken.",
       "refs": [
         "daily-defsec-brief-0"
       ],
       "domains": [
-        "tvm",
-        "offensive"
+        "appsec",
+        "defensive",
+        "engineering"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "Queens of Code with author Eileen Buckholtz. [Special Edition]",
-      "publishedAt": "2026-12-31T06:00:00.000Z",
-      "minutes": 33,
-      "url": "https://thecyberwire.com/podcasts/special-edition/114/notes",
+      "title": "The next era of enterprise exposure [Encore]",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "minutes": 22,
+      "url": "https://thecyberwire.com/podcasts/daily-podcast",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "stories",
-        "human",
-        "career"
+        "ai",
+        "architecture",
+        "grc"
       ],
       "core": true,
-      "summary": "A special edition interview with author Eileen Buckholtz about her book on the women computer scientists at the NSA during the early decades of computing. Covers their training, careers and the secrecy they worked under."
+      "summary": "An encore interview with Jennifer Strong and Cal Duvall on 2026's themes: enterprise exposure, over-permissioned AI agents, the hugging face incident being overhyped, and rising attacks on AI systems. The speakers call for agent observability and resilience planning."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "Singapore cyberattacks expose millions, NSA names crypto risks, CISA flags seven exploited flaws",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "minutes": 7,
-      "url": "https://cisoseries.libsyn.com/singapore-cyberattacks-expose-millions-nsa-names-crypto-risks-cisa-flags-seven-exploited-flaws",
+      "title": "GitHub workflow flaw, European banks shutdown, Zoho suffers breach",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "minutes": 8,
+      "url": "https://cisoseries.libsyn.com/github-workflow-flaw-european-banks-shutdown-zoho-suffers-breach",
       "ref": "cyber-security-headlines-0",
       "domains": [
         "news",
-        "tvm",
-        "cti",
-        "defensive"
+        "appsec",
+        "defensive",
+        "tvm"
       ],
       "core": true,
-      "summary": "Covers Singapore cyberattacks, the NSA's post-quantum cryptography guidance, seven CISA-catalogued exploited flaws, a phishing campaign using Princess Cruises booking data, a Citrix authentication bypass, a Rhode Island court system outage, and a fake IT support campaign. Includes a sponsor segment, which is omitted here."
+      "summary": "Covers a GitHub Actions control-plane flaw fixed quietly, European bank service shutdowns, a Zoho social engineering breach, a Vim command execution flaw, Woolworths losses, a ByteDance UI-TARS exploited flaw, new CISA KEV additions, and a video call scam that got a CEO's password. Includes a sponsor segment which was ignored."
     },
     {
       "show": "ai-daily-brief",
-      "title": "A 2027 AI Strategy Playbook for Your Team",
-      "publishedAt": "2026-12-30T19:42:23.000Z",
-      "minutes": 63,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/A-2027-AI-Strategy-Playbook-for-Your-Team-e3vem0n",
+      "title": "15 AI Ideas That Will Define 2027",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "minutes": 26,
+      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
       "ref": "ai-daily-brief-0",
       "domains": [
         "ai",
-        "leadership",
-        "engineering"
+        "leadership"
       ],
       "core": true,
-      "summary": "A guide for organisations planning AI strategy for 2027, set out as ten planning questions covering goals, budget, build-versus-buy decisions and infrastructure. The episode is largely a discussion and includes sponsor segments, which are omitted here."
+      "summary": "A list of fifteen AI ideas expected to shape coming years, including recursive self-improvement, safety versus freedom, cognitive inequality, the SaaSpocalypse, Jevons paradox, the verification bottleneck and the end of the human internet. Sponsor segments were ignored."
+    },
+    {
+      "show": "click-here",
+      "title": "Held captive: Inside a Philippine online scam compound",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "minutes": 28,
+      "url": "https://play.prx.org/listen?ge=prx_8376_b983e64e-0c83-49ab-8630-3b1600745c95&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
+      "ref": "click-here-0",
+      "domains": [
+        "human",
+        "news"
+      ],
+      "summary": "Episode describes a man trapped in a criminal-run scam compound in the Philippines after a trip there, and the country's efforts to dismantle online scam operations. The notes provided contain only a brief description of the story."
+    },
+    {
+      "show": "cyber-bites",
+      "title": "Cyber Bites - 1st January 2027",
+      "publishedAt": "2026-12-31T23:43:28Z",
+      "minutes": 10,
+      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-1st-january-2027/id1756244582",
+      "ref": "cyber-bites-0",
+      "domains": [
+        "news",
+        "privacy"
+      ],
+      "summary": "Headlines cover Woolworths' cyber attack losses, a MatchWorks breach exposing details of about 25,000 jobseekers, and card skimmers found on Electrolux and Supré online stores in Australia. Only the headline list was provided."
+    },
+    {
+      "show": "security-weekly",
+      "title": "Our Greatest Hacks Are Yet to Come - Gadi Evron - PSW #959",
+      "publishedAt": "2026-12-31T22:00:00.000Z",
+      "minutes": 65,
+      "url": "https://pswonly.libsyn.com/our-greatest-hacks-are-yet-to-come-gadi-evron-psw-959",
+      "ref": "security-weekly-0",
+      "domains": [
+        "ai",
+        "offensive",
+        "defensive"
+      ],
+      "summary": "Interview with Gadi Evron on AI hacking, using AI for hacking, and defending against AI with AI, including a read-aloud foreword to a Phrack anniversary issue."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "BunkerBuster (CVE-2026-157642): what it is, how split packets beat a Linux firewall, and what to do",
-      "publishedAt": "2026-12-30T17:30:00.000Z",
-      "minutes": 13,
+      "title": "1Password is retiring its staff's Linux computers",
+      "publishedAt": "2026-12-31T18:25:00.000Z",
+      "minutes": 11,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
-        "tvm",
-        "offensive"
+        "appsec",
+        "defensive",
+        "engineering"
       ],
-      "summary": "Deep dive on the BunkerBuster Linux kernel flaw, which lets split IPv6 packets bypass server firewalls and reach services such as SSH. Explains how the attack works, which servers are at risk, and that no attacks have been reported yet."
+      "summary": "Explains the 1Password breach from December, in which attackers posing as a recruiter used a developer's personal computer and an SSH link to reach a Linux work machine, then stole a token and pushed an unapproved tagged release that copied customer records. Argues each missing control was a place the chain could have been stopped."
+    },
+    {
+      "show": "troy-hunt-weekly",
+      "title": "Weekly Update 536_ live with Scott Helme from a cabin in the Norwegian mountains",
+      "publishedAt": "2026-12-31T15:41:04.000Z",
+      "minutes": 54,
+      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-536-live-with-scott-helme-from-a-cabin-in-the-norwegian-mountains",
+      "ref": "troy-hunt-weekly-0",
+      "domains": [
+        "news",
+        "ai"
+      ],
+      "summary": "The notes list only chapter topics, including malware on websites, disclosure and response, data privacy and AI threats, breach fatigue, and AI as a developer and threat intelligence tool. No specific stories are described."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "ezTaxReturn data breach: how a thief files your tax return, and the IRS PIN that blocks it",
-      "publishedAt": "2026-12-30T17:17:00.000Z",
-      "minutes": 13,
+      "title": "vCenter attacks, NIST encryption deadline, glib*hit Linux root exploit | Cyber Security News Dec 31",
+      "publishedAt": "2026-12-31T15:03:30.000Z",
+      "minutes": 6,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-1",
       "domains": [
-        "privacy",
-        "news"
-      ],
-      "summary": "Deep dive on the Easy Tax Return breach, explaining how stolen tax data can be used for fraudulent returns and why the IRS identity protection PIN is currently unavailable. Advises checking IRS online account setup."
-    },
-    {
-      "show": "daily-defsec-brief",
-      "title": "GLPI help desk attacks, ezTaxReturn breach, Proxmox VM escape | Cyber Security News Dec 30",
-      "publishedAt": "2026-12-30T16:20:00.000Z",
-      "minutes": 8,
-      "url": "https://riverside.com",
-      "ref": "daily-defsec-brief-2",
-      "domains": [
         "tvm",
-        "news",
-        "operations"
+        "cloud",
+        "defensive"
       ],
-      "summary": "Roundup covering GLPI plugin attacks, MCP server exploitation attempts, a QEMU escape enabling takeover of Proxmox hosts, the Easy Tax Return breach, and an iOS connectivity assist issue that lets blocked sites load."
-    },
-    {
-      "show": "smashing-security",
-      "title": "Preview: The year of the AI apocalypse? (a PLUS bonus)",
-      "publishedAt": "2026-12-30T10:34:09.000Z",
-      "minutes": 3,
-      "url": "https://plus.smashingsecurity.com/posts/smashing-soapbox-179765498",
-      "ref": "smashing-security-0",
-      "domains": [
-        "news"
-      ],
-      "summary": "Only a preview of a members-only bonus episode is available, so no specific stories are covered in the material provided. The text describes general themes on AI and data breaches without details."
+      "summary": "Covers NIST's accelerated deadline to retire P-256 and ECDSA-P-256 encryption, active exploitation of a VMware vCenter flaw, public exploit code for a glibc flaw, Ubiquiti UniFi OS fixes, a Linux TCP kernel crash flaw, and an update on the Halo PSA exploit including a possible earlier AI-driven probe."
     }
   ],
   "quietCore": [
