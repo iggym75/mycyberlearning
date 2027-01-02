@@ -1,15 +1,28 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T08:34:05.549Z",
-  "windowHours": 24,
-  "headline": "Enterprise exposure, AI-driven attacks and urgent patches dominate the New Year's briefing",
-  "overview": "Security leaders are looking back at a year that exposed how fragile enterprise digital infrastructure is, with AI agents creating new access risks and attacks on AI systems rising sharply. Early January news covers a GitHub Actions workflow flaw, European banks restricting online services after attacks, a Zoho customer data theft, and a run of urgent Linux and VMware vCenter vulnerabilities with active exploitation.",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:37:11.325Z",
+  "windowHours": 25,
+  "headline": "Encryption warnings, European bank outages and AI-linked attack surge dominate",
+  "overview": "The NSA named encryption standards that AI-driven research has weakened, including P-256, and set deadlines for replacing them. Across Europe, at least 18 banks restricted online services after attacks, and several governments and agencies faced breaches or emergency declarations. Separately, an iPhone browser attack targeting unpatched devices and Anthropic's hidden scanning controversy rounded out the news.",
   "topStories": [
     {
-      "title": "European banks restrict online services amid AI-enabled attack fears",
-      "summary": "At least 18 banks in six European countries have limited online services over two weeks, some after breaches and others as a precaution, following warnings from the Bank of England about frontier-technology attacks.",
+      "title": "NSA flags encryption that AI may help crack",
+      "summary": "The NSA and four federal offices named encryption methods needing urgent replacement, including P-256, after AI labs found weaknesses. No real-world breaks were reported, and experts say attacks remain costly, though secrets with long shelf lives are at risk.",
       "refs": [
-        "cyber-security-headlines-0"
+        "cyber-security-headlines-0",
+        "cybersecurity-today-1"
+      ],
+      "domains": [
+        "cti",
+        "defensive",
+        "news"
+      ]
+    },
+    {
+      "title": "European banks and agencies hit by cyber attacks",
+      "summary": "At least 18 banks in six European countries restricted online services after breaches or precautionary shutdowns, with Dutch welfare payments disrupted. Italy's incident count rose sharply, and France shut its ID and passport website after a data breach claim.",
+      "refs": [
+        "cybersecurity-today-1"
       ],
       "domains": [
         "news",
@@ -17,198 +30,157 @@
       ]
     },
     {
-      "title": "Woolworths Australia raises cyberattack sales losses",
-      "summary": "The retailer says losses from two December cyberattacks have reached about $1 billion in lost sales, with its online shopping shut down and internal systems hit.",
+      "title": "US states declare cyber emergencies",
+      "summary": "Virginia became the fifth US state to declare a cyber emergency in about a month, following attacks on social services and other state systems. The order frees funds and activates the National Guard for 45 days.",
       "refs": [
-        "cyber-security-headlines-0",
-        "cyber-bites-0"
+        "cybersecurity-today-1"
       ],
       "domains": [
         "news",
-        "operations"
+        "defensive"
       ]
     },
     {
-      "title": "Exposed enterprise fundamentals and rising AI-system attacks",
-      "summary": "Guests argue 2026 revealed how exposed enterprises are, with over-permissioned AI agents and attacks on AI systems rising far faster than other attack types, making agent observability a priority.",
+      "title": "Anthropic faces attacks claims and lawsuit over hidden scanner",
+      "summary": "Anthropic confirmed it repelled attacks around the time Google's AI code was stolen. Separately, it is being sued over a scanner in its desktop app that reportedly collected more data than its stated fraud test needed, which the company has since removed.",
       "refs": [
-        "cyberwire-daily-0",
-        "ai-daily-brief-0"
+        "cybersecurity-today-1"
       ],
       "domains": [
         "ai",
-        "architecture",
-        "grc"
+        "privacy",
+        "news"
       ]
     },
     {
-      "title": "Critical flaws under active exploitation: vCenter, Trellix, PaperCut, ByteDance UI-TARS",
-      "summary": "CISA added several flaws to its exploited list, including VMware vCenter and Trellix HX Console, and a maximum-severity flaw in ByteDance's UI-TARS agent is being exploited to run commands without authentication.",
+      "title": "New iPhone web attack targets unpatched devices",
+      "summary": "The Downpour attack chains two flaws to run code from a malicious web page on iPhones missing Apple's December 14 update. Researchers saw attackers testing it on visitors to several websites, with attack code appearing within hours of public disclosure.",
       "refs": [
-        "cyber-security-headlines-0",
-        "daily-defsec-brief-1"
+        "daily-defsec-brief-0"
       ],
       "domains": [
-        "tvm",
-        "operations"
-      ]
-    },
-    {
-      "title": "GitHub Actions flaw, Zoho social engineering breach, and Linux glibc root exploit",
-      "summary": "GitHub quietly fixed a control-plane flaw in its CI/CD Actions platform, Zoho says staff were tricked into giving up credentials that exposed customer records, and public exploit code now exists for a glibc flaw that turns logins into root on some Linux systems.",
-      "refs": [
-        "cyber-security-headlines-0",
-        "daily-defsec-brief-1"
-      ],
-      "domains": [
-        "appsec",
+        "offensive",
         "defensive",
         "news"
       ]
     },
     {
-      "title": "1Password breach traced through a fake recruiter and chained control gaps",
-      "summary": "A developer targeted by a fake recruiter ran a coding challenge on a personal computer, and attackers used an SSH link, a missing security agent, a stolen token and an unapproved tagged release to copy customer records. The write-up stresses that each missing control was a point where the chain could have been broken.",
+      "title": "Year in review and predictions for 2027",
+      "summary": "Hosts revisited prior predictions and made new ones, covering identity as an attack surface, zero trust revival, and AI policy. A guest argued AI played a small role in most fall attacks and that identity systems remain weak.",
       "refs": [
-        "daily-defsec-brief-0"
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0",
+        "hacked-0"
       ],
       "domains": [
-        "appsec",
-        "defensive",
-        "engineering"
+        "ai",
+        "leadership",
+        "architecture"
       ]
     }
   ],
   "episodes": [
     {
       "show": "cyberwire-daily",
-      "title": "The next era of enterprise exposure [Encore]",
-      "publishedAt": "2027-01-01T06:00:00.000Z",
-      "minutes": 22,
-      "url": "https://thecyberwire.com/podcasts/daily-podcast",
+      "title": "A QRazy clever scam. [Encore]",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "minutes": 19,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/422/notes",
       "ref": "cyberwire-daily-0",
       "domains": [
-        "ai",
-        "architecture",
-        "grc"
+        "appsec",
+        "defensive",
+        "hunting"
       ],
       "core": true,
-      "summary": "An encore interview with Jennifer Strong and Cal Duvall on 2026's themes: enterprise exposure, over-permissioned AI agents, the hugging face incident being overhyped, and rising attacks on AI systems. The speakers call for agent observability and resilience planning."
+      "summary": "Encore episode on quishing, where attackers hide malicious links in QR codes inside PDFs to evade email filters. Discusses a multi-wave campaign that passed checks and mobile device risks, and how AI-driven triage helped spot it. This is a replay and the show is sponsored in parts."
     },
     {
       "show": "cyber-security-headlines",
-      "title": "GitHub workflow flaw, European banks shutdown, Zoho suffers breach",
-      "publishedAt": "2027-01-01T08:00:00.000Z",
-      "minutes": 8,
-      "url": "https://cisoseries.libsyn.com/github-workflow-flaw-european-banks-shutdown-zoho-suffers-breach",
+      "title": "The Department of Know: 2027 Predictions",
+      "publishedAt": "2027-01-01T21:00:00.000Z",
+      "minutes": 30,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-2027-predictions",
       "ref": "cyber-security-headlines-0",
       "domains": [
-        "news",
-        "appsec",
-        "defensive",
-        "tvm"
+        "ai",
+        "leadership",
+        "grc"
       ],
       "core": true,
-      "summary": "Covers a GitHub Actions control-plane flaw fixed quietly, European bank service shutdowns, a Zoho social engineering breach, a Vim command execution flaw, Woolworths losses, a ByteDance UI-TARS exploited flaw, new CISA KEV additions, and a video call scam that got a CEO's password. Includes a sponsor segment which was ignored."
+      "summary": "Hosts review 2026 predictions with a guest, scoring quantum and identity calls, then offer predictions for 2027 on acquisitions, zero trust, and AI regulation. Mostly opinion-led discussion, with a sponsor segment removed."
     },
     {
-      "show": "ai-daily-brief",
-      "title": "15 AI Ideas That Will Define 2027",
-      "publishedAt": "2026-12-31T17:00:00.000Z",
-      "minutes": 26,
-      "url": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
-      "ref": "ai-daily-brief-0",
+      "show": "cybersecurity-today",
+      "title": "AI Agents, Identity, and My Agent Ate My Homework | Kris Bondi (Mimoto) on Cybersecurity Today",
+      "publishedAt": "2027-01-02T02:33:00.000Z",
+      "minutes": 40,
+      "url": "https://cybersecuritytoday.libsyn.com/ai-agents-identity-and-my-agent-ate-my-homework-kris-bondi-mimoto-on-cybersecurity-today",
+      "ref": "cybersecurity-today-0",
       "domains": [
         "ai",
-        "leadership"
+        "human",
+        "career"
       ],
       "core": true,
-      "summary": "A list of fifteen AI ideas expected to shape coming years, including recursive self-improvement, safety versus freedom, cognitive inequality, the SaaSpocalypse, Jevons paradox, the verification bottleneck and the end of the human internet. Sponsor segments were ignored."
+      "summary": "Interview with Chris Bondi of Mimoto about AI agents acting under human logins, the limits of multi-factor authentication, and continuous behavioural identity verification. Also covers his view that AI played a small role in most fall attacks and career advice for women in cyber. Sponsored in parts."
     },
     {
-      "show": "click-here",
-      "title": "Held captive: Inside a Philippine online scam compound",
-      "publishedAt": "2027-01-01T08:00:00.000Z",
-      "minutes": 28,
-      "url": "https://play.prx.org/listen?ge=prx_8376_b983e64e-0c83-49ab-8630-3b1600745c95&uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8376%2Fclickhere",
-      "ref": "click-here-0",
-      "domains": [
-        "human",
-        "news"
-      ],
-      "summary": "Episode describes a man trapped in a criminal-run scam compound in the Philippines after a trip there, and the country's efforts to dismantle online scam operations. The notes provided contain only a brief description of the story."
-    },
-    {
-      "show": "cyber-bites",
-      "title": "Cyber Bites - 1st January 2027",
-      "publishedAt": "2026-12-31T23:43:28Z",
-      "minutes": 10,
-      "url": "https://podcasts.apple.com/gb/podcast/cyber-bites-1st-january-2027/id1756244582",
-      "ref": "cyber-bites-0",
+      "show": "cybersecurity-today",
+      "title": "NSA names encryption AI can crack, Attacks force European banks offline, Claude users sue Anthropic",
+      "publishedAt": "2027-01-01T13:25:00.000Z",
+      "minutes": 16,
+      "url": "https://cybersecuritytoday.libsyn.com/nsa-names-encryption-ai-can-crack-attacks-force-european-banks-offline-claude-users-sue-anthropic",
+      "ref": "cybersecurity-today-1",
       "domains": [
         "news",
+        "cti",
         "privacy"
       ],
-      "summary": "Headlines cover Woolworths' cyber attack losses, a MatchWorks breach exposing details of about 25,000 jobseekers, and card skimmers found on Electrolux and Supré online stores in Australia. Only the headline list was provided."
+      "core": true,
+      "summary": "Covers the NSA encryption warning naming P-256, European bank outages, France's ID website breach, Virginia's cyber emergency, and Anthropic's security incidents and scanner lawsuit."
     },
     {
-      "show": "security-weekly",
-      "title": "Our Greatest Hacks Are Yet to Come - Gadi Evron - PSW #959",
-      "publishedAt": "2026-12-31T22:00:00.000Z",
-      "minutes": 65,
-      "url": "https://pswonly.libsyn.com/our-greatest-hacks-are-yet-to-come-gadi-evron-psw-959",
-      "ref": "security-weekly-0",
+      "show": "hacked",
+      "title": "Hacked 2026 Year In Review",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "minutes": 83,
+      "url": "https://www.hackedpodcast.com",
+      "ref": "hacked-0",
       "domains": [
-        "ai",
-        "offensive",
-        "defensive"
+        "news"
       ],
-      "summary": "Interview with Gadi Evron on AI hacking, using AI for hacking, and defending against AI with AI, including a read-aloud foreword to a Phrack anniversary issue."
+      "summary": "Only the show description was provided, covering a 2026 year-in-review of AI-powered attacks, ransomware and privacy erosion. No specific stories were detailed in the text, so no further summary is possible."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "The Will Come Soft Rains, Identity, Agentic AI, Brent Midwood, and More... - Brent Midwood - SWN #647",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "minutes": 39,
+      "url": "https://hntvaudio.libsyn.com/the-will-come-soft-rains-identity-agentic-ai-brent-midwood-and-more-brent-midwood-swn-647",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Only the title and a brief description were provided, listing identity, agentic AI and other topics. The notes do not detail specific stories."
     },
     {
       "show": "daily-defsec-brief",
-      "title": "1Password is retiring its staff's Linux computers",
-      "publishedAt": "2026-12-31T18:25:00.000Z",
-      "minutes": 11,
+      "title": "d0wnp0ur: the new iPhone attack that starts when you open a web page",
+      "publishedAt": "2027-01-01T20:30:00.000Z",
+      "minutes": 6,
       "url": "https://riverside.com",
       "ref": "daily-defsec-brief-0",
       "domains": [
-        "appsec",
+        "offensive",
         "defensive",
-        "engineering"
+        "news"
       ],
-      "summary": "Explains the 1Password breach from December, in which attackers posing as a recruiter used a developer's personal computer and an SSH link to reach a Linux work machine, then stole a token and pushed an unapproved tagged release that copied customer records. Argues each missing control was a place the chain could have been stopped."
-    },
-    {
-      "show": "troy-hunt-weekly",
-      "title": "Weekly Update 536_ live with Scott Helme from a cabin in the Norwegian mountains",
-      "publishedAt": "2026-12-31T15:41:04.000Z",
-      "minutes": 54,
-      "url": "https://omny.fm/shows/troy-hunt-weekly-update/weekly-update-536-live-with-scott-helme-from-a-cabin-in-the-norwegian-mountains",
-      "ref": "troy-hunt-weekly-0",
-      "domains": [
-        "news",
-        "ai"
-      ],
-      "summary": "The notes list only chapter topics, including malware on websites, disclosure and response, data privacy and AI threats, breach fatigue, and AI as a developer and threat intelligence tool. No specific stories are described."
-    },
-    {
-      "show": "daily-defsec-brief",
-      "title": "vCenter attacks, NIST encryption deadline, glib*hit Linux root exploit | Cyber Security News Dec 31",
-      "publishedAt": "2026-12-31T15:03:30.000Z",
-      "minutes": 6,
-      "url": "https://riverside.com",
-      "ref": "daily-defsec-brief-1",
-      "domains": [
-        "tvm",
-        "cloud",
-        "defensive"
-      ],
-      "summary": "Covers NIST's accelerated deadline to retire P-256 and ECDSA-P-256 encryption, active exploitation of a VMware vCenter flaw, public exploit code for a glibc flaw, Ubiquiti UniFi OS fixes, a Linux TCP kernel crash flaw, and an update on the Halo PSA exploit including a possible earlier AI-driven probe."
+      "summary": "Deep dive on the Downpour iPhone attack that runs via a malicious web page against devices missing the December update, with advice to update iOS promptly."
     }
   ],
   "quietCore": [
     "sans-stormcast",
-    "cybersecurity-today"
+    "ai-daily-brief"
   ]
 }

@@ -1,0 +1,186 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:37:11.325Z",
+  "windowHours": 25,
+  "headline": "Encryption warnings, European bank outages and AI-linked attack surge dominate",
+  "overview": "The NSA named encryption standards that AI-driven research has weakened, including P-256, and set deadlines for replacing them. Across Europe, at least 18 banks restricted online services after attacks, and several governments and agencies faced breaches or emergency declarations. Separately, an iPhone browser attack targeting unpatched devices and Anthropic's hidden scanning controversy rounded out the news.",
+  "topStories": [
+    {
+      "title": "NSA flags encryption that AI may help crack",
+      "summary": "The NSA and four federal offices named encryption methods needing urgent replacement, including P-256, after AI labs found weaknesses. No real-world breaks were reported, and experts say attacks remain costly, though secrets with long shelf lives are at risk.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-1"
+      ],
+      "domains": [
+        "cti",
+        "defensive",
+        "news"
+      ]
+    },
+    {
+      "title": "European banks and agencies hit by cyber attacks",
+      "summary": "At least 18 banks in six European countries restricted online services after breaches or precautionary shutdowns, with Dutch welfare payments disrupted. Italy's incident count rose sharply, and France shut its ID and passport website after a data breach claim.",
+      "refs": [
+        "cybersecurity-today-1"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "US states declare cyber emergencies",
+      "summary": "Virginia became the fifth US state to declare a cyber emergency in about a month, following attacks on social services and other state systems. The order frees funds and activates the National Guard for 45 days.",
+      "refs": [
+        "cybersecurity-today-1"
+      ],
+      "domains": [
+        "news",
+        "defensive"
+      ]
+    },
+    {
+      "title": "Anthropic faces attacks claims and lawsuit over hidden scanner",
+      "summary": "Anthropic confirmed it repelled attacks around the time Google's AI code was stolen. Separately, it is being sued over a scanner in its desktop app that reportedly collected more data than its stated fraud test needed, which the company has since removed.",
+      "refs": [
+        "cybersecurity-today-1"
+      ],
+      "domains": [
+        "ai",
+        "privacy",
+        "news"
+      ]
+    },
+    {
+      "title": "New iPhone web attack targets unpatched devices",
+      "summary": "The Downpour attack chains two flaws to run code from a malicious web page on iPhones missing Apple's December 14 update. Researchers saw attackers testing it on visitors to several websites, with attack code appearing within hours of public disclosure.",
+      "refs": [
+        "daily-defsec-brief-0"
+      ],
+      "domains": [
+        "offensive",
+        "defensive",
+        "news"
+      ]
+    },
+    {
+      "title": "Year in review and predictions for 2027",
+      "summary": "Hosts revisited prior predictions and made new ones, covering identity as an attack surface, zero trust revival, and AI policy. A guest argued AI played a small role in most fall attacks and that identity systems remain weak.",
+      "refs": [
+        "cyber-security-headlines-0",
+        "cybersecurity-today-0",
+        "hacked-0"
+      ],
+      "domains": [
+        "ai",
+        "leadership",
+        "architecture"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "show": "cyberwire-daily",
+      "title": "A QRazy clever scam. [Encore]",
+      "publishedAt": "2027-01-02T08:00:00.000Z",
+      "minutes": 19,
+      "url": "https://thecyberwire.com/podcasts/research-saturday/422/notes",
+      "ref": "cyberwire-daily-0",
+      "domains": [
+        "appsec",
+        "defensive",
+        "hunting"
+      ],
+      "core": true,
+      "summary": "Encore episode on quishing, where attackers hide malicious links in QR codes inside PDFs to evade email filters. Discusses a multi-wave campaign that passed checks and mobile device risks, and how AI-driven triage helped spot it. This is a replay and the show is sponsored in parts."
+    },
+    {
+      "show": "cyber-security-headlines",
+      "title": "The Department of Know: 2027 Predictions",
+      "publishedAt": "2027-01-01T21:00:00.000Z",
+      "minutes": 30,
+      "url": "https://cisoseries.libsyn.com/the-department-of-know-2027-predictions",
+      "ref": "cyber-security-headlines-0",
+      "domains": [
+        "ai",
+        "leadership",
+        "grc"
+      ],
+      "core": true,
+      "summary": "Hosts review 2026 predictions with a guest, scoring quantum and identity calls, then offer predictions for 2027 on acquisitions, zero trust, and AI regulation. Mostly opinion-led discussion, with a sponsor segment removed."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "AI Agents, Identity, and My Agent Ate My Homework | Kris Bondi (Mimoto) on Cybersecurity Today",
+      "publishedAt": "2027-01-02T02:33:00.000Z",
+      "minutes": 40,
+      "url": "https://cybersecuritytoday.libsyn.com/ai-agents-identity-and-my-agent-ate-my-homework-kris-bondi-mimoto-on-cybersecurity-today",
+      "ref": "cybersecurity-today-0",
+      "domains": [
+        "ai",
+        "human",
+        "career"
+      ],
+      "core": true,
+      "summary": "Interview with Chris Bondi of Mimoto about AI agents acting under human logins, the limits of multi-factor authentication, and continuous behavioural identity verification. Also covers his view that AI played a small role in most fall attacks and career advice for women in cyber. Sponsored in parts."
+    },
+    {
+      "show": "cybersecurity-today",
+      "title": "NSA names encryption AI can crack, Attacks force European banks offline, Claude users sue Anthropic",
+      "publishedAt": "2027-01-01T13:25:00.000Z",
+      "minutes": 16,
+      "url": "https://cybersecuritytoday.libsyn.com/nsa-names-encryption-ai-can-crack-attacks-force-european-banks-offline-claude-users-sue-anthropic",
+      "ref": "cybersecurity-today-1",
+      "domains": [
+        "news",
+        "cti",
+        "privacy"
+      ],
+      "core": true,
+      "summary": "Covers the NSA encryption warning naming P-256, European bank outages, France's ID website breach, Virginia's cyber emergency, and Anthropic's security incidents and scanner lawsuit."
+    },
+    {
+      "show": "hacked",
+      "title": "Hacked 2026 Year In Review",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "minutes": 83,
+      "url": "https://www.hackedpodcast.com",
+      "ref": "hacked-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Only the show description was provided, covering a 2026 year-in-review of AI-powered attacks, ransomware and privacy erosion. No specific stories were detailed in the text, so no further summary is possible."
+    },
+    {
+      "show": "security-weekly-news",
+      "title": "The Will Come Soft Rains, Identity, Agentic AI, Brent Midwood, and More... - Brent Midwood - SWN #647",
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "minutes": 39,
+      "url": "https://hntvaudio.libsyn.com/the-will-come-soft-rains-identity-agentic-ai-brent-midwood-and-more-brent-midwood-swn-647",
+      "ref": "security-weekly-news-0",
+      "domains": [
+        "news"
+      ],
+      "summary": "Only the title and a brief description were provided, listing identity, agentic AI and other topics. The notes do not detail specific stories."
+    },
+    {
+      "show": "daily-defsec-brief",
+      "title": "d0wnp0ur: the new iPhone attack that starts when you open a web page",
+      "publishedAt": "2027-01-01T20:30:00.000Z",
+      "minutes": 6,
+      "url": "https://riverside.com",
+      "ref": "daily-defsec-brief-0",
+      "domains": [
+        "offensive",
+        "defensive",
+        "news"
+      ],
+      "summary": "Deep dive on the Downpour iPhone attack that runs via a malicious web page against devices missing the December update, with advice to update iOS promptly."
+    }
+  ],
+  "quietCore": [
+    "sans-stormcast",
+    "ai-daily-brief"
+  ]
+}
